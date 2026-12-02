@@ -13,6 +13,10 @@ on:
         description: "Solo prueba: republicar 1 video ya archivado (el de mas vistas) con resumen de Gemini"
         type: boolean
         default: false
+      sin_publicar:
+        description: "Solo prueba: mostrar en el log que videos publicaria, sin enviar nada a Slack ni guardar estado"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -64,8 +68,11 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
           EJEMPLO: ${{ inputs.ejemplo }}
+          SIN_PUBLICAR: ${{ inputs.sin_publicar }}
         run: |
-          if [ "$EJEMPLO" = "true" ]; then
+          if [ "$SIN_PUBLICAR" = "true" ]; then
+            python bot.py --solo-youtube --dry-run
+          elif [ "$EJEMPLO" = "true" ]; then
             python bot.py --sembrar-youtube --ejemplo
           else
             python bot.py --solo-youtube

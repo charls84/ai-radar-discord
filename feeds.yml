@@ -14,6 +14,7 @@ config:
   youtube_max_resultados: 8
   youtube_max_por_corrida: 6
   youtube_vistas_minimas: 3000
+  youtube_excluir_shorts: true  # no publicar YouTube Shorts, solo videos normales
 
 categorias:
   releases:

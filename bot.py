@@ -160,10 +160,19 @@ def buscar_videos_youtube(query, api_key, dias, max_resultados):
     return resp.json().get("items", [])
 
 
+def duracion_iso_a_segundos(texto):
+    """Convierte una duracion ISO 8601 de YouTube (p. ej. PT1H2M3S) a segundos. None si no se puede."""
+    m = re.fullmatch(r"P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", texto or "")
+    if not m or not any(m.groups()):
+        return None
+    d, h, mi, se = (int(x) if x else 0 for x in m.groups())
+    return d * 86400 + h * 3600 + mi * 60 + se
+
+
 def obtener_detalles_youtube(video_ids, api_key):
     if not video_ids:
         return {}
-    params = {"part": "statistics,snippet", "id": ",".join(video_ids), "key": api_key}
+    params = {"part": "statistics,snippet,contentDetails", "id": ",".join(video_ids), "key": api_key}
     resp = requests.get(YOUTUBE_VIDEOS_URL, params=params, timeout=15)
     _youtube_error(resp)
     detalles = {}
@@ -174,8 +183,39 @@ def obtener_detalles_youtube(video_ids, api_key):
             vistas = 0
         snippet = item.get("snippet", {})
         idioma = snippet.get("defaultAudioLanguage") or snippet.get("defaultLanguage") or ""
-        detalles[item["id"]] = {"vistas": vistas, "idioma": idioma}
+        detalles[item["id"]] = {
+            "vistas": vistas,
+            "idioma": idioma,
+            "duracion": duracion_iso_a_segundos(item.get("contentDetails", {}).get("duration")),
+            "tags": [t.lower() for t in snippet.get("tags", [])],
+        }
     return detalles
+
+
+SHORTS_DURACION_MAXIMA = 180  # YouTube permite Shorts de hasta 3 minutos
+
+
+def es_short(video_id, duracion, titulo, descripcion, tags):
+    """True si el video es un YouTube Short."""
+    texto = f"{titulo} {descripcion}".lower()
+    if "#shorts" in texto or "#short " in texto + " " or "shorts" in (tags or []):
+        return True
+    if duracion is not None and duracion > SHORTS_DURACION_MAXIMA:
+        return False
+    # Video corto o sin duracion conocida: YouTube responde 200 en /shorts/<id> solo si es un Short;
+    # para un video normal redirige a /watch.
+    try:
+        resp = requests.get(
+            f"https://www.youtube.com/shorts/{video_id}",
+            allow_redirects=False,
+            timeout=10,
+            headers={"User-Agent": USER_AGENT},
+        )
+        return resp.status_code == 200
+    except Exception as e:
+        print(f"  [youtube] no se pudo verificar si {video_id} es Short ({e})")
+        # Si no se puede verificar, un video de 3 minutos o menos se trata como Short.
+        return duracion is not None
 
 
 PALABRAS_NO_INGLES = [
@@ -208,6 +248,7 @@ def procesar_youtube(config_yml, config, categorias, vistos_set, vistos, nuevo_a
     max_resultados = int(config.get("youtube_max_resultados", 8))
     vistas_minimas = int(config.get("youtube_vistas_minimas", 3000))
     categoria_cfg = categorias.get("youtube", {})
+    excluir_shorts = config.get("youtube_excluir_shorts", True)
 
     encontrados = {}
     for query in queries:
@@ -246,6 +287,9 @@ def procesar_youtube(config_yml, config, categorias, vistos_set, vistos, nuevo_a
 
         titulo = limpiar(snippet.get("title", ""), 250)
         extracto = limpiar(snippet.get("description", ""), 450)
+        short = excluir_shorts and es_short(
+            video_id, detalles.get("duracion"), titulo, snippet.get("description", ""), detalles.get("tags")
+        )
         fecha_str = snippet.get("publishedAt")
         try:
             fecha = datetime.fromisoformat(fecha_str.replace("Z", "+00:00")) if fecha_str else datetime.now(timezone.utc)
@@ -268,8 +312,13 @@ def procesar_youtube(config_yml, config, categorias, vistos_set, vistos, nuevo_a
             "vistas": vistas,
             "miniatura": miniatura,
         }
+        if short:
+            item["short"] = True
         nuevo_archivo.append(item)
 
+        if short:
+            print(f"[youtube] Short omitido: {titulo}")
+            continue
         if not es_titulo_en_ingles(idioma, titulo):
             continue
         if vistas < vistas_minimas:
@@ -578,7 +627,7 @@ def main():
         youtube_max_por_corrida = int(config.get("youtube_max_por_corrida", 6))
         candidatos_youtube = [
             i for i in estado.get("archivo", [])
-            if i.get("categoria") == "youtube" and es_titulo_en_ingles(None, i.get("titulo", ""))
+            if i.get("categoria") == "youtube" and not i.get("short") and es_titulo_en_ingles(None, i.get("titulo", ""))
         ]
         candidatos_youtube.sort(key=lambda x: x.get("vistas", 0), reverse=True)
         a_publicar = candidatos_youtube[:youtube_max_por_corrida]

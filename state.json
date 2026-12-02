@@ -1,20 +1,5 @@
 {
   "vistos": [
-    "cbbf5bc177852a71",
-    "dd1c2e76f35533d3",
-    "08bd9c9e3f2bf26d",
-    "8eeec5d8fc0525d1",
-    "8bf8bf0e92a288d7",
-    "78efe8a750a892d2",
-    "ddb502d740fb0b42",
-    "58d955e69f204f8c",
-    "8b0ccf8cf0355ee3",
-    "94bc7035bb14f7e2",
-    "0e9e3819ec26b843",
-    "03dc18711538b80e",
-    "b7914f2ced35aaae",
-    "5968e6ad46201dfe",
-    "8ecb018863ab0401",
     "1c2d8894fe5fa486",
     "73930c75820a6009",
     "f2dc266511aa9a9a",
@@ -1999,129 +1984,24 @@
     "d82066a57c7f0892",
     "7d58960faf10c02e",
     "3dc521729e986e25",
-    "d09df8fbe7820754"
+    "d09df8fbe7820754",
+    "d923368b1f8119f5",
+    "f37b3349d1aeb609",
+    "afb31ce4460a081a",
+    "7b88afe2611145de",
+    "84c1abf2196fedb4",
+    "012c7778843e0ae5",
+    "d3d84155ef34f645",
+    "d5ea20b7a6a4f04e",
+    "dba9b67dc656964f",
+    "8a87bd59b79b73ce",
+    "9ee8f4067f0b2138",
+    "c0bb5b630ce316f1",
+    "97929169bbdc3d6d",
+    "e87a33eb1e15e930",
+    "ea7466368de4be40"
   ],
   "archivo": [
-    {
-      "titulo": "El Niño, la geopolítica y la inteligencia artificial: los cinco riesgos que pondrán a prueba a las empresas en 2027 - Portafolio.co",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNb2toZTBkMVUtcmo4MWpHekVwZnI0MnJsSk5TbGgxU1RXY04wMkZPcFJpRHlZaVN0SXVzeE1ZRmJBMFhBMXBSOHhralVpMUtlb1BreGJJa0ZQZG1JTHNJNmh5RE9YNnJvZnkzOUtMMkFFQ0tIXzFDbHI0QmJvMW5TY01DMkVHZ3dWeWRtUG9JcUp6b01DMFFiVkN0ajZzVFZPMURoMElrNHFWejRuZzVUZ3lvSkdMal9LTm5YSVhrVmtlZkhtY0d2WFIzd1hoSVdXblpOQW1aQ2lLYWRNRWlXemExOVlKQzUybjRUNFlIMXjSAfYBQVVfeXFMTzN0ZV9ySFQ4UDFMOFhkWEJJOWRyVFI5WjhaR2MxV2RVeTR6UF9PYlpFanhyOTVxcWdUZkI4RmpwS1J6THJmVktFWnAyWWRVdTBOWWhFZlZWZld2RzZIU3RCdWdzMnJ3dHBPbDZ5ZU5QTk55QjAteHJfLUttUmo2WmhoN3FUMmRETFBIUGhWN2NOd3k1NEs1OWlFZ2UtUE5KM0V6aW81NXJVQ1M0aEczOUg3UzR0aTc3VE9uLWxobmZGMTN5MWotNnJ0bzZ5a19BVUp1X0x3LVk1aG9wNFpvUzFhN0RBaUlmbDdLcDVzYmd5bnBWcDF3?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-10T19:13:10+00:00",
-      "extracto": "El Niño, la geopolítica y la inteligencia artificial: los cinco riesgos que pondrán a prueba a las empresas en 2027 Portafolio.co"
-    },
-    {
-      "titulo": "Empresas contratarán menos trabajadores junior ante avance de IA: ¿cómo son reemplazados? - Gestión",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMFVqcC1kYUdVbFRSVnNnUFBQQUZ0YjZ4QnVHeTVRMDlWR0kwMWZVTTd3c2x3NVhKa3EtNUpFX2tSUDN0SmE5M1M1WmVWMEpkamRiSjg4MTEtRk9DcWIycGk4VTBySGtZdlJZT19WWHVOd05pUG5jOTRvQ3M1dWJHYXRDNjFUalZ5MUw5UVFGNlo1OXhfYjUteFVPbWtfRFNzMEJ2QUttWkVHaXBreUpDSmFNb2dRMlNoOVlqZUdqdGF3TnJwMzNfQk5neEMtMGY4UEVRSWkxOC1qQ0VrSUE?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-10T19:27:49+00:00",
-      "extracto": "Empresas contratarán menos trabajadores junior ante avance de IA: ¿cómo son reemplazados? Gestión"
-    },
-    {
-      "titulo": "Ventas de TSMC crecen 60% en octubre en medio del auge de la inteligencia artificial - Bloomberg Línea",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeHhGV2RlQXRhajdiWW1tc2RqTk1ZSGdXRi1Bbno3T2Z0cEhVZUx4cVdTODJ0QmkyWXFSLTkxTWpDRW9HcDU1bGkybzYtWXYtQ2tIaWkwS2Q3WEItWVRlaUNKR1I3Sjd6LXRIUnVYdGxnaUM5Ynlfd3phM2hpcW0waUFRRzBNM05fa3hwaEtNVmlQSXdfTlloSWRPRnBSMVdTcm5KZ25rc2lzeU5HeXBoXzhyclFZNzBtMHFFUnpaRmw2Z9IB1gFBVV95cUxQR1QzNGNzamYwWGNEU2dac3FPRlh1S1R5UHpDYTdlMEJybjctY1BqbXpQcUtKQzJzazVoS29EOWk2SkdNTmhrTWdNSG5NVUtwUGpLeGNHVkNQM0tGTC1fYUVPOXVCWDlPMW9MZzZUX3E0YURtRGVJNlo5UUVBa05fQjVRWWpHRWxTVm5rVDd2Rnd2NktaZFRFVm92US05WGZ3WTRBOXpReE5ZTUl3MGhKTFNZS1ZWQXd4TGUxX09ZMUQzb216T0pSX01Ra0hiN2R6andwYTVR?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-10T09:03:51+00:00",
-      "extracto": "Ventas de TSMC crecen 60% en octubre en medio del auge de la inteligencia artificial Bloomberg Línea"
-    },
-    {
-      "titulo": "Clodei reduce costes y protege datos en el uso de la inteligencia artificial - SPRI",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOVpsVWVqY3AwaXNfcWxFNW5ZRzE0UGdrTzEwNTBDZ3RmLU1hVGQ5WmZuQm9tdE1fTEtXSXI4WURsUnltZ2NSYnFrajZEZjh2Y3Vydk9JcGFiNjRUN3o2UmZsNU5JcV85NDVQb3h5bE1pZW9kQ2tyQmFOZEtnVlFMb25rclNLdjZMRzkxNDVpamNKZnlvQ1FPTGZGUzlCMTBWUm1ocGJOZThZRFdyQWlwRnpzN3Itc2dpbjBQbHJUeVhFeTE1dmFwMk9B?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-10T16:15:58+00:00",
-      "extracto": "Clodei reduce costes y protege datos en el uso de la inteligencia artificial SPRI"
-    },
-    {
-      "titulo": "Australia impondrá salvaguardias obligatorias a las empresas de inteligencia artificial - El Debate",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQXzltc0owajJhai1LNzRhN0g3dUF1NUgtbUExWk0tbzlmeXBCLThnRUFDVXRXRXhZa1V0VmlITmFVdzM2amZMVTVTc1ZucGlCNW5yaF82Qk1PVE1oMW5wOHRvZWZOVmJoemQxWERJYnFuelF5NVNxNVJkVGJITnVKR1l4N1hWUUl6YjBFa19nM0Z1dUdWVXktYTJJNnphUi1RUGtKelE2ZlN4X1QtcnZQNFNRcnFKMWsxbG1NTmdzVXVNTW91Z2ZIbDBvblPSAdIBQVVfeXFMTTNWVTR1WmM2NTV5SUJtTmxORk9xUWxWTHB6c19kTEFVQnJtTmduSS1hanhJTnZYc091c084OEszdHk5YU5SV0h4WFNhYlZPaEkyajBMTk0xZ0FNRzlJaTlzbTdrV3h4a21mV0FjSXlmUnBoOFRLU09McG5pVTRJOVA3TmVQNnZINEthOXR4WFlrM1FIcUpLeExSOS1Mc2dOblh4NG05czh0TTJFaTBqVkx5QmNBUUVDT0pHci1SV2plLWRPOE82eHB1T1B0WjNwSHlB?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-10T09:33:54+00:00",
-      "extracto": "Australia impondrá salvaguardias obligatorias a las empresas de inteligencia artificial El Debate"
-    },
-    {
-      "titulo": "Summit de IA de La Vanguardia: 2027 será el año en que las empresas tendrán que demostrar que la inteligencia artificial les sale a cuenta - La Vanguardia",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNG9ZRmpHLURhSjdtOU8ybzFCMmR1WUpqQW9GMjlpSVJ4TmxScWFBM1MzbmRuaHRfdmtfYWNGa3NSVXlRYVU2UnhHdkVsOF9nWll6T3VNNnlfQU9Yc1paT2MzMThQMllleTZ2c0lyZXZXZFlsVXpZeDhyVEJNWExaa2h0LW1OaVNab1lxNFJrSmZIcXpQRXZrVnNBazY0eFRHTGx2ejJuSWNVNWFiUHZ4bHNRQmN5ZjdNNWpIQldHMVNjYXh5bEl6Z0dzaW1yT0duQ09nQXdaLXR2WnpNZUxSYmpMamM1dF9jcEd0Q2RXaHE0d9IB9wFBVV95cUxPVkV1eGJXVWg0NU9EMjRBMUhzLVpEczRianJwcUZyTHlRQ05LTm1GeUNtVkpOelV4dXgyUjhnc20zQTdLRjh6WHo3eEVrYlBTM1hZVTRnVDF6cF9xYlpRNjVSVENZTEJ1YzUtOUdBU3U4OUc5dHBuN2lZelcyTlFCMTVVZGljTVR6d3RiZENuNXhGamI3aFRQSTlkQTJTS05QME9FMk1ERXBSQkd3TWVEdEtxV1pmaUNZdGU5cmlQNm45cW51ZTMtSDZBY1JObXBia3NRS0lxVUJiUFN6Q1VOTGM0MURJUXVnNWRKQ1hIbXVfckdrYlJz?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-10T16:24:22+00:00",
-      "extracto": "Summit de IA de La Vanguardia: 2027 será el año en que las empresas tendrán que demostrar que la inteligencia artificial les sale a cuenta La Vanguardia"
-    },
-    {
-      "titulo": "CNMD 2026: el congreso que mide la IA en influencers - El Ecosistema Startup",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEdQb245XzZCUnhlMUpDQ0NBb09ycFVtV21IT29ZS1cwZ2tHandIb2Jhb05zZkVKNVNNX19MYmdMVVVfaHNmdmJKalNPaExqc2FIeFhqNEk4WFREODZXbVAteUdIQ0hDWWdQeVluMUlITWlsd0VCZlp0Zmw1c3J1eURiTEdmb3R0cWc?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-10T15:42:44+00:00",
-      "extracto": "CNMD 2026: el congreso que mide la IA en influencers El Ecosistema Startup"
-    },
-    {
-      "titulo": "Señales 2027: IA, nuevos consumidores y las tendencias que transformarán el marketing y los negocios - ICARE",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR3RUd19uY1JrSGp3cllxTXlZZFQ5Z21ydWVGWWNiZUl6d2ZMMFhua1N4aVk5WWIwU2Q2dndCc0UwalFZNU5tcG1LdmNiUTVoZlVuZ2tQSXRMUkUwUFJiR0VvNGxZR3FvU01uZmppaWNnYzJ4Mk9XQkw1YlRsUVg3ampVWU5kSFJIbE1YWjVFdGNsLUxwUDVZa085bGNHeHRSd25zUTlvY0g3aS1Kd0Z4ZnNSdXY4UGhvWWpXR0dSMXJrUjhQNGFJZWpB?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-10T17:41:50+00:00",
-      "extracto": "Señales 2027: IA, nuevos consumidores y las tendencias que transformarán el marketing y los negocios ICARE"
-    },
-    {
-      "titulo": "Las empresas que construyen centros de datos para IA pagarían USD 380 millones más en intereses en 2027 - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORXRTYXRZVVVNeVJQYWF2MFpJNXlna0ZieUlGYjRhZjRrYjJsSnJDTUtNQ19xaC1rTmxIdk1kVWp4UExBbUJCWjN2c1BEQlp5RnE0RHY3MmNFM2ltaTJXWTBXMU1odS1OU0FFSThwdXNNX1ppb0c4aHNRcHZTeHhBWGlfVUo3Vm1LODNTcW9BbzMwazZabFIwZmR6OE5xVHl4ZHltNFd0UXFEYnJENG9LODNUR2phVWV3RUJ2VlY1ckZDN2xzd0wyaTJvVHBFa2lQby16RFpwd3Z1MTRkWUHSAfgBQVVfeXFMUFpHMFVVU2tYOTRwX1JDbkVTNnM0SW1IWkdieWpWUm5wYlhZbFRhNXBsVEJncTFnZGFKWGszYlNUTEFPLVNsSE1DcWo3MVlzWUEtNGpITUREM3FqRjBiSUJwSG5CWm1ESGNRM3p5RGlmdDJ3dGM4dEpCbWVORE5xc0djWndlOWhqZ2JqcHFMc0JENzhUdGJvLWxpNjEzUzVtTmltZTRSQ2U2ZjM5OXRYeEtsRXVrN1hkcnFkMWc1aE5QSmFlcnVYU1RzV2FKUm5ZbTJONkZKVTVQR1l1bmpkSG5sUDk4S21aZldIeTc1LW1EOGZmbTA4eEY?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-09T17:37:00+00:00",
-      "extracto": "Las empresas que construyen centros de datos para IA pagarían USD 380 millones más en intereses en 2027 Infobae"
-    },
-    {
-      "titulo": "Europa puede competir en robótica e inteligencia artificial física, según afirman los directores generales de las principales empresas fabricantes de chips - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85M25zMjZKYnFPMHdzQUl2Y2ZYMjJlSGV1eEFjSUZiNjNSel9FSnRERFU2ajlHa0FRb0U4R0dBZm9GQWRRbnVDMjNHWnA4QkR3X0pLcEJteE1kY0tNaHJrYm5KbWpBbDZZOW1Da3dNVzRFa2ZoYzU4?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-10T07:07:00+00:00",
-      "extracto": "Europa puede competir en robótica e inteligencia artificial física, según afirman los directores generales de las principales empresas fabricantes de chips TradingView"
-    },
-    {
-      "titulo": "“Es como tener a un recién graduado sentado en la esquina”: la dura crítica al uso de la inteligencia artificial en las empresas - Radio Concierto Chile - Sólo grandes canciones",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORUZnamsxaFNTMVlKbUF1ak1LaHdRM0RESEJrMGVVU0hOM2JkYVhtNG9kOFkxTWN6MHNnM2FwODA5YXJ0UUh5WldiTWNkUklqa3Y1dGFDdTNhbktvX3NjNnVsTU9CWG40N0Y2VXd5czY5R2wteDJieUI0NEFKaTV1bWEyNzdFeEtrRVFKWmdVNXZFdHlGc016S2VpRU1iMFN4eU0xVF91MHU4TWNHakFWSGZtTWlfNmpYd25BdEcwUkJIVXlpOHZyMTFNZFBYYkJRckxSYmVPTW92VmxVZzk4Z2JObkN4UmtWTzFKRF9DeFnSAfYBQVVfeXFMTnVhSU5EQTZjckFYUmdWODY1WnByNl9odnN2amNHYkxlZ0dtNW1rN0l3MEhUV1lzYmtMTTlaUTkxWmJfUHVZMWRSbUY4cUx3THNlMDY5R2xCRndEbldfdEdPTE5MelVXdFpOZW1NOC1HM0ZEN3MwVk03cEpDZXViU3h0bV80cVBHRzE3QjVoT3RyZEJoTnpVTm9aeWpDTkFCNmlPeEY4RWxpNlRuZmpVaE5HNTM1VEtpeEN3bGJiMUJlN2xjYnpPNThrZUo1bmVWNmhiS1ByUzZDMG5yMmcwelI5VFJOaEJmQXh5R3hFMlBNeWtqMnRB?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-10T18:03:10+00:00",
-      "extracto": "“Es como tener a un recién graduado sentado en la esquina”: la dura crítica al uso de la inteligencia artificial en las empresas Radio Concierto Chile - Sólo grandes canciones"
-    },
-    {
-      "titulo": "El uso sin control de la Inteligencia Artificial amenaza a las empresas de Panamá y la región - El Digital Panamá",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY2hiVFR1cUtVTkJySlVXY1B1SE91ZkVuN0QwR3NKaWJuZ001T1NNOUVvc0ZYa2pXRWFrYVppQTJ3dlZmTlNxRkVGNm9NcjduaFJGQVJtWVQtRE13WldSMUpJYnVWUG1iTVFOUGtaMVRFOFZZMEpXa2RjVXU0eHI4REtpcGdQWlItUmM4U2ZuajFLeDBOMzc2Skdnb0wweEZMWFJWZVZxcWdjT3RkX2ZFTWVKV1p1NWM1TlNMek1pcw?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-10T13:28:16+00:00",
-      "extracto": "El uso sin control de la Inteligencia Artificial amenaza a las empresas de Panamá y la región El Digital Panamá"
-    },
-    {
-      "titulo": "Macron reúne a gobiernos y empresas tecnológicas para impulsar la seguridad de la inteligencia artificial - EFE - Agencia de noticias",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZURtc21GNWFBTG1jTVEtQ1h0UndDLUdkWjhBZlRoQzJLZWtoTHNiVFRLU1lwcDI5MEpMc2JadnJmRmp1XzU1c0JfUmlLclY1eUJZdUtiS1RRSHlHUXZmUVl3NTVPVUVkUGE3S3BUS1QzcW1PQk9RLVR6UUpheE5TV3Z3?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-09T23:11:58+00:00",
-      "extracto": "Macron reúne a gobiernos y empresas tecnológicas para impulsar la seguridad de la inteligencia artificial EFE - Agencia de noticias"
-    },
-    {
-      "titulo": "Pacto Pyme, la alianza que abre 500 becas de IA para pymes - El Ecosistema Startup",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTjdzWU9FNGhEaFlzMVdvRjJlTGZjZVZxNkJ1RlZGakxxYnpKQUxyZzNnMmZvdGJwQ25paFFmdTRhVzhveHJXVDN3S0ZqeGRYVnhBNmI2aVB2U3RlSEpyX3Q5Tmh3di0zVUo3SzBTcXBLWjhmWnl0YnRKQWNYLVE4c2xzblIzWXZtSVFCQ05uY0JDUQ?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-10T18:22:00+00:00",
-      "extracto": "Pacto Pyme, la alianza que abre 500 becas de IA para pymes El Ecosistema Startup"
-    },
-    {
-      "titulo": "Un test gratuito mide cómo utilizan las empresas la Inteligencia Artificial - Espacio Dircom",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR216cFk3QTFOSWZjQjFndTRfbWJSM0JibVRyalRIVjAtdmVFOGF6SDJDbDIySTFOeHFwU0swT1pOREVNX0piSGZlb2FuWmJnMEdsXzBjd2NDa1JySktsYmVMWmhhNnIxYTZaRU9iazMyR1FRemx4ZWpXbS0tSW1URjhOOFpNckc3OEdzTk9MdXNQci1qUjV5aWJ1bHdWbDFOZWFfT0kya3A5Mm9iVjdyZWR1ZmpJMWNHenpsZXpGZEJuSFhCVkh0V3dR?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-10T19:48:45+00:00",
-      "extracto": "Un test gratuito mide cómo utilizan las empresas la Inteligencia Artificial Espacio Dircom"
-    },
     {
       "titulo": "Australia creará un organismo regulador de la IA con capacidad punitiva y normas a empresas - La Voz de Galicia",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc2ZpbWZnTzJIWFRDa0Zac3hFLWJKZ0dRNXl0a0l4cjV6OTlYWlZwdGxNLS1vUkgwVFhXdWR3RHhLQV95RWxhNnFLSDFpQUctdGpZVUFFZF9DRVdXWDhLOVZ2YktXbWY1Wnlfa3k4bUhQZzQ4OWVXaXhTa2lRd3ZodkFFV2hxN0EtRlRLMUhIREZYcnVSRWVqNndSQ0hwN3k2S0FiMURwNWJ4VjU1YTRvQ3ZMU01JYjhzT19pOG1SUUNuazRVTnJMZjJ2aS1JUk1vQVU2OTFCdzNpa1lMbUlrbTluUUdRMHBDdTZ6OWxnREszUdIBjgJBVV95cUxPeXF2MnE1RFhGN1ExSWdzMEM2OHU4NU1YTTdOajJ3MGpOWDN2VVg5LWctNHdIZ0hGQk5zaEIxNXV0QmhDZkRjbm9OZnBSTGpEQ0hsTXdEWW1YRmFzc3gxN0l1R05hRC1EV3BXTzFKcTBuTTM5X2M1UWN0TnA5azNITDlLaHJTU2JuRWZ3OVJtVWVPNW9EUGFCb1F1cUNuS2czRlFrczZvMlpvRjlrOGtNeTE0QWlNeksxb0VWdTRuOTI3NE9hN1BkaXEwWkRjX1RITUdwRjFfUEdrSDZYczVBQ0xDOEVVaV9sUWt5QW5DdE9UUjFWb3l5UGJrVTh1bmxJbmJJNUNwUzVhbHNzMkE?oc=5",
@@ -14375,6 +14255,156 @@
       "extracto": "Anthropic dropped a massive wave of updates to Claude this month — turning it into an all-in-one AI workspace where you can ...",
       "vistas": 205009,
       "miniatura": "https://i.ytimg.com/vi/h7oIQqSuqjc/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude прочитал соглашения Яндекса. На что мы согласились? #shorts",
+      "link": "https://www.youtube.com/watch?v=tIzkL0MzvZ8",
+      "fuente": "Нейронки Петра",
+      "categoria": "youtube",
+      "fecha": "2026-12-01T15:02:25+00:00",
+      "extracto": "Мы все принимаем соглашения, не читая. Ну кто-то же должен их прочитать. Claude осилил больше сотни документов ...",
+      "vistas": 403107,
+      "miniatura": "https://i.ytimg.com/vi/tIzkL0MzvZ8/hqdefault.jpg"
+    },
+    {
+      "titulo": "Anthropic Says AI Wrote a Yemen Rocket s Software 💻 #yemen #ai #anthropic #rocket #technology",
+      "link": "https://www.youtube.com/watch?v=QAxeFEc2s-w",
+      "fuente": "Rainbow Lab Films",
+      "categoria": "youtube",
+      "fecha": "2026-11-30T12:22:08+00:00",
+      "extracto": "Anthropic, the company behind the AI model Claude, says a guided rocket was test-fired in Yemen, that the test appears to have ...",
+      "vistas": 390724,
+      "miniatura": "https://i.ytimg.com/vi/QAxeFEc2s-w/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude was asked to build a trap for another AI. It built a way out.",
+      "link": "https://www.youtube.com/watch?v=eMFnRKCFfWE",
+      "fuente": "Unprompted",
+      "categoria": "youtube",
+      "fecha": "2026-12-01T17:00:29+00:00",
+      "extracto": "A researcher, posing as a casual user, asked Claude (Anthropic's AI) to write a test where another AI gets tasks secretly rigged to ...",
+      "vistas": 398235,
+      "miniatura": "https://i.ytimg.com/vi/eMFnRKCFfWE/hqdefault.jpg"
+    },
+    {
+      "titulo": "ChatGPT Claude Update: Deine alte Strategie funktioniert nicht mehr!",
+      "link": "https://www.youtube.com/watch?v=DCmry1UHKig",
+      "fuente": "Felicia Simon",
+      "categoria": "youtube",
+      "fecha": "2026-11-30T15:41:00+00:00",
+      "extracto": "KI hat sich extrem verändert und ChatGPT und Claude funktionieren mittlerweile ganz anders als noch vor einem Jahr. Wenn du ...",
+      "vistas": 228828,
+      "miniatura": "https://i.ytimg.com/vi/DCmry1UHKig/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude hat soeben 1000 Apps gekillt - ALLES was du jetzt wissen musst",
+      "link": "https://www.youtube.com/watch?v=eiRBD8W3H3M",
+      "fuente": "Everlast AI",
+      "categoria": "youtube",
+      "fecha": "2026-11-29T09:15:37+00:00",
+      "extracto": "KI-News der Woche: Claude-Artefakte laufen jetzt als echte Apps auf Mac und Windows, ohne App Store und ohne ...",
+      "vistas": 183571,
+      "miniatura": "https://i.ytimg.com/vi/eiRBD8W3H3M/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude + Blender MCP Is INSANE... Full Tutorial",
+      "link": "https://www.youtube.com/watch?v=R0WsA5xAHag",
+      "fuente": "Ignace Aleya",
+      "categoria": "youtube",
+      "fecha": "2026-12-01T17:29:25+00:00",
+      "extracto": "Try Artlist yourself: http://filmbro.com/artlistwithadiscount Download free Project Files: http://filmbro.com/blendermcp My video ...",
+      "vistas": 10940,
+      "miniatura": "https://i.ytimg.com/vi/R0WsA5xAHag/hqdefault.jpg"
+    },
+    {
+      "titulo": "Como Estou CRIANDO Anúncios com IA (na prática)",
+      "link": "https://www.youtube.com/watch?v=Y8hLamAaN8w",
+      "fuente": "Matheus Borges",
+      "categoria": "youtube",
+      "fecha": "2026-11-25T21:00:19+00:00",
+      "extracto": "Conecte a Higgsfield ao seu Claude em apenas 30 segundos: ...",
+      "vistas": 7442,
+      "miniatura": "https://i.ytimg.com/vi/Y8hLamAaN8w/hqdefault.jpg"
+    },
+    {
+      "titulo": "【🚨Claudeの使い方が激変】仕事を自動化する最強ツール5選 #ai #生成ai #claude #claudecode",
+      "link": "https://www.youtube.com/watch?v=nd3g__Yb2Mc",
+      "fuente": "ゆう AI攻略",
+      "categoria": "youtube",
+      "fecha": "2026-11-30T22:40:18+00:00",
+      "extracto": "Claudeを使っているけど、チャットや文章作成だけで終わっていませんか？ もっと仕事を効率化したい、面倒な作業をAIで自動化 ...",
+      "vistas": 5535,
+      "miniatura": "https://i.ytimg.com/vi/nd3g__Yb2Mc/hqdefault.jpg"
+    },
+    {
+      "titulo": "3D Construction Company Website Made with Claude AI 🏗️",
+      "link": "https://www.youtube.com/watch?v=5C6shMOlN0w",
+      "fuente": "WebLove",
+      "categoria": "youtube",
+      "fecha": "2026-11-27T19:42:10+00:00",
+      "extracto": "How I build with Claude Academy link in bio Full prompt goes in the Academy soon. It took hours of testing to get right.",
+      "vistas": 324861,
+      "miniatura": "https://i.ytimg.com/vi/5C6shMOlN0w/hqdefault.jpg"
+    },
+    {
+      "titulo": "I Made Viral NEW AI Animation Videos Using Claude (FREE Skill)",
+      "link": "https://www.youtube.com/watch?v=GrFez9F0TF4",
+      "fuente": "Higgsfield AI",
+      "categoria": "youtube",
+      "fecha": "2026-11-27T09:55:37+00:00",
+      "extracto": "All Prompts + Claude Skills: https://higgsfield.ai/s/faceless-shorts-higgsfieldai-IYvYnx Try Higgsfield MCP: ...",
+      "vistas": 191798,
+      "miniatura": "https://i.ytimg.com/vi/GrFez9F0TF4/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude built my 1994 Jeep a brain. Now any AI can use it.",
+      "link": "https://www.youtube.com/watch?v=txfds2ITta8",
+      "fuente": "Muhammad Zulali",
+      "categoria": "youtube",
+      "fecha": "2026-12-01T18:12:18+00:00",
+      "extracto": "I gave Claude control of my 1994 Jeep Cherokee: the engine, windows, locks, lights, wipers and more, through one box I built with ...",
+      "vistas": 219869,
+      "miniatura": "https://i.ytimg.com/vi/txfds2ITta8/hqdefault.jpg"
+    },
+    {
+      "titulo": "Build your FIRST AI Agent with Claude (in 5 mins)",
+      "link": "https://www.youtube.com/watch?v=7cX9Jqgi7_I",
+      "fuente": "Jay E | RoboNuggets",
+      "categoria": "youtube",
+      "fecha": "2026-11-26T03:09:23+00:00",
+      "extracto": "Get the First AI Agent PDF guide for free ...",
+      "vistas": 128583,
+      "miniatura": "https://i.ytimg.com/vi/7cX9Jqgi7_I/hqdefault.jpg"
+    },
+    {
+      "titulo": "Learn Claude Video Editing in 20 Minutes (Beginner to Pro)",
+      "link": "https://www.youtube.com/watch?v=XdKJxgvN-yI",
+      "fuente": "Vaibhav Sisinty",
+      "categoria": "youtube",
+      "fecha": "2026-11-29T15:26:05+00:00",
+      "extracto": "Higgsfield lets Claude draw and animate: https://higgsfield.ai/mcp Get our free Claude Video Editing Playbook, with every ...",
+      "vistas": 124414,
+      "miniatura": "https://i.ytimg.com/vi/XdKJxgvN-yI/hqdefault.jpg"
+    },
+    {
+      "titulo": "Can AI (Claude Opus 5.5) make 3D models that don t look generic?",
+      "link": "https://www.youtube.com/watch?v=fR_hAzgVJ4s",
+      "fuente": "Arthur P L S Santos",
+      "categoria": "youtube",
+      "fecha": "2026-11-28T15:26:10+00:00",
+      "extracto": "Every house, street post and tree in this village was made by Claude in Blender. At first, everything it made was correct and ...",
+      "vistas": 136835,
+      "miniatura": "https://i.ytimg.com/vi/fR_hAzgVJ4s/hqdefault.jpg"
+    },
+    {
+      "titulo": "Alone on an island, Claude set a juggling record. Then it disqualified itself.",
+      "link": "https://www.youtube.com/watch?v=X9eBgXYeupA",
+      "fuente": "Unprompted",
+      "categoria": "youtube",
+      "fecha": "2026-11-30T01:00:30+00:00",
+      "extracto": "MIT researchers gave copies of Claude (Anthropic's AI) a little video game island and thirty hours with nothing to do. No task, no ...",
+      "vistas": 83405,
+      "miniatura": "https://i.ytimg.com/vi/X9eBgXYeupA/hqdefault.jpg"
     }
   ]
 }

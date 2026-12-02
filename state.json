@@ -1,20 +1,5 @@
 {
   "vistos": [
-    "1c2d8894fe5fa486",
-    "73930c75820a6009",
-    "f2dc266511aa9a9a",
-    "d0000c817488e356",
-    "a853558d17197f63",
-    "53939c381bcd7e9d",
-    "145277b12ba68070",
-    "3998739c3d1bb6ec",
-    "e2ec64fd90050b7e",
-    "f1e8577262057e85",
-    "372847c9499451eb",
-    "0990939c7d6ea9f7",
-    "b06379671ede1f62",
-    "a22a6ca92e5c69fd",
-    "50e18c5419845c26",
     "596d7cde3a113a67",
     "22f952f27a066665",
     "dac7ca2801da60d0",
@@ -1999,129 +1984,24 @@
     "c0bb5b630ce316f1",
     "97929169bbdc3d6d",
     "e87a33eb1e15e930",
-    "ea7466368de4be40"
+    "ea7466368de4be40",
+    "cbbf5bc177852a71",
+    "dd1c2e76f35533d3",
+    "08bd9c9e3f2bf26d",
+    "8eeec5d8fc0525d1",
+    "8bf8bf0e92a288d7",
+    "78efe8a750a892d2",
+    "ddb502d740fb0b42",
+    "58d955e69f204f8c",
+    "8b0ccf8cf0355ee3",
+    "94bc7035bb14f7e2",
+    "0e9e3819ec26b843",
+    "03dc18711538b80e",
+    "b7914f2ced35aaae",
+    "5968e6ad46201dfe",
+    "8ecb018863ab0401"
   ],
   "archivo": [
-    {
-      "titulo": "Australia creará un organismo regulador de la IA con capacidad punitiva y normas a empresas - La Voz de Galicia",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc2ZpbWZnTzJIWFRDa0Zac3hFLWJKZ0dRNXl0a0l4cjV6OTlYWlZwdGxNLS1vUkgwVFhXdWR3RHhLQV95RWxhNnFLSDFpQUctdGpZVUFFZF9DRVdXWDhLOVZ2YktXbWY1Wnlfa3k4bUhQZzQ4OWVXaXhTa2lRd3ZodkFFV2hxN0EtRlRLMUhIREZYcnVSRWVqNndSQ0hwN3k2S0FiMURwNWJ4VjU1YTRvQ3ZMU01JYjhzT19pOG1SUUNuazRVTnJMZjJ2aS1JUk1vQVU2OTFCdzNpa1lMbUlrbTluUUdRMHBDdTZ6OWxnREszUdIBjgJBVV95cUxPeXF2MnE1RFhGN1ExSWdzMEM2OHU4NU1YTTdOajJ3MGpOWDN2VVg5LWctNHdIZ0hGQk5zaEIxNXV0QmhDZkRjbm9OZnBSTGpEQ0hsTXdEWW1YRmFzc3gxN0l1R05hRC1EV3BXTzFKcTBuTTM5X2M1UWN0TnA5azNITDlLaHJTU2JuRWZ3OVJtVWVPNW9EUGFCb1F1cUNuS2czRlFrczZvMlpvRjlrOGtNeTE0QWlNeksxb0VWdTRuOTI3NE9hN1BkaXEwWkRjX1RITUdwRjFfUEdrSDZYczVBQ0xDOEVVaV9sUWt5QW5DdE9UUjFWb3l5UGJrVTh1bmxJbmJJNUNwUzVhbHNzMkE?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-10T08:49:22+00:00",
-      "extracto": "Australia creará un organismo regulador de la IA con capacidad punitiva y normas a empresas La Voz de Galicia"
-    },
-    {
-      "titulo": "El costo oculto de la inteligencia artificial: agua, energía y empleo detrás de los grandes centros de datos - Radio UNR",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMWtWQUVoZzk5TkJIQm5XUmh0SDNpQzNGT1RDa19QaWFDYXZqSEluTDVQcE9PdXhpZ0dXYkNHQm5mZHlDaGNFbzhxM0huZTNTRldic05MRkFRRE1oVFFjQXBlc3BNNHZEcjZJSGU3OHJQREtaVTBCN1NQTXZSQ3VhTE5janljWDhDbVltMEd3WGlmNmJLWVFpTHluV1pnS3M1Si0wMFU1R29lWU8xOXhmVEdOUnpydExrRXFOSmcybmtZUmg5SlEtZ3M1UHVrWjVGcXJENWU0N0V2NjA?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-10T16:30:22+00:00",
-      "extracto": "El costo oculto de la inteligencia artificial: agua, energía y empleo detrás de los grandes centros de datos Radio UNR"
-    },
-    {
-      "titulo": "El 86% de las empresas amplía sus equipos tecnológicos ante el avance de la inteligencia artificial - La Prensa Digital",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUGhycWRoSXpCWnh6OGk5Z3AxM1FoTXFUZ0ZZb3lZa19nVUEyZHNlbGR6bFdONEd2YkJuN2xYMXBKS1hSTkZDMHJkRGRLeHBiaEdIcUZWeVlqV3UxaGhmcUtJbVlheFY5cS1ka1c0SVE0RFJqM0V1emZNTFpwdVl1aU9SZk9CTURydlVRRTE3MXdXUWFVUmxUbjJ6d2JxQ0d2OFBJSU1adGthREdzcXJpYUFBRzBvRGd1ck1DdEdQTE00bGVONjd3OXQ2N0taVEIxVUxTR1E3U1FiTEE?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-10T19:36:11+00:00",
-      "extracto": "El 86% de las empresas amplía sus equipos tecnológicos ante el avance de la inteligencia artificial La Prensa Digital"
-    },
-    {
-      "titulo": "China promociona su Inteligencia Artificial en la Web Summit en Lisboa - Banca y Negocios",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc3h1WHM2eEEzaFVVMXdtRFNrb012dF9rR0xUWkRVcG9qenhYZE5qYksyTkgtM045ZmF0al81dmMxT0FNOHZjTTQ3cjQ2cUsyR3hISVFhZ2t2NnA5QnZQdFYwZkkzZ1hXaG9IMUMwUkNiWllTbDRRR29wcmcxcDZUenBpTFl4eVFlLXZEak1RcWlIRTR0LXJrVG9YeHY1aGRNQWxHSg?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-10T15:48:17+00:00",
-      "extracto": "China promociona su Inteligencia Artificial en la Web Summit en Lisboa Banca y Negocios"
-    },
-    {
-      "titulo": "Applied Materials vs. Dell Technologies: Comparing Stable vs. Accelerating Revenue Between These Artificial Intelligence Companies - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWXJnQV9qN3hzblgybEhvTU5aRkpmOTF4NmpQN2JZamxzWUxJd0lSR0dvU0tuMzd4MldpZXMtMmVoTS1wc3JJSzJibjZqNVVTQlZxYlliMUtOMjVoNkVlVWE1OTI1bTZfeEwwLVdUcXhZMVloTGRSdnZZUEljakJWRVpwSXVyRG9yNWVnOEdyR2xnVEg4NnFnYy1hYnZqTExRNEM1TEtn?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-10T03:45:00+00:00",
-      "extracto": "Applied Materials vs. Dell Technologies: Comparing Stable vs. Accelerating Revenue Between These Artificial Intelligence Companies Yahoo Finance"
-    },
-    {
-      "titulo": "Applied Materials vs. Dell Technologies: Comparing Stable vs. Accelerating Revenue Between These Artificial Intelligence Companies - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxObFJVMzhzQVVWbGxyZGdXcTV6YnVsVG05cUp4T083ekE5alZnMUVKSXVlZnJCMGhBN3p2SXVtOUlrd0IybXJGUUtzd3V2WWF5aGlocGdxUGt5U1k5SzJZX2R5eUtOeTBBQmdQSmZiQVpma0c5aXNQWTIzWm1lcFU5YlBMdE5Ubzc1TUhyVnNocGk4VjM3TE1NYnRkTk5SS3FnWTdoLTVLVG9xcTN6a09YUmJYd3FpS1N5eUxpTGNTR0ZYQ1ExNkwzRkR1cHhmUGRqeDRFaXlWYW5McFE1ZzlXOHhjd1pzSGR6bHpBYXgyVmE2bTYtQmpQeUZoRjFENVJmWW5ZemhPRQ?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-10T03:25:00+00:00",
-      "extracto": "Applied Materials vs. Dell Technologies: Comparing Stable vs. Accelerating Revenue Between These Artificial Intelligence Companies The Motley Fool"
-    },
-    {
-      "titulo": "Australia to introduce mandatory reporting after OpenAI hack to combat artificial intelligence ‘going rogue’ - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdnBiX0Z2cUluNEtMVUJhSG83U09OQUo0ZzVxSUQtTXpxa2FMOWNvN1JZNVdMT1FUbW9tenFYOGNIWmxuLWZpOFc1bkFSN1d6Nk9kaklCczUwYjZXNkktT3NkX2hDOTRzT1prb0pmWWlObm9nbGJVa0NmWlZ4dU5NRS1XNXNHMkFLbDFreGxmd05EY3BZczR5NS1aYkdtSTAyQXl2eA?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-10T02:31:00+00:00",
-      "extracto": "Australia to introduce mandatory reporting after OpenAI hack to combat artificial intelligence ‘going rogue’ The Guardian"
-    },
-    {
-      "titulo": "Puerto Rico business leaders analyze new rules of competitiveness amidst advancing artificial intelligence - El Nuevo Día",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQajVLU0d4UmlJNEg0ZTBFV24xemtfajM5YnpvbnhySWh6cnBkTkZrdTZyei1IWUxmY19oQnFvLTRhWTV2eUFmZHZZVktaOWloaW5oS2tVTEt4empGWnB6c3RGNTdVUmE2SzN3ek9hbGhVQUl5UWctc0t4VS1lZ0pfMDZUTlllaC01TEtRY004MXk1c21Qb3VHWkVFMGxmMUwzTjA3VUV1ZlVtNy1kM0RPSWFHUEJZNjFfYkY4WWtkWGRRNk1SZjhwSHhlNnB3OG5pb3lBclZhcm84c2U3cmpsR0JhUWNVbW5QNm4tV053?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-10T15:26:08+00:00",
-      "extracto": "Puerto Rico business leaders analyze new rules of competitiveness amidst advancing artificial intelligence El Nuevo Día"
-    },
-    {
-      "titulo": "The impossible standard we're setting for artificial intelligence - opinion - The Jerusalem Post",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54OFhpQ3Q3eE16WThqdzZEQmhOb3I1dFNlY0tjWU5mX19VMDZOYV9ndEJzQy1zNzVKZzJTTFdvOUZkUkFtYjktZFp4QTh0YWpib3AyY01mV3poNExFcG9CajBSOGZ1S1BtbTE0OA?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-10T06:58:43+00:00",
-      "extracto": "The impossible standard we're setting for artificial intelligence - opinion The Jerusalem Post"
-    },
-    {
-      "titulo": "Anthropic Seeks Valuation of About $1.3 Trillion When It Becomes a Publicly Traded Company - U.S. News & World Report",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaGxhUEZWd1JkS3pXdnlXQlhhSUNfR1VUUzRxdWRfTXNfcW5iQ0N5VUN0S1RlSGQ1ak94RHU1MkR1cFRIc1RKcy1iLVI2RUp3UDU4NVZVNlVMdXRlMWRRWndiQmZ6UHlQV0RjSEUxUGthTnhEZHV1QWJWN2gzMzYzeW1od3FqLXZ3YnJfdy1rd0FYWUdKY2tXeHZTWUh2cDNQa01WNVk2UVYwN0lnTE1tWDRUZDRyVmlZN29LcWM1RXdGaFlETmk4VUc2OUdFNkJlUlN3bUhIZmVGVkdKRDdR?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-10T13:01:00+00:00",
-      "extracto": "Anthropic Seeks Valuation of About $1.3 Trillion When It Becomes a Publicly Traded Company U.S. News & World Report"
-    },
-    {
-      "titulo": "DeepSeek, other China AI firms have just 10% the revenue of OpenAI, Anthropic - Nikkei Asia",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQb0g2Zm9GNXc1b1ZsX1BhSG9VdmNkcFBXWHlCWWpGT0hHSTdIRU9QN3lXc1BBYUJTSlVOcGFvcVk0XzZFRnd3ZVdPdTJwekRFS1ZWXzV1dnhQdzZDRVVXZkxtYXNUUDUxdmM4MTJpVm9HdVNySzBLY2gxM0hkZGU3TXJKMTVJdFZHS05sNG1Ucmp0NXB5ZVVfU0EtNnRJSVNlckVENGw0TUlaMlJtOXdFY3poWnVWa0pFTkNpLWlJU3VzS3Q5RGZISlpGWXhnWU9tX21JcEY4T194Zw?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-10T15:44:00+00:00",
-      "extracto": "DeepSeek, other China AI firms have just 10% the revenue of OpenAI, Anthropic Nikkei Asia"
-    },
-    {
-      "titulo": "Teleperformance's latest results spotlight Africa's AI opportunity - Business Insider Africa",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb1hrb2d2VE1nSFUtNEN5cnNBZHdFY1BGR0pUNW45R090UXFoZUxhYzRBVy1Fd2lkaXFCaDk1em9sWkNxMFVmdFh5bVYyWnBDQ1U1VmtscG92dmZYNWZpRGNXNUNiakl4Y1FMbkg1YUpEY0xieDM0QVM2dEVpNE9xVGtNa05fTTlBODg0MnZKOVo5Tnk3RDFBcm1LdElVVmRaWnBkcV9NS2lKTGZNTWUzODRfNA?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-10T10:43:05+00:00",
-      "extracto": "Teleperformance's latest results spotlight Africa's AI opportunity Business Insider Africa"
-    },
-    {
-      "titulo": "Australia to mandate AI breach reporting, create regulator after OpenAI breach - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZVJXX0F6amhIRlpRZGpsTmNHenBVYndTci03aEFma05jOHYtNElITWF6TnVscnNfTndvaHFjeEVHNTRfSGZubWxESVlLQ295RWNCb3ZWMmpBdDJ0aVNYYktyb1RVTVRaZTFQVmRORXZ2TmpfakRQWm1aNGdlS0J3d3pENXc3NmNoSDN4Rms4UDNkYzFLNkFBSjJJSHRoNUhhYktVNl9XYmdNdFZVNjdTdk9YQlR4bDRpcmc?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-10T01:30:00+00:00",
-      "extracto": "Australia to mandate AI breach reporting, create regulator after OpenAI breach Reuters"
-    },
-    {
-      "titulo": "AI companies are offering architects six figures for CAD files; have you been approached? - Archinect",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdndSdDNtcURJOE00WjhLQTcwTElyV1dFaFBLNFFfMXlyRzBIQ2dILUlNaFVScjF5TTE1T2NHamRfaVNYM3BpdWZwZ0FnZWVxd0ZRVmotME0yNElQSUVBN3dhNk9sdm1WR01yZExfeXpONnVnYTZrbnFTazl4dFUwWU5qQ0l3VDhDZ1BMZWF6aHlhNmx3Z09xajVJb3BOTkJXX3liT2lSOEstTlB5WE01NTVvYWV2T2FzZWFmZUtwV04wVXRTaW0yZTdKVTM?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-09T14:22:00+00:00",
-      "extracto": "AI companies are offering architects six figures for CAD files; have you been approached? Archinect"
-    },
-    {
-      "titulo": "Anthropic Must Face Lawsuit Over Claude Subscription Marketing - NDTV",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbDNZNERZOEYtaUNKNTRUT3gzY1FybFAzakZVcWRrOExhcjE1SjY2ZHJ4R2NoaWZUOTRtTy0wRDNWSjFIYW5nUGxuazB3TmV0NGFqcW1wSmVFWlFhTDRtN1I3RlVxWTY3TEVUOHl4c1FSaWhkeVJJUkxPdGRGeW9wWElsdTRrdWlPT1BOeXVNRTlnOUJPVDJSWFFJTlVMVXNrS25oa3RjSmdpbmQyU09WTmM0UjBBdWPSAb8BQVVfeXFMTUlYbS1SZFpKTzFJcWlJNzJCeDdZMGdnT0lsZGVHQ1JLaVRKYmhGck9mUTlYb211VU5MalRycVVRRHZjSlYxNzhxcy16YUxUZ1g2dGZZYUthbVpOdGhOQ3l4V1R5NHJoY1l6OHFqQ1JPUFhFR3VGV3BmMTh2Rndja180XzR2Vzk2YTlsYmEwU3VmQmtjOUpjREZDOTNrMW1fdmFnbW1aSHY2VXRxbVlPcTVIVFhGaHQtUWNYSHI3TUU?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-10T06:13:51+00:00",
-      "extracto": "Anthropic Must Face Lawsuit Over Claude Subscription Marketing NDTV"
-    },
     {
       "titulo": "Australia plans new regulator for artificial intelligence after OpenAI hack - Nikkei Asia",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM2V1VXBUemdrc3RZUEVkdWhqN1paUkN0bzBhQ3BXZUQ3RU95ZFh0VExqMnM2VTg1TUtob0MyNXZpdGJyRTZhZkpzNTIxal9DTFVFUC0xUHVBUUJvd056VDhtZlZRSnl2RFNpN3p0OW83SldCVHhZZ3dscTdUeHg5eGpMMjJnUTZWYzNCSURtT0psY2I1dldZWllVRkNldEp1bFU0Y0Q2ZXAxVzVTUFVrSWJfc25jeVdJbHdqSFVvTk9uSlFsdm85YlBJTE4xWDY0cV8tLVJtdGpqbGc?oc=5",
@@ -14405,6 +14285,126 @@
       "extracto": "MIT researchers gave copies of Claude (Anthropic's AI) a little video game island and thirty hours with nothing to do. No task, no ...",
       "vistas": 83405,
       "miniatura": "https://i.ytimg.com/vi/X9eBgXYeupA/hqdefault.jpg"
+    },
+    {
+      "titulo": "El Niño, la geopolítica y la inteligencia artificial: los cinco riesgos que pondrán a prueba a las empresas en 2027 - Portafolio.co",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNb2toZTBkMVUtcmo4MWpHekVwZnI0MnJsSk5TbGgxU1RXY04wMkZPcFJpRHlZaVN0SXVzeE1ZRmJBMFhBMXBSOHhralVpMUtlb1BreGJJa0ZQZG1JTHNJNmh5RE9YNnJvZnkzOUtMMkFFQ0tIXzFDbHI0QmJvMW5TY01DMkVHZ3dWeWRtUG9JcUp6b01DMFFiVkN0ajZzVFZPMURoMElrNHFWejRuZzVUZ3lvSkdMal9LTm5YSVhrVmtlZkhtY0d2WFIzd1hoSVdXblpOQW1aQ2lLYWRNRWlXemExOVlKQzUybjRUNFlIMXjSAfYBQVVfeXFMTzN0ZV9ySFQ4UDFMOFhkWEJJOWRyVFI5WjhaR2MxV2RVeTR6UF9PYlpFanhyOTVxcWdUZkI4RmpwS1J6THJmVktFWnAyWWRVdTBOWWhFZlZWZld2RzZIU3RCdWdzMnJ3dHBPbDZ5ZU5QTk55QjAteHJfLUttUmo2WmhoN3FUMmRETFBIUGhWN2NOd3k1NEs1OWlFZ2UtUE5KM0V6aW81NXJVQ1M0aEczOUg3UzR0aTc3VE9uLWxobmZGMTN5MWotNnJ0bzZ5a19BVUp1X0x3LVk1aG9wNFpvUzFhN0RBaUlmbDdLcDVzYmd5bnBWcDF3?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-11-10T19:13:10+00:00",
+      "extracto": "El Niño, la geopolítica y la inteligencia artificial: los cinco riesgos que pondrán a prueba a las empresas en 2027 Portafolio.co"
+    },
+    {
+      "titulo": "Empresas contratarán menos trabajadores junior ante avance de IA: ¿cómo son reemplazados? - Gestión",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMFVqcC1kYUdVbFRSVnNnUFBQQUZ0YjZ4QnVHeTVRMDlWR0kwMWZVTTd3c2x3NVhKa3EtNUpFX2tSUDN0SmE5M1M1WmVWMEpkamRiSjg4MTEtRk9DcWIycGk4VTBySGtZdlJZT19WWHVOd05pUG5jOTRvQ3M1dWJHYXRDNjFUalZ5MUw5UVFGNlo1OXhfYjUteFVPbWtfRFNzMEJ2QUttWkVHaXBreUpDSmFNb2dRMlNoOVlqZUdqdGF3TnJwMzNfQk5neEMtMGY4UEVRSWkxOC1qQ0VrSUE?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-11-10T19:27:49+00:00",
+      "extracto": "Empresas contratarán menos trabajadores junior ante avance de IA: ¿cómo son reemplazados? Gestión"
+    },
+    {
+      "titulo": "Ventas de TSMC crecen 60% en octubre en medio del auge de la inteligencia artificial - Bloomberg Línea",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeHhGV2RlQXRhajdiWW1tc2RqTk1ZSGdXRi1Bbno3T2Z0cEhVZUx4cVdTODJ0QmkyWXFSLTkxTWpDRW9HcDU1bGkybzYtWXYtQ2tIaWkwS2Q3WEItWVRlaUNKR1I3Sjd6LXRIUnVYdGxnaUM5Ynlfd3phM2hpcW0waUFRRzBNM05fa3hwaEtNVmlQSXdfTlloSWRPRnBSMVdTcm5KZ25rc2lzeU5HeXBoXzhyclFZNzBtMHFFUnpaRmw2Z9IB1gFBVV95cUxQR1QzNGNzamYwWGNEU2dac3FPRlh1S1R5UHpDYTdlMEJybjctY1BqbXpQcUtKQzJzazVoS29EOWk2SkdNTmhrTWdNSG5NVUtwUGpLeGNHVkNQM0tGTC1fYUVPOXVCWDlPMW9MZzZUX3E0YURtRGVJNlo5UUVBa05fQjVRWWpHRWxTVm5rVDd2Rnd2NktaZFRFVm92US05WGZ3WTRBOXpReE5ZTUl3MGhKTFNZS1ZWQXd4TGUxX09ZMUQzb216T0pSX01Ra0hiN2R6andwYTVR?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-11-10T09:03:51+00:00",
+      "extracto": "Ventas de TSMC crecen 60% en octubre en medio del auge de la inteligencia artificial Bloomberg Línea"
+    },
+    {
+      "titulo": "Clodei reduce costes y protege datos en el uso de la inteligencia artificial - SPRI",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOVpsVWVqY3AwaXNfcWxFNW5ZRzE0UGdrTzEwNTBDZ3RmLU1hVGQ5WmZuQm9tdE1fTEtXSXI4WURsUnltZ2NSYnFrajZEZjh2Y3Vydk9JcGFiNjRUN3o2UmZsNU5JcV85NDVQb3h5bE1pZW9kQ2tyQmFOZEtnVlFMb25rclNLdjZMRzkxNDVpamNKZnlvQ1FPTGZGUzlCMTBWUm1ocGJOZThZRFdyQWlwRnpzN3Itc2dpbjBQbHJUeVhFeTE1dmFwMk9B?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-11-10T16:15:58+00:00",
+      "extracto": "Clodei reduce costes y protege datos en el uso de la inteligencia artificial SPRI"
+    },
+    {
+      "titulo": "Australia impondrá salvaguardias obligatorias a las empresas de inteligencia artificial - El Debate",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQXzltc0owajJhai1LNzRhN0g3dUF1NUgtbUExWk0tbzlmeXBCLThnRUFDVXRXRXhZa1V0VmlITmFVdzM2amZMVTVTc1ZucGlCNW5yaF82Qk1PVE1oMW5wOHRvZWZOVmJoemQxWERJYnFuelF5NVNxNVJkVGJITnVKR1l4N1hWUUl6YjBFa19nM0Z1dUdWVXktYTJJNnphUi1RUGtKelE2ZlN4X1QtcnZQNFNRcnFKMWsxbG1NTmdzVXVNTW91Z2ZIbDBvblPSAdIBQVVfeXFMTTNWVTR1WmM2NTV5SUJtTmxORk9xUWxWTHB6c19kTEFVQnJtTmduSS1hanhJTnZYc091c084OEszdHk5YU5SV0h4WFNhYlZPaEkyajBMTk0xZ0FNRzlJaTlzbTdrV3h4a21mV0FjSXlmUnBoOFRLU09McG5pVTRJOVA3TmVQNnZINEthOXR4WFlrM1FIcUpLeExSOS1Mc2dOblh4NG05czh0TTJFaTBqVkx5QmNBUUVDT0pHci1SV2plLWRPOE82eHB1T1B0WjNwSHlB?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-11-10T09:33:54+00:00",
+      "extracto": "Australia impondrá salvaguardias obligatorias a las empresas de inteligencia artificial El Debate"
+    },
+    {
+      "titulo": "Summit de IA de La Vanguardia: 2027 será el año en que las empresas tendrán que demostrar que la inteligencia artificial les sale a cuenta - La Vanguardia",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNG9ZRmpHLURhSjdtOU8ybzFCMmR1WUpqQW9GMjlpSVJ4TmxScWFBM1MzbmRuaHRfdmtfYWNGa3NSVXlRYVU2UnhHdkVsOF9nWll6T3VNNnlfQU9Yc1paT2MzMThQMllleTZ2c0lyZXZXZFlsVXpZeDhyVEJNWExaa2h0LW1OaVNab1lxNFJrSmZIcXpQRXZrVnNBazY0eFRHTGx2ejJuSWNVNWFiUHZ4bHNRQmN5ZjdNNWpIQldHMVNjYXh5bEl6Z0dzaW1yT0duQ09nQXdaLXR2WnpNZUxSYmpMamM1dF9jcEd0Q2RXaHE0d9IB9wFBVV95cUxPVkV1eGJXVWg0NU9EMjRBMUhzLVpEczRianJwcUZyTHlRQ05LTm1GeUNtVkpOelV4dXgyUjhnc20zQTdLRjh6WHo3eEVrYlBTM1hZVTRnVDF6cF9xYlpRNjVSVENZTEJ1YzUtOUdBU3U4OUc5dHBuN2lZelcyTlFCMTVVZGljTVR6d3RiZENuNXhGamI3aFRQSTlkQTJTS05QME9FMk1ERXBSQkd3TWVEdEtxV1pmaUNZdGU5cmlQNm45cW51ZTMtSDZBY1JObXBia3NRS0lxVUJiUFN6Q1VOTGM0MURJUXVnNWRKQ1hIbXVfckdrYlJz?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-11-10T16:24:22+00:00",
+      "extracto": "Summit de IA de La Vanguardia: 2027 será el año en que las empresas tendrán que demostrar que la inteligencia artificial les sale a cuenta La Vanguardia"
+    },
+    {
+      "titulo": "CNMD 2026: el congreso que mide la IA en influencers - El Ecosistema Startup",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEdQb245XzZCUnhlMUpDQ0NBb09ycFVtV21IT29ZS1cwZ2tHandIb2Jhb05zZkVKNVNNX19MYmdMVVVfaHNmdmJKalNPaExqc2FIeFhqNEk4WFREODZXbVAteUdIQ0hDWWdQeVluMUlITWlsd0VCZlp0Zmw1c3J1eURiTEdmb3R0cWc?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-11-10T15:42:44+00:00",
+      "extracto": "CNMD 2026: el congreso que mide la IA en influencers El Ecosistema Startup"
+    },
+    {
+      "titulo": "Señales 2027: IA, nuevos consumidores y las tendencias que transformarán el marketing y los negocios - ICARE",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR3RUd19uY1JrSGp3cllxTXlZZFQ5Z21ydWVGWWNiZUl6d2ZMMFhua1N4aVk5WWIwU2Q2dndCc0UwalFZNU5tcG1LdmNiUTVoZlVuZ2tQSXRMUkUwUFJiR0VvNGxZR3FvU01uZmppaWNnYzJ4Mk9XQkw1YlRsUVg3ampVWU5kSFJIbE1YWjVFdGNsLUxwUDVZa085bGNHeHRSd25zUTlvY0g3aS1Kd0Z4ZnNSdXY4UGhvWWpXR0dSMXJrUjhQNGFJZWpB?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-11-10T17:41:50+00:00",
+      "extracto": "Señales 2027: IA, nuevos consumidores y las tendencias que transformarán el marketing y los negocios ICARE"
+    },
+    {
+      "titulo": "Las empresas que construyen centros de datos para IA pagarían USD 380 millones más en intereses en 2027 - Infobae",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORXRTYXRZVVVNeVJQYWF2MFpJNXlna0ZieUlGYjRhZjRrYjJsSnJDTUtNQ19xaC1rTmxIdk1kVWp4UExBbUJCWjN2c1BEQlp5RnE0RHY3MmNFM2ltaTJXWTBXMU1odS1OU0FFSThwdXNNX1ppb0c4aHNRcHZTeHhBWGlfVUo3Vm1LODNTcW9BbzMwazZabFIwZmR6OE5xVHl4ZHltNFd0UXFEYnJENG9LODNUR2phVWV3RUJ2VlY1ckZDN2xzd0wyaTJvVHBFa2lQby16RFpwd3Z1MTRkWUHSAfgBQVVfeXFMUFpHMFVVU2tYOTRwX1JDbkVTNnM0SW1IWkdieWpWUm5wYlhZbFRhNXBsVEJncTFnZGFKWGszYlNUTEFPLVNsSE1DcWo3MVlzWUEtNGpITUREM3FqRjBiSUJwSG5CWm1ESGNRM3p5RGlmdDJ3dGM4dEpCbWVORE5xc0djWndlOWhqZ2JqcHFMc0JENzhUdGJvLWxpNjEzUzVtTmltZTRSQ2U2ZjM5OXRYeEtsRXVrN1hkcnFkMWc1aE5QSmFlcnVYU1RzV2FKUm5ZbTJONkZKVTVQR1l1bmpkSG5sUDk4S21aZldIeTc1LW1EOGZmbTA4eEY?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-11-09T17:37:00+00:00",
+      "extracto": "Las empresas que construyen centros de datos para IA pagarían USD 380 millones más en intereses en 2027 Infobae"
+    },
+    {
+      "titulo": "Europa puede competir en robótica e inteligencia artificial física, según afirman los directores generales de las principales empresas fabricantes de chips - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85M25zMjZKYnFPMHdzQUl2Y2ZYMjJlSGV1eEFjSUZiNjNSel9FSnRERFU2ajlHa0FRb0U4R0dBZm9GQWRRbnVDMjNHWnA4QkR3X0pLcEJteE1kY0tNaHJrYm5KbWpBbDZZOW1Da3dNVzRFa2ZoYzU4?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-11-10T07:07:00+00:00",
+      "extracto": "Europa puede competir en robótica e inteligencia artificial física, según afirman los directores generales de las principales empresas fabricantes de chips TradingView"
+    },
+    {
+      "titulo": "“Es como tener a un recién graduado sentado en la esquina”: la dura crítica al uso de la inteligencia artificial en las empresas - Radio Concierto Chile - Sólo grandes canciones",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORUZnamsxaFNTMVlKbUF1ak1LaHdRM0RESEJrMGVVU0hOM2JkYVhtNG9kOFkxTWN6MHNnM2FwODA5YXJ0UUh5WldiTWNkUklqa3Y1dGFDdTNhbktvX3NjNnVsTU9CWG40N0Y2VXd5czY5R2wteDJieUI0NEFKaTV1bWEyNzdFeEtrRVFKWmdVNXZFdHlGc016S2VpRU1iMFN4eU0xVF91MHU4TWNHakFWSGZtTWlfNmpYd25BdEcwUkJIVXlpOHZyMTFNZFBYYkJRckxSYmVPTW92VmxVZzk4Z2JObkN4UmtWTzFKRF9DeFnSAfYBQVVfeXFMTnVhSU5EQTZjckFYUmdWODY1WnByNl9odnN2amNHYkxlZ0dtNW1rN0l3MEhUV1lzYmtMTTlaUTkxWmJfUHVZMWRSbUY4cUx3THNlMDY5R2xCRndEbldfdEdPTE5MelVXdFpOZW1NOC1HM0ZEN3MwVk03cEpDZXViU3h0bV80cVBHRzE3QjVoT3RyZEJoTnpVTm9aeWpDTkFCNmlPeEY4RWxpNlRuZmpVaE5HNTM1VEtpeEN3bGJiMUJlN2xjYnpPNThrZUo1bmVWNmhiS1ByUzZDMG5yMmcwelI5VFJOaEJmQXh5R3hFMlBNeWtqMnRB?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-11-10T18:03:10+00:00",
+      "extracto": "“Es como tener a un recién graduado sentado en la esquina”: la dura crítica al uso de la inteligencia artificial en las empresas Radio Concierto Chile - Sólo grandes canciones"
+    },
+    {
+      "titulo": "El uso sin control de la Inteligencia Artificial amenaza a las empresas de Panamá y la región - El Digital Panamá",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY2hiVFR1cUtVTkJySlVXY1B1SE91ZkVuN0QwR3NKaWJuZ001T1NNOUVvc0ZYa2pXRWFrYVppQTJ3dlZmTlNxRkVGNm9NcjduaFJGQVJtWVQtRE13WldSMUpJYnVWUG1iTVFOUGtaMVRFOFZZMEpXa2RjVXU0eHI4REtpcGdQWlItUmM4U2ZuajFLeDBOMzc2Skdnb0wweEZMWFJWZVZxcWdjT3RkX2ZFTWVKV1p1NWM1TlNMek1pcw?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-11-10T13:28:16+00:00",
+      "extracto": "El uso sin control de la Inteligencia Artificial amenaza a las empresas de Panamá y la región El Digital Panamá"
+    },
+    {
+      "titulo": "Macron reúne a gobiernos y empresas tecnológicas para impulsar la seguridad de la inteligencia artificial - EFE - Agencia de noticias",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZURtc21GNWFBTG1jTVEtQ1h0UndDLUdkWjhBZlRoQzJLZWtoTHNiVFRLU1lwcDI5MEpMc2JadnJmRmp1XzU1c0JfUmlLclY1eUJZdUtiS1RRSHlHUXZmUVl3NTVPVUVkUGE3S3BUS1QzcW1PQk9RLVR6UUpheE5TV3Z3?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-11-09T23:11:58+00:00",
+      "extracto": "Macron reúne a gobiernos y empresas tecnológicas para impulsar la seguridad de la inteligencia artificial EFE - Agencia de noticias"
+    },
+    {
+      "titulo": "Pacto Pyme, la alianza que abre 500 becas de IA para pymes - El Ecosistema Startup",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTjdzWU9FNGhEaFlzMVdvRjJlTGZjZVZxNkJ1RlZGakxxYnpKQUxyZzNnMmZvdGJwQ25paFFmdTRhVzhveHJXVDN3S0ZqeGRYVnhBNmI2aVB2U3RlSEpyX3Q5Tmh3di0zVUo3SzBTcXBLWjhmWnl0YnRKQWNYLVE4c2xzblIzWXZtSVFCQ05uY0JDUQ?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-11-10T18:22:00+00:00",
+      "extracto": "Pacto Pyme, la alianza que abre 500 becas de IA para pymes El Ecosistema Startup"
+    },
+    {
+      "titulo": "Un test gratuito mide cómo utilizan las empresas la Inteligencia Artificial - Espacio Dircom",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR216cFk3QTFOSWZjQjFndTRfbWJSM0JibVRyalRIVjAtdmVFOGF6SDJDbDIySTFOeHFwU0swT1pOREVNX0piSGZlb2FuWmJnMEdsXzBjd2NDa1JySktsYmVMWmhhNnIxYTZaRU9iazMyR1FRemx4ZWpXbS0tSW1URjhOOFpNckc3OEdzTk9MdXNQci1qUjV5aWJ1bHdWbDFOZWFfT0kya3A5Mm9iVjdyZWR1ZmpJMWNHenpsZXpGZEJuSFhCVkh0V3dR?oc=5",
+      "fuente": "GN — IA y negocios (ES)",
+      "categoria": "business",
+      "fecha": "2026-11-10T19:48:45+00:00",
+      "extracto": "Un test gratuito mide cómo utilizan las empresas la Inteligencia Artificial Espacio Dircom"
     }
   ]
 }

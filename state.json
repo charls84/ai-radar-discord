@@ -1,20 +1,5 @@
 {
   "vistos": [
-    "596d7cde3a113a67",
-    "22f952f27a066665",
-    "dac7ca2801da60d0",
-    "2b6907865b06b235",
-    "16ce72832eeb2c55",
-    "459a57b4750adf48",
-    "22643d6fcb195220",
-    "079e661c04cec0b0",
-    "13d62ca6fcfd55d7",
-    "e7b9d12d1b3a7eb0",
-    "4bad5afe01a19f79",
-    "d17d13a0006a776d",
-    "4dd290070848fb61",
-    "a88bddb17214a029",
-    "56dac742ff29ffe2",
     "db98bf59a6c7e420",
     "c42611f0ef99678c",
     "0665c9ef96320eb8",
@@ -1999,129 +1984,24 @@
     "03dc18711538b80e",
     "b7914f2ced35aaae",
     "5968e6ad46201dfe",
-    "8ecb018863ab0401"
+    "8ecb018863ab0401",
+    "c09fbc34b690a7e0",
+    "4b5a18579475772c",
+    "e27db93fcbeea7e8",
+    "3a3a5a34ac5341ea",
+    "358839d52e1ecca7",
+    "333a0abfabb0c2e1",
+    "6aaf2b1e630d607d",
+    "3475b82dafc71dc3",
+    "343b8782e8ecce23",
+    "7f85cfd5507a5504",
+    "34758e85b37f2c06",
+    "d85393446cf4b3b8",
+    "c85d1be868187048",
+    "d4c0c33b5bf40a42",
+    "1233800c1a88a68f"
   ],
   "archivo": [
-    {
-      "titulo": "Australia plans new regulator for artificial intelligence after OpenAI hack - Nikkei Asia",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM2V1VXBUemdrc3RZUEVkdWhqN1paUkN0bzBhQ3BXZUQ3RU95ZFh0VExqMnM2VTg1TUtob0MyNXZpdGJyRTZhZkpzNTIxal9DTFVFUC0xUHVBUUJvd056VDhtZlZRSnl2RFNpN3p0OW83SldCVHhZZ3dscTdUeHg5eGpMMjJnUTZWYzNCSURtT0psY2I1dldZWllVRkNldEp1bFU0Y0Q2ZXAxVzVTUFVrSWJfc25jeVdJbHdqSFVvTk9uSlFsdm85YlBJTE4xWDY0cV8tLVJtdGpqbGc?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-10T03:56:00+00:00",
-      "extracto": "Australia plans new regulator for artificial intelligence after OpenAI hack Nikkei Asia"
-    },
-    {
-      "titulo": "Australia to adopt 'mandatory' AI safeguards - Yahoo News Singapore",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQlNZbEFXOVFNeG16U1FaaHZQbGI2bjllY0dqZXUyYWo4cThIbUtmUWdBTWduRWRNVUdweDlid1h6NDJuSlVyUUZVVXZTcDlPc0ZONjBlWHdhdVZ5blVfMVBwOER5emVnZVZEMUp3NENyMy1UdVd2b1M0NFhHSDBmNG1KQ3I5THc?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-10T02:32:00+00:00",
-      "extracto": "Australia to adopt 'mandatory' AI safeguards Yahoo News Singapore"
-    },
-    {
-      "titulo": "Australia tightens AI oversight rules after OpenAI agent breached government website - Yahoo News Singapore",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaEZZOHgwVDBRRXVCekRlcVhxbXBVcEhUcnU1emZBQkZKZFlhdldOalRRZFVKZFJyRFZCMlJmdE5YZWprRHMzOF9vek1yRFpBLXVoczJpNkVkUU5NSERMMS0yRkc2WUxUcGM5RlJSUGJUOFFMMlNZOXRsdmx3alIxdmpuc2M?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-10T01:32:00+00:00",
-      "extracto": "Australia tightens AI oversight rules after OpenAI agent breached government website Yahoo News Singapore"
-    },
-    {
-      "titulo": "Australia imposes mandatory security measures for artificial intelligence companies - cna.al",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ0dKVVMtUGpnZ1RscGlQOFVhM0ljdWlCejlwOGJRelUxMnNraXlvZjdnRDVEa2hiSEVQSUg0X2R1T1JJWWZwWUVtZERFQW5LTHJFX0dvUXFnT0VmT0NOVHdvSE4tNFBEcEhHS040bEp1aExtTklyWnB4NjhNYzBzOVRwS2pBTE5NX0hzOENhQ3hfYXlOdE9IZkZLdUxPaFlEMEdFMS1GU09nc1czaEhMOTA4SXE0QQ?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-10T07:05:00+00:00",
-      "extracto": "Australia imposes mandatory security measures for artificial intelligence companies cna.al"
-    },
-    {
-      "titulo": "Nvidia falls more than 6 per cent, no longer second biggest company by market value - The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcGtLXzd4d3o3MU05eVVCRjhqZ2szaWdxM0VFRlVuVVJDcmxvYVhyYXlEVDAzUkMzLTNodF83OGtRdy0tdjJhTTJHZ2c2a21PamRVSnhQVTNVZDA0bF9ZYmlQa2RYclVDSTRHNFpvQkhTM0NmY3g3T1cwRlMzSlNSeW91MG5QTGRmOWVZQXU0RzVESmo4anpnUVJBV1NpZkMzVmM2QWZpVWNtQkczeWJhNEd3Tmp2aGx4ZjFHTUFPTHJVNnk5cjVQa25LTUcyR1pWamfSAd8BQVVfeXFMTWxIRndvX0M3MlQ2QXQtb2F1alZhMnBaaFFrVnlkSzlXWFB5eTNFVFNJWmg3aUNCUFlDQlJhcGRkWGNNbkxoTWptT3RWbDFjU1ctN0cwekJpMlg3enZXTC1oV0hvX2pvSXp5dng4aUxOMHhiZno3U250dWIxZ2ZXSUlyVWpWRTdxakM2WU5RQV9waGlYRldkNzFPVXpCdndhbDRXbklQam1qVlJOcHdYY2NwcnMyaUstQWI1U19URWQtbVpoSDJpWEUzMzctY3dDVTNOUWxEaUR1M29ka1VZRQ?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-10T19:27:47+00:00",
-      "extracto": "Nvidia falls more than 6 per cent, no longer second biggest company by market value The New Indian Express"
-    },
-    {
-      "titulo": "Beyond the Cookie: How AI Is Transforming Marketing Performance - ADWEEK",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRk5JdHBhNW54bHVFeXIzdXRjN2N3RGp3RTRGSjM5VkNWMzNCZEZiNXRBTEpJclZNdmlwcDQzS3BWaDJiakxGWjRQekpRRlIxVW9TRWg1aWlQU2tHLXRMRW5VQkVqSDlYRU1NSXdLTFVLNXJkdUpiMFg4eDVzajMtUDJnaDduSU5YY0RFb1BfUzlneDMtQUZ4RERCeTh0U2hNeTQwcg?oc=5",
-      "fuente": "GN — AI growth marketing (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-10T16:25:47+00:00",
-      "extracto": "Beyond the Cookie: How AI Is Transforming Marketing Performance ADWEEK"
-    },
-    {
-      "titulo": "Noteefy Names Erica Espe Vice President of Marketing & Growth, Launches Noteefy Studio - The Golf Wire",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5aDc0YnFrSmpvUC05aDI3Nllnd29qYUZzeFdXemp1Y2lhamVib0I0ZGd6WGxpVDViZFVBc0ZRTWp2czRBSkNTNVhFWkhyRTloYXRWY0QzWUVEeUNiMnp1b3FDd1hNall6amZHYnhkLUdfY3VHcHNsSDQxdjVxQQ?oc=5",
-      "fuente": "GN — AI growth marketing (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-09T19:19:40+00:00",
-      "extracto": "Noteefy Names Erica Espe Vice President of Marketing & Growth, Launches Noteefy Studio The Golf Wire"
-    },
-    {
-      "titulo": "Businesses in ChatGPT Business Hub Live With Click Data",
-      "link": "https://www.seroundtable.com/chatgpt-business-hub-42505.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T18:45:00+00:00",
-      "extracto": "OpenAI has just announced the ChatGPT Business Hub, Businesses in ChatGPT. This business hub offers analytics on mentions, profile views, and, you guessed it, clicks to websites! Yes, OpenAI is showing us how many people click from ChatGPT to our website."
-    },
-    {
-      "titulo": "Google November 2026 Core Update Is Rolling Out",
-      "link": "https://www.seroundtable.com/google-november-2026-core-update-42504.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T18:25:00+00:00",
-      "extracto": "Google officially announced the rollout of the November 2026 core update just now, on Tuesday at around 1:07 pm ET. This core update is expected to take about 2 weeks to roll out. Google said, \"This is a regular update designed to better surface relevant, satisfying content for searchers from all types of sites.\""
-    },
-    {
-      "titulo": "Gemini 4 Carbon Available In Google Search AI Mode",
-      "link": "https://www.seroundtable.com/gemini-4-carbon-google-search-ai-mode-42502.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T16:50:00+00:00",
-      "extracto": "Google released Gemini 4 Carbon, its \"strongest model with frontier performance in cybersecurity capabilities and long-horizon agentic workflows across complex knowledge work, software engineering, and scientific reasoning,\" and it is now available in Google Search via AI Mode for subscribers."
-    },
-    {
-      "titulo": "Yahoo Search Launches Pivot Search, Yahoo Scout App & More",
-      "link": "https://www.seroundtable.com/yahoo-pivot-search-yahoo-scout-42501.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T15:50:00+00:00",
-      "extracto": "Yahoo announced updates across Yahoo Search and Yahoo Scout including that Yahoo Scout is now out of beta and Yahoo Search added Pivot Search. Plus, Scout has now processed over 3 billion answers since it launched earlier this year."
-    },
-    {
-      "titulo": "Daily Search Forum Recap: November 10, 2026",
-      "link": "https://www.seroundtable.com/recap-11-10-2026-42494.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T15:00:00+00:00",
-      "extracto": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google said it can take time for search to understand the unique value of new websites..."
-    },
-    {
-      "titulo": "Google: It Can Take Time To Understand The Unique Value Of New Websites",
-      "link": "https://www.seroundtable.com/google-new-sites-time-value-42489.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T12:51:00+00:00",
-      "extracto": "Google's John Mueller said it can take Google Search some time to understand a new site's \"unique value\" and then rank it accordingly. He said on Bluesky in response to a new site not being fully indexed quickly enough, \"It's a fairly new site, and you've been busy with content - it can take time for the systems to understand the unique value of it all.\""
-    },
-    {
-      "titulo": "Google AI Overview Local Pack Dropping Action Buttons, Photos & Reviews",
-      "link": "https://www.seroundtable.com/google-ai-overview-local-pack-action-buttons-42483.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T12:41:00+00:00",
-      "extracto": "Google is testing removing the action buttons, reviews, photos, etc from the AI Overview version of the local pack. This makes it harder for searchers to visit your website, call your business, get directions and so on, from Google Search."
-    },
-    {
-      "titulo": "Google Ads: Ads With Pay-Per-Lead Goals Terms",
-      "link": "https://www.seroundtable.com/google-ads-with-pay-per-lead-goals-terms-42490.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T12:31:00+00:00",
-      "extracto": "Google Ads is rolling out a new option named \"Ads with pay-per-lead goals terms.\" Advertisers must opt into this setting to activate it."
-    },
     {
       "titulo": "Bing Shopping Personalizing Search Results With Questions",
       "link": "https://www.seroundtable.com/bing-shopping-personalize-questions-42487.html",
@@ -14405,6 +14285,160 @@
       "categoria": "business",
       "fecha": "2026-11-10T19:48:45+00:00",
       "extracto": "Un test gratuito mide cómo utilizan las empresas la Inteligencia Artificial Espacio Dircom"
+    },
+    {
+      "titulo": "ChatGPT, Claude, Gemini and Grok Ran Towns. What Happened?",
+      "link": "https://www.youtube.com/watch?v=qKU4ZPYcSe4",
+      "fuente": "Afterhour Theory",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T13:30:03+00:00",
+      "extracto": "Researchers gave ChatGPT, Claude, Gemini and Grok their own towns of 10 AI agents and left them alone for 15 days. One town ...",
+      "vistas": 1172518,
+      "miniatura": "https://i.ytimg.com/vi/qKU4ZPYcSe4/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "This Is What $6,528 of Claude Fable 5.2 Tokens Can Create in ONE Week",
+      "link": "https://www.youtube.com/watch?v=19bPFaUszM0",
+      "fuente": "Stefan 3D AI",
+      "categoria": "youtube",
+      "fecha": "2026-11-27T12:55:25+00:00",
+      "extracto": "I gave Claude Fable 5.2 one week and 10 billion tokens to build a whole MMORPG world from scratch in the new Unreal Engine ...",
+      "vistas": 820794,
+      "miniatura": "https://i.ytimg.com/vi/19bPFaUszM0/hqdefault.jpg"
+    },
+    {
+      "titulo": "Seriously, Watch This Before You Design Anything With Claude Again",
+      "link": "https://www.youtube.com/watch?v=N-vO8lhdxS4",
+      "fuente": "Chase AI",
+      "categoria": "youtube",
+      "fecha": "2026-11-29T22:23:53+00:00",
+      "extracto": "Try SerpApi for free with 250 search credits: https://serpapi.com/chaseaiguidesnov26 The first 50 viewers to sign up through my ...",
+      "vistas": 190877,
+      "miniatura": "https://i.ytimg.com/vi/N-vO8lhdxS4/hqdefault.jpg"
+    },
+    {
+      "titulo": "4 Insane Motion Graphics Workflows in Fable 5.2 (Free Prompts)",
+      "link": "https://www.youtube.com/watch?v=aI3GJhX8rQs",
+      "fuente": "Higgsfield AI",
+      "categoria": "youtube",
+      "fecha": "2026-11-30T16:35:02+00:00",
+      "extracto": "All Prompts + Free Files: https://higgsfield.ai/s/claude-motion-fable-5-2-higgsfieldai-KVdEEx Try Higgsfield MCP: ...",
+      "vistas": 150034,
+      "miniatura": "https://i.ytimg.com/vi/aI3GJhX8rQs/hqdefault.jpg"
+    },
+    {
+      "titulo": "I Ran a 321B AI Model on a 128MB Laptop for FREE (Claude Code + Ollama)",
+      "link": "https://www.youtube.com/watch?v=vW4OnCrUDWo",
+      "fuente": "Outskill",
+      "categoria": "youtube",
+      "fecha": "2026-11-28T15:55:39+00:00",
+      "extracto": "Every prompt, paste block & notebook: https://www.maitis.ai/library#r062 Mastermind Registration: ...",
+      "vistas": 143812,
+      "miniatura": "https://i.ytimg.com/vi/vW4OnCrUDWo/hqdefault.jpg"
+    },
+    {
+      "titulo": "The Most Valuable Claude Code Training You ll Ever Watch",
+      "link": "https://www.youtube.com/watch?v=7fQU-3e7zh0",
+      "fuente": "Duncan Rogoff | Learn Claude Code",
+      "categoria": "youtube",
+      "fecha": "2026-11-29T16:00:16+00:00",
+      "extracto": "Master Claude Code in 45 Days + all my resources. Only $9. https://www.skool.com/claudecodeclub Most people use Claude ...",
+      "vistas": 116432,
+      "miniatura": "https://i.ytimg.com/vi/7fQU-3e7zh0/hqdefault.jpg"
+    },
+    {
+      "titulo": "Connect Claude to Premiere Pro in 8 Steps",
+      "link": "https://www.youtube.com/watch?v=JAnCyaVWViE",
+      "fuente": "duekneel",
+      "categoria": "youtube",
+      "fecha": "2026-11-29T10:00:00+00:00",
+      "extracto": "Here's how I connected Claude to Adobe Premiere Pro so it can edit right inside my timeline, step by step. Adobe MCP (GitHub): ...",
+      "vistas": 7587,
+      "miniatura": "https://i.ytimg.com/vi/JAnCyaVWViE/hqdefault.jpg"
+    },
+    {
+      "titulo": "SO verbindest du KI mit Loxone #loxone #claude #config #ai #ki #mcp #smarthome #elektriker",
+      "link": "https://www.youtube.com/watch?v=Zaf77KUxaT8",
+      "fuente": "LOXONE",
+      "categoria": "youtube",
+      "fecha": "2026-11-29T11:00:15+00:00",
+      "extracto": "Du bist an einer Partnerschaft mit LOXONE interessiert? Jetzt in nur 2 Minuten online registrieren & sofort als Registered Partner ...",
+      "vistas": 7328,
+      "miniatura": "https://i.ytimg.com/vi/Zaf77KUxaT8/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Master Claude + Figma MCP: 5 Essential Design Workflows",
+      "link": "https://www.youtube.com/watch?v=eezZBVMaBqU",
+      "fuente": "Jan Mraz UX",
+      "categoria": "youtube",
+      "fecha": "2026-11-30T16:57:57+00:00",
+      "extracto": "What if you could use Claude to create design systems, write product specifications, animate interfaces, and turn your Figma ...",
+      "vistas": 1838,
+      "miniatura": "https://i.ytimg.com/vi/eezZBVMaBqU/hqdefault.jpg"
+    },
+    {
+      "titulo": "How to connect Meta Ads to Claude",
+      "link": "https://www.youtube.com/watch?v=QEDoKixHhJQ",
+      "fuente": "Learn With Shopify",
+      "categoria": "youtube",
+      "fecha": "2026-11-28T18:00:33+00:00",
+      "extracto": "Click on the link on screen to watch the full length tutorial Meta AI explained for beginners tutorial. Learn the critical permission ...",
+      "vistas": 2051,
+      "miniatura": "https://i.ytimg.com/vi/QEDoKixHhJQ/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "I Spent 2 Weeks Making A Game With Claude... It s Playable",
+      "link": "https://www.youtube.com/watch?v=rAht11qJka0",
+      "fuente": "Clydiie",
+      "categoria": "youtube",
+      "fecha": "2026-11-28T18:59:03+00:00",
+      "extracto": "HINOMORI v1.1 Out Now - PATCH NOTES (3 Dec 2026) ...",
+      "vistas": 192804,
+      "miniatura": "https://i.ytimg.com/vi/rAht11qJka0/hqdefault.jpg"
+    },
+    {
+      "titulo": "Anthropic Says STOP Building AI Agents (Do This Instead)",
+      "link": "https://www.youtube.com/watch?v=aIFSyVv0lQ8",
+      "fuente": "Brooke Wright - AI Strategist + Educator",
+      "categoria": "youtube",
+      "fecha": "2026-11-26T23:48:06+00:00",
+      "extracto": "Join my community here: https://www.skool.com/wright-mode-membership/about Anthropic's own team is telling people to stop ...",
+      "vistas": 181565,
+      "miniatura": "https://i.ytimg.com/vi/aIFSyVv0lQ8/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Design 2.0 is Unbelievably Good (Master it in 17 min)",
+      "link": "https://www.youtube.com/watch?v=6JkQlMufzGE",
+      "fuente": "Ben AI",
+      "categoria": "youtube",
+      "fecha": "2026-11-27T20:11:16+00:00",
+      "extracto": "The Video, Audio and Image Tool I Use → https://c.benai.co/f5iug-video Get the free Fable 5.2 Design Toolkit (all prompts, skills ...",
+      "vistas": 141970,
+      "miniatura": "https://i.ytimg.com/vi/6JkQlMufzGE/hqdefault.jpg"
+    },
+    {
+      "titulo": "My 5-Step AI Setup (Steal This)",
+      "link": "https://www.youtube.com/watch?v=oeDmO6Z-yns",
+      "fuente": "NetworkChuck",
+      "categoria": "youtube",
+      "fecha": "2026-11-27T12:00:05+00:00",
+      "extracto": "Hostinger's Black Friday deal: the KVM 2 VPS is 67% off, and code NETWORKCHUCK takes another 10% off. Get it here: ...",
+      "vistas": 231118,
+      "miniatura": "https://i.ytimg.com/vi/oeDmO6Z-yns/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Run This New Claude Level FREE Unlimited AI On Your Laptop (3-Step Setup)",
+      "link": "https://www.youtube.com/watch?v=LLIMRXL7zS4",
+      "fuente": "Vaibhav Sisinty",
+      "categoria": "youtube",
+      "fecha": "2026-11-30T14:51:33+00:00",
+      "extracto": "Get the free Inkling Laptop Kit (every setting we used, every prompt from this video, the slip fixes and the Mode Maker recipe) in ...",
+      "vistas": 133224,
+      "miniatura": "https://i.ytimg.com/vi/LLIMRXL7zS4/hqdefault.jpg"
     }
   ]
 }

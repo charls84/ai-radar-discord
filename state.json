@@ -1,14 +1,5 @@
 {
   "vistos": [
-    "db98bf59a6c7e420",
-    "c42611f0ef99678c",
-    "0665c9ef96320eb8",
-    "bb6b41e195f58a92",
-    "9aab0babc541cfc6",
-    "346b09d1fedfabf2",
-    "5cef21bfa625bc08",
-    "701b42ba123420d6",
-    "bc54bb9591e6ec97",
     "9a1445af6e343d23",
     "13b1ee325d508478",
     "8e2da98522ec79f1",
@@ -1999,81 +1990,18 @@
     "d85393446cf4b3b8",
     "c85d1be868187048",
     "d4c0c33b5bf40a42",
-    "1233800c1a88a68f"
+    "1233800c1a88a68f",
+    "0dd551b4658ec018",
+    "49cd352354d93d9b",
+    "9ed57d9397f50188",
+    "ca2475fd12826803",
+    "84cf391305ad13e3",
+    "3fc145e6a89254b8",
+    "f6b1cc452eeaf320",
+    "1244d13eb1d5c6de",
+    "a0480b282eea0574"
   ],
   "archivo": [
-    {
-      "titulo": "Bing Shopping Personalizing Search Results With Questions",
-      "link": "https://www.seroundtable.com/bing-shopping-personalize-questions-42487.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T12:21:00+00:00",
-      "extracto": "Microsoft Bing is testing asking searchers questions to personalize the shopping search results. In a test, Bing will show you questions and say, \"Let's personalize your results,\" then ask you a number of questions to fine-tune your shopping search results."
-    },
-    {
-      "titulo": "Filter Google Product Results For Non-Incentivized Reviews",
-      "link": "https://www.seroundtable.com/google-product-non-incentivized-reviews-42491.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T12:11:00+00:00",
-      "extracto": "You can now filter your product results to show non-incentivized reviews only. When you click on a product in the search results, either normal search or AI Mode, the product listing detail panel will show up on the right, and for there, you can filter the reviews to show \"Non-incentivized only.\""
-    },
-    {
-      "titulo": "ChatGPT Ads While It Creates Your Image Live",
-      "link": "https://www.seroundtable.com/openai-chatgpt-ads-visual-ads-42493.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T10:45:00+00:00",
-      "extracto": "OpenAI announced a month ago that it would release a \"new visual ad format in ChatGPT\" to show ads while ChatGPT makes images for users. Well, that ad format seems to be live - because if you ask ChatGPT to make an image, it will show an ad while the image is being generated."
-    },
-    {
-      "titulo": "21 types of emails explained (with tips & examples)",
-      "link": "https://www.twilio.com/en-us/blog/insights/5-email-types-explained-with-examples",
-      "fuente": "Twilio Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-09T00:00:00+00:00",
-      "extracto": "21 types of emails explained, including welcome, transactional, promotional, and newsletter emails, with tips and examples for each."
-    },
-    {
-      "titulo": "Speed to a person isn't an AI failure: It may be it’s best feature",
-      "link": "https://www.twilio.com/en-us/blog/insights/speed-to-person-is-not-AI-failure",
-      "fuente": "Twilio Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-09T00:00:00+00:00",
-      "extracto": "Don't trap users inside an AI container to save a few dollars. Building a friction-free \"escape hatch\" doesn't just improve CSAT; it fundamentally makes your AI perform better."
-    },
-    {
-      "titulo": "The AI race is actually a context race",
-      "link": "https://www.twilio.com/en-us/blog/insights/ai-race-is-context-race",
-      "fuente": "Twilio Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-09T00:00:00+00:00",
-      "extracto": "Collecting data isn't enough to succeed in the AI era. You must to be able to connect it—and turn it into context that humans and AI can actually use."
-    },
-    {
-      "titulo": "Superhuman Docs (formerly Coda) vs. Notion: Which is best? [2026]",
-      "link": "https://zapier.com/blog/coda-vs-notion",
-      "fuente": "Zapier Blog",
-      "categoria": "dxw",
-      "fecha": "2027-11-10T05:00:00+00:00",
-      "extracto": "I've been using Notion to take notes and organize my life for a few years now. As you might expect with a popular app like Notion, there are quite a few alternatives these days. Superhuman Docs (formerly known as Coda) might be the clearest 1:1 substitute for Notion if you're looking to try something new. I compared Notion against Coda for a prior version of this article. A lot has changed since then: Coda is now part of a larger suite of connect..."
-    },
-    {
-      "titulo": "The 6 best landing page builders in 2026",
-      "link": "https://zapier.com/blog/best-landing-page-builders",
-      "fuente": "Zapier Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T16:31:00+00:00",
-      "extracto": "In marketing terms, landing pages are more than just stripped-down websites. They're one-page sites with a specific focus, like promoting your product or getting customers to sign up for your newsletter. You can almost think of them as an interactive online business card or flyer for you or your business. In particular, landing pages are a great way to target different customer segments with tailored information. I use one to list some of my best..."
-    },
-    {
-      "titulo": "What is Claude Mythos? And how is if different from Claude Fable?",
-      "link": "https://zapier.com/blog/claude-mythos",
-      "fuente": "Zapier Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T04:00:00+00:00",
-      "extracto": "On April 7, 2026, Claude Mythos Preview was officially announced, but it was apparently too dangerous to release. According to Anthropic, Claude Mythos represented a unique cybersecurity threat (they claimed that \"the fallout—for economies, public safety, and national security—could be severe.\") Instead of releasing Mythos to the general public, they spun up Project Glasswing, a cybersecurity initiative that also involved some big-name companies...."
-    },
     {
       "titulo": "Build Safer n8n Agents and Workflows with Google Gemini 4 Carbon",
       "link": "https://blog.n8n.io/build-safer-n8n-agents-and-workflows-with-google-gemini-4-carbon/",
@@ -14439,6 +14367,99 @@
       "extracto": "Get the free Inkling Laptop Kit (every setting we used, every prompt from this video, the slip fixes and the Mode Maker recipe) in ...",
       "vistas": 133224,
       "miniatura": "https://i.ytimg.com/vi/LLIMRXL7zS4/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Opus बनाम फिटनेस कोच",
+      "link": "https://www.youtube.com/watch?v=QaRJyaLaar8",
+      "fuente": "Professor Of AI",
+      "categoria": "youtube",
+      "fecha": "2026-11-28T14:42:12+00:00",
+      "extracto": "",
+      "vistas": 1834871,
+      "miniatura": "https://i.ytimg.com/vi/QaRJyaLaar8/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Anthropic Just Killed AI Agents - EVERYTHING You Need to Know",
+      "link": "https://www.youtube.com/watch?v=fBSI3HLoxWc",
+      "fuente": "Christian Peverelli",
+      "categoria": "youtube",
+      "fecha": "2026-11-28T03:30:39+00:00",
+      "extracto": "FREE Skills: https://www.skool.com/wearenocode TOOLS AI Coding: Claude Code: https://claude.ai/referral/hNMjMWDmiA ...",
+      "vistas": 549674,
+      "miniatura": "https://i.ytimg.com/vi/fBSI3HLoxWc/hqdefault.jpg"
+    },
+    {
+      "titulo": "How to fix your vibe-coded brain",
+      "link": "https://www.youtube.com/watch?v=fqGS1raEoeE",
+      "fuente": "bigboxSWE",
+      "categoria": "youtube",
+      "fecha": "2026-11-27T12:24:52+00:00",
+      "extracto": "Thank you to WorkOS for sponsoring! Check them out at http://bigboxswe.dev/workos Music as usual gatekept References Twitter ...",
+      "vistas": 285828,
+      "miniatura": "https://i.ytimg.com/vi/fqGS1raEoeE/hqdefault.jpg"
+    },
+    {
+      "titulo": "Os Engenheiros da Anthropic Pararam de Criar Agentes de IA (Veja o Que Eles Usam Agora)",
+      "link": "https://www.youtube.com/watch?v=FcKzRHRuC9A",
+      "fuente": "Factual",
+      "categoria": "youtube",
+      "fecha": "2026-11-28T15:31:13+00:00",
+      "extracto": "Dois engenheiros da Anthropic subiram num palco e disseram: nós paramos de construir agentes e começamos a construir skills.",
+      "vistas": 274720,
+      "miniatura": "https://i.ytimg.com/vi/FcKzRHRuC9A/hqdefault.jpg"
+    },
+    {
+      "titulo": "Clase 02 – Del cowork a claude code: automatiza tareas y crea proyectos sin programar",
+      "link": "https://www.youtube.com/watch?v=tz8g27v0Xsw",
+      "fuente": "Daxus Latam",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T03:04:43+00:00",
+      "extracto": "Inscripciones: https://www.daxus.com/master-cl?utm_source=d-live2 Grupo de WhatsApp de la inmersión: ...",
+      "vistas": 101916,
+      "miniatura": "https://i.ytimg.com/vi/tz8g27v0Xsw/hqdefault.jpg"
+    },
+    {
+      "titulo": "Думал что нашел замену Клоду #ai #astra #claude #fable #opus #vibecoding #claudecode",
+      "link": "https://www.youtube.com/watch?v=pY2oXZbKsdI",
+      "fuente": "MYSELF",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T14:23:49+00:00",
+      "extracto": "",
+      "vistas": 160030,
+      "miniatura": "https://i.ytimg.com/vi/pY2oXZbKsdI/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Artlist AI: Kling 4.0 + MCP Complete Workflow (Image, Video Voiceover)",
+      "link": "https://www.youtube.com/watch?v=AWmgqLqKKdU",
+      "fuente": "AI Zayan",
+      "categoria": "youtube",
+      "fecha": "2026-12-03T00:36:09+00:00",
+      "extracto": "Discover the power of Artlist AI, Kling 4.0, and MCP integration in this complete step-by-step tutorial! Learn how to create ...",
+      "vistas": 36409,
+      "miniatura": "https://i.ytimg.com/vi/AWmgqLqKKdU/hqdefault.jpg"
+    },
+    {
+      "titulo": "How good is AI at CAD design?",
+      "link": "https://www.youtube.com/watch?v=tXCgog-LRwM",
+      "fuente": "3D Printer Academy",
+      "categoria": "youtube",
+      "fecha": "2026-11-28T04:37:44+00:00",
+      "extracto": "In this video we'll see how good AI actually is at designing things for 3D printing. We'll have it redesign one of our favorite ...",
+      "vistas": 264602,
+      "miniatura": "https://i.ytimg.com/vi/tXCgog-LRwM/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Just KILLED Architects 🤯",
+      "link": "https://www.youtube.com/watch?v=ZuITVAegdl0",
+      "fuente": "Abhijay Arora",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T18:15:29+00:00",
+      "extracto": "Claude can turn a photo of any floor plan into a 3D house you can walk through Subscribe and comment “X” and I'll send you ...",
+      "vistas": 216591,
+      "miniatura": "https://i.ytimg.com/vi/ZuITVAegdl0/hqdefault.jpg",
+      "short": true
     }
   ]
 }

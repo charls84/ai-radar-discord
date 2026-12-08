@@ -1,28 +1,5 @@
 {
   "vistos": [
-    "298a66a146fa6aa1",
-    "9b7d6677992e385c",
-    "5079327c7cc51e0a",
-    "c8fc36725edc4016",
-    "7179a7bba76ee2e8",
-    "eaf62a90182a63b0",
-    "7de54e51b5595bab",
-    "6a4074486515c014",
-    "5d3764f6ae26948f",
-    "cc785fdaffd5adad",
-    "ee3665f5dc717681",
-    "16eaffc1a25b1b91",
-    "ef1f16d430437ce4",
-    "4359994ebd1eafd4",
-    "862b6b76f2a3f627",
-    "59dfa4875ece3754",
-    "75c7ee7437ec7c0d",
-    "77a7ce670b8cd0eb",
-    "3a3ea46b43b8fa68",
-    "5f96a0ebfa7b0c58",
-    "86d65d7eaaf355db",
-    "48698e4b7f58b6ab",
-    "379ff4a1589d29db",
     "32162507437a4a58",
     "f91cc2935a5d30c6",
     "cc5ba303537b7d8f",
@@ -1999,199 +1976,32 @@
     "5a37986e1a2833d6",
     "cb1fe9ada1a2a19f",
     "d0c66f2620b0003c",
-    "ed2d801c6b4c28de"
+    "ed2d801c6b4c28de",
+    "f17442fccfaf1ee5",
+    "51826bc093562d8c",
+    "965b1c1a82df1399",
+    "fd39cedcef3f0fb4",
+    "e25fc4af0d5ca944",
+    "1e7c352361593188",
+    "95899a1a91ee7e05",
+    "33c231560c6a069b",
+    "66f33c4a3cf586e6",
+    "961df3b55ac7d97e",
+    "ac9fa6b042a943ff",
+    "5b3b2b6099ece26c",
+    "ba3866ea062b704b",
+    "e4ef17a2c702a4f9",
+    "eb986c9f3ac31326",
+    "8fb2ce74f20f6537",
+    "10a1f129c3041b2b",
+    "a5d919f849a6573f",
+    "d0fd7183daa2e1f3",
+    "13747ca453396e2e",
+    "9ec4462e3415778c",
+    "09754696f7cc7d9d",
+    "462cb059b79f975e"
   ],
   "archivo": [
-    {
-      "titulo": "openring",
-      "link": "https://www.producthunt.com/products/openring",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T01:26:14+00:00",
-      "extracto": "Open-source voice AI agents with no platform fee Discussion | Link"
-    },
-    {
-      "titulo": "Tokens by UI Colors",
-      "link": "https://www.producthunt.com/products/tokens-by-ui-colors",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-09T17:29:48+00:00",
-      "extracto": "Build your product’s visual language with design tokens Discussion | Link"
-    },
-    {
-      "titulo": "ZUS",
-      "link": "https://www.producthunt.com/products/zus-2",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-09T17:01:49+00:00",
-      "extracto": "AI-native IDE: agents code with human review Discussion | Link"
-    },
-    {
-      "titulo": "SideKick By Open",
-      "link": "https://www.producthunt.com/products/open-for-sales",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-09T12:59:46+00:00",
-      "extracto": "“Claude, but for your product” is here. Discussion | Link"
-    },
-    {
-      "titulo": "Daytwo",
-      "link": "https://www.producthunt.com/products/daytwo-2",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-09T15:17:34+00:00",
-      "extracto": "Let your team change your custom site without touching code Discussion | Link"
-    },
-    {
-      "titulo": "CollaboTokyo",
-      "link": "https://www.producthunt.com/products/collabotokyo",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-09T06:24:12+00:00",
-      "extracto": "Explore a virtual Tokyo to network, market, and collaborate Discussion | Link"
-    },
-    {
-      "titulo": "OpenVibe",
-      "link": "https://www.producthunt.com/products/openvibe-2",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-09T17:34:57+00:00",
-      "extracto": "A canvas of real terminals for your AI coding agents Discussion | Link"
-    },
-    {
-      "titulo": "Wipecraft",
-      "link": "https://www.producthunt.com/products/wipecraft",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-09T11:50:59+00:00",
-      "extracto": "Mac System Data cleaner with on-device AI mode Discussion | Link"
-    },
-    {
-      "titulo": "Inspo by Context.dev",
-      "link": "https://www.producthunt.com/products/context-dev",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-09T21:48:31+00:00",
-      "extracto": "Real website inspiration for your coding agent Discussion | Link"
-    },
-    {
-      "titulo": "Seldon",
-      "link": "https://www.producthunt.com/products/seldon",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T01:18:21+00:00",
-      "extracto": "Behavioral QA agents that use your product like customers do Discussion | Link"
-    },
-    {
-      "titulo": "Marketing leadership in 2027: AI and beyond - Think with Google - Google Business Profile",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcVBmazZ1d1huc0JuRDluNmtQTkhVWmRFMGZweTRZaXlHT2RLN3Z5R3YtMS10azNQQk43ZlBIemJLSjZIWGlNckJXbnZwWWtJTk10OUNEN3VBM21Yb19mb1B6akU3RjZTU215My1NY0pNRVl1OU9CZWhOVVlvN05sRlZ1RC13NHQ4azVma3R1ZVlkdWN4Y1JaemtpdGNFRTh6?oc=5",
-      "fuente": "GN — Google Business Profile",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T09:15:13+00:00",
-      "extracto": "Marketing leadership in 2027: AI and beyond - Think with Google Google Business Profile"
-    },
-    {
-      "titulo": "Meta’s AI agent Muse lands on Apple Watch and Android Wear OS - TechCrunch",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbzh6WmhUSU5wU1hZSlFMUDliMXBJZXFGZmcxTGpLZnowMEI1RXluMmVBZUVvWFV4MGltR0J0VTQ3dEVGR3BOdjZDRFU2bUk2WEFhcjgyVmxaSEhvSzFSMTZFMHBkeU5tVWNwQUFnc19uWTdwMkF4OWN2bWdLY0dVM0FjTWhXZXVpaUJWNWgyUUE?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T15:29:30+00:00",
-      "extracto": "Meta’s AI agent Muse lands on Apple Watch and Android Wear OS TechCrunch"
-    },
-    {
-      "titulo": "How a Teams-Native AI Receptionist Makes Automation Feel More Human - CX Today",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUXBqZHB6MUs1STBRVUdCdzBSU2RqSDNEMlJUYXVWZ0VYS3ZNeS1YYktkSXo5TUVNYzhnc3N1YWt2Tjdmam55LWlFMVFUMXBnc1JtV2gyZGN2dmstLU9sRmVRRFFxMlZBbGlmRnZnY3N6RE5GV29QRkJ5OUwyRmdPaGc0YWV0NWZoWjhwdHBKcTJPbHNKYWFBR0UwaHhuYWYwck9YZWRB?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T10:31:11+00:00",
-      "extracto": "How a Teams-Native AI Receptionist Makes Automation Feel More Human CX Today"
-    },
-    {
-      "titulo": "Modulate accelerates enterprise voice AI with Twilio Ventures investment and new real-time audio intelligence capabilities - GamesBeat",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMkZTa1c4OHVQX0ZzbUowR0JGYlJxdV9oaWdLd09iR1U3VHhJOFk0ZjdnZEJoTU5OREFmTnlGUUQwbW1CZDNpc2xpS2JPNWpmVTlfeGtWUGpmUVRvVWpjX1hyT3RzVFFDaWRNQkZ2Z05HVks5S1pvRUFxRGIzMjJDV3FibnBRekhYellUam1ObDl2QUtBcWs2NjB3cVNMd3o5R0dSQ3pnTmgwUVJ4MTJIM2VDN1luUmlaNlcxNjdJZjgxVDM4WmpuUWR4Ykxub19NakxRclMtRW40b2pMaVE?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T14:30:25+00:00",
-      "extracto": "Modulate accelerates enterprise voice AI with Twilio Ventures investment and new real-time audio intelligence capabilities GamesBeat"
-    },
-    {
-      "titulo": "Sangoma Launches Sonella: Bringing Agentic Voice AI to the Businesses Communications - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ1JmOWV1S2ZqWjF1aFF0MnJyWFJBVER2OHpzb1V5MFZQWDZSWmpKWlZaaEdEQ3VUaWQ2a1MxMGIteGdQWW5Tc0xJdmlwcm4wOXcyYXZiV2RPaG5fQU54eGdzU0lscDVsWlRfX25FMVhrWDBjY3pSd0FWUTlIbU9ESnZWd3M5MGx5c1JMTjE1UEhNeVpNdFYta3l4V1o5ZFY2cEJkbXB5Xzc?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T13:00:00+00:00",
-      "extracto": "Sangoma Launches Sonella: Bringing Agentic Voice AI to the Businesses Communications Yahoo Finance"
-    },
-    {
-      "titulo": "Ellipsis Health Acquires AI Agent Startup Kouper to Expand Scope - Slator",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmSE8ybW16bUh1eXdpcDJFajdPY1NDQThYeWdBWFBOY0xiV0E0eEVFM2lzLUpaaEVXYVRIbVlBZFVGS1NXRU5LdkFleWRPcjhGWkdzTTU3TFFVcGdJNVJTMw?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T12:59:27+00:00",
-      "extracto": "Ellipsis Health Acquires AI Agent Startup Kouper to Expand Scope Slator"
-    },
-    {
-      "titulo": "Comparing Top ElevenLabs Alternatives for Production AI Voice Agents - HackerNoon",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVBZQ3EtT01Va0R2dlFLLUxkTC1pNVFEaThYLTgxVzh6dVBNRWo5dVpIQVdOQjhDbTZ4Y3VvTzdJN2N6LXhReDVUMVZxQjJZR2h4UGpaZlk3QVMyNGc4dEJhZkZCQ2J6TU5aOG5VdFNLWTc0aGRsVTdDeldLN3pId1BJY2ZSc09WVi1UWWtIelJGWUdTcWc?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T03:34:11+00:00",
-      "extracto": "Comparing Top ElevenLabs Alternatives for Production AI Voice Agents HackerNoon"
-    },
-    {
-      "titulo": "Presis Brings Self-Hosted Classification to Boost.ai’s Agent Platform - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOclRQVFZwWFRWUmRQSlBBQnh2czVmQTZFelJ3RE9uenZiN2hMZ29XZGZxbERPZmlTME9DamZjODBsMnNQcndPOVBrUkdVVTRuUk0zeGNaMl9ZZjY5TWFRSDNBSmE1UFNXQTJKdU8yZDEtSWJaYTBrWTFzNHVaRmZKTzI0T1k4dWVHczRoT28yZDRwQ18t?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T11:30:02+00:00",
-      "extracto": "Presis Brings Self-Hosted Classification to Boost.ai’s Agent Platform Unite.AI"
-    },
-    {
-      "titulo": "DIDWW powers Vocal Agent AI’s growth with local phone numbers - GlobeNewswire",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa25UeV9uVDkwLUVnOGJNb3FrS1FIZ1dadkplSVRFSlV3c19BNno0RUR0ZXY3aEluOVYzM1dBbHhSM3l3R2pqRlkyYzY5dkFpcVB6WFRFLUJCN2NVN0tNSHU0UGMxUWJvajBuRnRiOXRwTEFuWFkzYms1eHNfa0hveUZTVGpTOF9HMnliLXlOU1hwM3NtcUVuel9JR3A5clliVXBSTmNwUlkwNlBIcXlFTS1UUzdyXzdrNkRlWFByLXc5dXNqTjdkbjFWdTBFZw?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T10:06:31+00:00",
-      "extracto": "DIDWW powers Vocal Agent AI’s growth with local phone numbers GlobeNewswire"
-    },
-    {
-      "titulo": "Shortcut launches field service management platform - Lawn & Landscape",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNHJaMmJoV01YZUZjS1dGdkZOb2RMaEpjcW5UclpibmpqWEJFUmg3M1pxc0JCRzZwS3ZWcVRSNlBqNUxaXzkxb3BVcTluRmRTOVM1U1lwcjF4MFNscDFLT1VhRUROZ09JYzQzTXpwdXdTUDEwY2VZS3FUTGZ3UUFnSHVNX2tFVTZiRDhGazhWaExpcWEy?oc=5",
-      "fuente": "GN — Home services software",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T14:05:00+00:00",
-      "extracto": "Shortcut launches field service management platform Lawn & Landscape"
-    },
-    {
-      "titulo": "Coloquei o ChatGPT e o Claude pra governar Brasil e Argentina por 20 anos #shorts",
-      "link": "https://www.youtube.com/watch?v=CMWyH3eRaDM",
-      "fuente": "Mago",
-      "categoria": "youtube",
-      "fecha": "2026-11-07T21:00:38+00:00",
-      "extracto": "Coloquei o ChatGPT e o Claude pra governar Brasil e Argentina por 20 anos #shorts #ia #chatgpt #claude.",
-      "vistas": 330785,
-      "miniatura": "https://i.ytimg.com/vi/CMWyH3eRaDM/hqdefault.jpg"
-    },
-    {
-      "titulo": "Claude: Creó el Mismo Juego 4 Veces",
-      "link": "https://www.youtube.com/watch?v=dMgKLI27Ris",
-      "fuente": "Brunelviss Gaming ES",
-      "categoria": "youtube",
-      "fecha": "2026-11-08T20:00:03+00:00",
-      "extracto": "Un YouTuber desafió a la inteligencia artificial Claude a crear el mismo videojuego cuatro veces, dándole diferentes límites de ...",
-      "vistas": 404397,
-      "miniatura": "https://i.ytimg.com/vi/dMgKLI27Ris/hqdefault.jpg"
-    },
-    {
-      "titulo": "ИИ СОЗДАЮТ COUNTER STRIKE | Claude Opus 5.5 vs Kimi K3.1 Pro",
-      "link": "https://www.youtube.com/watch?v=g2VMvlJ3x5Y",
-      "fuente": "НейроЧел+",
-      "categoria": "youtube",
-      "fecha": "2026-11-05T14:30:02+00:00",
-      "extracto": "Получи доступ к Claude и другим нейросетям на FunPay - https://bit.ly/neurochel2 Telegram-канал: ...",
-      "vistas": 229361,
-      "miniatura": "https://i.ytimg.com/vi/g2VMvlJ3x5Y/hqdefault.jpg"
-    },
     {
       "titulo": "Aula 02 - Do Cowork ao Claude Code: Automatize Tarefas e Crie Projetos sem Programar",
       "link": "https://www.youtube.com/watch?v=5qdHT0Arwew",
@@ -14472,6 +14282,247 @@
       "extracto": "I gave Claude and ChatGPT the same rules and the same job, build your own Mortal Kombat II player, and then had them fight ...",
       "vistas": 290041,
       "miniatura": "https://i.ytimg.com/vi/iyuzQE4J2Zg/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Got JEALOUS of ChatGPT?! 😂🤖",
+      "link": "https://www.youtube.com/watch?v=jVCCXL8mgH4",
+      "fuente": "The Haunted Side",
+      "categoria": "youtube",
+      "fecha": "2026-12-01T17:45:41+00:00",
+      "extracto": "Claude Got JEALOUS of ChatGPT?! Claude reportedly refused to count to 100000 until a user threatened to ask ChatGPT ...",
+      "vistas": 497924,
+      "miniatura": "https://i.ytimg.com/vi/jVCCXL8mgH4/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "تحدي الذكاء الاصطناعي في تابز!! (ChatGPT ضد Claude)",
+      "link": "https://www.youtube.com/watch?v=46YXnhTs238",
+      "fuente": "KingoXP",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T16:12:23+00:00",
+      "extracto": "في هذا الفيديو على قناة KingoXP، جمعت بين أشهر أداتين للذكاء الاصطناعي في مواجهة تاريخية داخل لعبة TABS (تابز)! خليت ChatGPT و ...",
+      "vistas": 329301,
+      "miniatura": "https://i.ytimg.com/vi/46YXnhTs238/hqdefault.jpg"
+    },
+    {
+      "titulo": "People Are Doing INSANE Things With Claude (16 Real Examples)",
+      "link": "https://www.youtube.com/watch?v=lFVg0PAgOPo",
+      "fuente": "Brock Mesarich | AI for Non Techies",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T15:05:06+00:00",
+      "extracto": "Connect Higgsfield MCP: https://higgsfield.ai/s/tziuNp People are using Claude for things most of us would never even think to try, ...",
+      "vistas": 315583,
+      "miniatura": "https://i.ytimg.com/vi/lFVg0PAgOPo/hqdefault.jpg"
+    },
+    {
+      "titulo": "🤯 TRUCO CLAUDE PARA PASAR DE UN BOCETO A 3D #ia #Claude #modelado3D #inteligenciaartificial",
+      "link": "https://www.youtube.com/watch?v=APUAJ9m9SmA",
+      "fuente": "maxmaxdata",
+      "categoria": "youtube",
+      "fecha": "2026-12-01T08:43:21+00:00",
+      "extracto": "",
+      "vistas": 281757,
+      "miniatura": "https://i.ytimg.com/vi/APUAJ9m9SmA/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Google Antigravity Just Became a Whole New App (20 New Features You Need to See)",
+      "link": "https://www.youtube.com/watch?v=lOIiZD4iuto",
+      "fuente": "Vaibhav Sisinty",
+      "categoria": "youtube",
+      "fecha": "2026-12-04T16:03:23+00:00",
+      "extracto": "The full Antigravity playbook (54 pages): all 20 features, every command and the exact prompts I used: ...",
+      "vistas": 509421,
+      "miniatura": "https://i.ytimg.com/vi/lOIiZD4iuto/hqdefault.jpg"
+    },
+    {
+      "titulo": "7 GitHub Repos That Make Claude INSANE at Motion Graphics Animations",
+      "link": "https://www.youtube.com/watch?v=7Y656bMpANs",
+      "fuente": "RandomAI",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T11:17:39+00:00",
+      "extracto": "Get my private plug-and-play systems for making high-quality content with Claude: ...",
+      "vistas": 282061,
+      "miniatura": "https://i.ytimg.com/vi/7Y656bMpANs/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Projects Are Completely Different Now",
+      "link": "https://www.youtube.com/watch?v=GruN1EOV1Pw",
+      "fuente": "Skill Leap AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-03T21:33:45+00:00",
+      "extracto": "Claude Projects Library (25 projects ready-to-run): https://clickhubspot.com/3rq8 Get your free AI plan on Futurepedia 2.0: ...",
+      "vistas": 196518,
+      "miniatura": "https://i.ytimg.com/vi/GruN1EOV1Pw/hqdefault.jpg"
+    },
+    {
+      "titulo": "Double Your Wi-Fi Speed With Claude by Running This Prompt That Fixes Your Router",
+      "link": "https://www.youtube.com/watch?v=VDkIMxlTzkM",
+      "fuente": "Nick Automates",
+      "categoria": "youtube",
+      "fecha": "2026-12-03T06:22:00+00:00",
+      "extracto": "People are now hacking their own WiFi with Claude Code. To make it run 10 times faster. And it is completely free. Slow WiFi is ...",
+      "vistas": 171676,
+      "miniatura": "https://i.ytimg.com/vi/VDkIMxlTzkM/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Claude Code hat mir eine unzensierte KI gebaut (so geht s)",
+      "link": "https://www.youtube.com/watch?v=YHZ-ZGUPwrk",
+      "fuente": "Julian Ivanov | KI-Automatisierung",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T16:48:46+00:00",
+      "extracto": "Eigenen Server bei Hostinger mieten (BLACK FRIDAY SALE): https://www.hostinger.com/julianvps (Code JULIANIVANOV für 10 ...",
+      "vistas": 139525,
+      "miniatura": "https://i.ytimg.com/vi/YHZ-ZGUPwrk/hqdefault.jpg"
+    },
+    {
+      "titulo": "AI Agents Are Dead. Claude’s Engineers Are Building These Instead.",
+      "link": "https://www.youtube.com/watch?v=sb6b-3i54aM",
+      "fuente": "AI Edge",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T16:48:15+00:00",
+      "extracto": "Join My NEW Free Skool Community and Claim the Always-On Agent Setup Guide: https://www.skool.com/milesdeutscher All ...",
+      "vistas": 142304,
+      "miniatura": "https://i.ytimg.com/vi/sb6b-3i54aM/hqdefault.jpg"
+    },
+    {
+      "titulo": "8 NEW Gemini Models Incoming, Amazon Ergo is INSANE, Claude Sonnet 5.6 OpenAI in Trouble?! AI NEWS",
+      "link": "https://www.youtube.com/watch?v=qDBTP5VFO9o",
+      "fuente": "WorldofAI",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T09:01:59+00:00",
+      "extracto": "Stop losing leads: try HighLevel free for 14 days. It's the all-in-one AI platform that captures, follows up and closes leads for you, ...",
+      "vistas": 143464,
+      "miniatura": "https://i.ytimg.com/vi/qDBTP5VFO9o/hqdefault.jpg"
+    },
+    {
+      "titulo": "클로드 MCP로 Gmail 연동의 한계, 구글 OAuth로 직접 연결하세요",
+      "link": "https://www.youtube.com/watch?v=-kcIH3dAByI",
+      "fuente": "레인 | AI 바이브코딩",
+      "categoria": "youtube",
+      "fecha": "2026-12-06T08:00:03+00:00",
+      "extracto": "클로드 데스크톱의 MCP 커넥터는 클로드 앱을 거쳐야 해서 외부 대시보드에선 실시간 반영이 어렵고 느려요. 구글 API를 OAuth ...",
+      "vistas": 1340,
+      "miniatura": "https://i.ytimg.com/vi/-kcIH3dAByI/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "MCP Kya Hai? Claude Code Ko GitHub Database Se Jodo! ⚡ (Sirf 4 Steps) #shorts",
+      "link": "https://www.youtube.com/watch?v=ZvfVEk7HSAc",
+      "fuente": "AiCreatorLab",
+      "categoria": "youtube",
+      "fecha": "2026-12-01T10:30:14+00:00",
+      "extracto": "MCP Kya Hai? Claude Code Ko GitHub & Database Se Jodo! ⚡ (Sirf 4 Steps) MCP kya hai, Claude Code MCP tutorial, Model ...",
+      "vistas": 1066,
+      "miniatura": "https://i.ytimg.com/vi/ZvfVEk7HSAc/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Build n8n Workflows with Claude AI! New MCP Server",
+      "link": "https://www.youtube.com/watch?v=bviXUZXeRDw",
+      "fuente": "Abhijeet Kalamkar - Ai Learners India ",
+      "categoria": "youtube",
+      "fecha": "2026-12-05T07:45:40+00:00",
+      "extracto": "Connect Claude AI to n8n using the MCP Server to create, edit, and test workflows. Discover how AI can make building business ...",
+      "vistas": 772,
+      "miniatura": "https://i.ytimg.com/vi/bviXUZXeRDw/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "I Connected Claude To My TradeZella Account… Here’s What I Found",
+      "link": "https://www.youtube.com/watch?v=XUgaL11hyZc",
+      "fuente": "Big Char Trades",
+      "categoria": "youtube",
+      "fecha": "2026-12-01T16:38:08+00:00",
+      "extracto": "In this video, I walk you through connecting Claude to TradeZella using its MCP integration and analyze my real trading journal so ...",
+      "vistas": 572,
+      "miniatura": "https://i.ytimg.com/vi/XUgaL11hyZc/hqdefault.jpg"
+    },
+    {
+      "titulo": "You can now have Claude Code find and download books for you from one of the world s biggest ebook",
+      "link": "https://www.youtube.com/watch?v=Sppzu-p4RkI",
+      "fuente": "morensaraev",
+      "categoria": "youtube",
+      "fecha": "2026-12-03T16:43:52+00:00",
+      "extracto": "Z-Library just got its own AI agent integration, so Claude Code can find and download books for you. Ask your agent for a book by ...",
+      "vistas": 448,
+      "miniatura": "https://i.ytimg.com/vi/Sppzu-p4RkI/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Cómo conectar Claude con FreeCAD y diseñar piezas 3D con IA",
+      "link": "https://www.youtube.com/watch?v=Sqrpy8PvbO4",
+      "fuente": "Fernandez IT",
+      "categoria": "youtube",
+      "fecha": "2026-12-05T02:00:07+00:00",
+      "extracto": "Claude AI puede conectarse con FreeCAD! En este tutorial te enseño cómo configurar la integración FreeCAD MCP paso a paso ...",
+      "vistas": 509,
+      "miniatura": "https://i.ytimg.com/vi/Sqrpy8PvbO4/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude vs ChatGPT, Gemini e Meta AI: o avião com só três paraquedas",
+      "link": "https://www.youtube.com/watch?v=_skignqyoSM",
+      "fuente": "Lucíola Dutra",
+      "categoria": "youtube",
+      "fecha": "2026-12-04T22:00:24+00:00",
+      "extracto": "Claude vs ChatGPT, Gemini e Meta AI: o avião está caindo e só há três paraquedas para quatro inteligências artificiais.",
+      "vistas": 1334108,
+      "miniatura": "https://i.ytimg.com/vi/_skignqyoSM/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "How Smart People Use AI in 2027 (9 Insane Use Cases)",
+      "link": "https://www.youtube.com/watch?v=bkPkPmwCaU0",
+      "fuente": "Riley Brown",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T23:07:19+00:00",
+      "extracto": "Here are 9 ways I think smart people will use AI in 2027. I show how I use Claude Code to edit videos, how a 1994 Jeep got an AI ...",
+      "vistas": 253902,
+      "miniatura": "https://i.ytimg.com/vi/bkPkPmwCaU0/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude turns a floor plan into a 3D house 🏠 #claude #aitools #3d #architecture",
+      "link": "https://www.youtube.com/watch?v=xZB0vvSePMk",
+      "fuente": "Daniel Pham",
+      "categoria": "youtube",
+      "fecha": "2026-12-01T19:30:06+00:00",
+      "extracto": "",
+      "vistas": 276527,
+      "miniatura": "https://i.ytimg.com/vi/xZB0vvSePMk/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "How AI is being used in medical research",
+      "link": "https://www.youtube.com/watch?v=WPWZ8tqrd3Y",
+      "fuente": "Claude",
+      "categoria": "youtube",
+      "fecha": "2026-12-01T15:19:51+00:00",
+      "extracto": "At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes ...",
+      "vistas": 340418,
+      "miniatura": "https://i.ytimg.com/vi/WPWZ8tqrd3Y/hqdefault.jpg"
+    },
+    {
+      "titulo": "AI CAD Battle: Bridges",
+      "link": "https://www.youtube.com/watch?v=ltA2Tx5EG9E",
+      "fuente": "Kevin Jeffries",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T11:54:58+00:00",
+      "extracto": "I had ChatGPT, Claude, and Gemini compete to design the strongest bridge! #ad Each was printed on my Bambu Lab P2S, which ...",
+      "vistas": 767391,
+      "miniatura": "https://i.ytimg.com/vi/ltA2Tx5EG9E/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Claude Just Killed Architects!",
+      "link": "https://www.youtube.com/watch?v=6UZppHKSv5s",
+      "fuente": "Abhijay Arora",
+      "categoria": "youtube",
+      "fecha": "2026-12-07T05:39:43+00:00",
+      "extracto": "Here's how I turned a floor plan into a 3D walkthrough with Claude Resource ...",
+      "vistas": 221510,
+      "miniatura": "https://i.ytimg.com/vi/6UZppHKSv5s/hqdefault.jpg",
+      "short": true
     }
   ]
 }

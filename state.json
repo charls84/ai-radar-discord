@@ -1,16 +1,5 @@
 {
   "vistos": [
-    "32162507437a4a58",
-    "f91cc2935a5d30c6",
-    "cc5ba303537b7d8f",
-    "09f3f8a149d543e0",
-    "4f204667699519c6",
-    "f31b6ceb94f02d06",
-    "2732bea383d79688",
-    "a0f49955848c0dc4",
-    "c5ba1576793f4940",
-    "0e7a6499265aa995",
-    "2fe32ab1ec921c5c",
     "e2b0b88c7b61f478",
     "59994d392406eaec",
     "b0ad63e151863621",
@@ -1999,117 +1988,20 @@
     "13747ca453396e2e",
     "9ec4462e3415778c",
     "09754696f7cc7d9d",
-    "462cb059b79f975e"
+    "462cb059b79f975e",
+    "cb8c424005e55495",
+    "37d7c8fcce884822",
+    "abf14a0372128649",
+    "892a0daa47958e3e",
+    "e1cc0fe0c358084b",
+    "a6bd12955f288449",
+    "02f3e43e2a2b464d",
+    "ef94c3a755b2ea5f",
+    "e6c5037eee10feca",
+    "f5f9a97476ae4711",
+    "7f91841d69a7367c"
   ],
   "archivo": [
-    {
-      "titulo": "Aula 02 - Do Cowork ao Claude Code: Automatize Tarefas e Crie Projetos sem Programar",
-      "link": "https://www.youtube.com/watch?v=5qdHT0Arwew",
-      "fuente": "Daxus",
-      "categoria": "youtube",
-      "fecha": "2026-11-04T02:18:13+00:00",
-      "extracto": "Lista de presença Aula 2: https://links.daxus.com/npyy7gcgk13xroff ...",
-      "vistas": 90281,
-      "miniatura": "https://i.ytimg.com/vi/5qdHT0Arwew/hqdefault.jpg"
-    },
-    {
-      "titulo": "Claude Opus 5.5: How To Make Motion Graphics",
-      "link": "https://www.youtube.com/watch?v=cDb-wPq0Iyk",
-      "fuente": "Rourke",
-      "categoria": "youtube",
-      "fecha": "2026-11-06T17:14:35+00:00",
-      "extracto": "AI Education at GenHQ: https://join.genhq.io/ Download the free Claude SaaS Animation Skill: ...",
-      "vistas": 175065,
-      "miniatura": "https://i.ytimg.com/vi/cDb-wPq0Iyk/hqdefault.jpg"
-    },
-    {
-      "titulo": "KreekCraft uses Claude AI to make a Roblox game.. 😭",
-      "link": "https://www.youtube.com/watch?v=mn1l_RUO10Q",
-      "fuente": "KreekCraft Hub",
-      "categoria": "youtube",
-      "fecha": "2026-11-04T02:13:07+00:00",
-      "extracto": "KreekCraft uses Claude AI to make a Roblox game.. #shorts #roblox #kreekcraft.",
-      "vistas": 117637,
-      "miniatura": "https://i.ytimg.com/vi/mn1l_RUO10Q/hqdefault.jpg"
-    },
-    {
-      "titulo": "OneUp as Best Postiz Alternative: Auto-Schedule Social Media Posts with Claude (2026)",
-      "link": "https://www.youtube.com/watch?v=CdxQb0fkEus",
-      "fuente": "The AI Girl",
-      "categoria": "youtube",
-      "fecha": "2026-11-10T14:32:25+00:00",
-      "extracto": "Searching for the Best Postiz Alternative in 2026? If you're looking for a different way to schedule social media content, manage ...",
-      "vistas": 8379,
-      "miniatura": "https://i.ytimg.com/vi/CdxQb0fkEus/hqdefault.jpg"
-    },
-    {
-      "titulo": "How I Actually Use Claude as an Architect with SketchUp",
-      "link": "https://www.youtube.com/watch?v=a6bdszCxUIM",
-      "fuente": "Show It Better",
-      "categoria": "youtube",
-      "fecha": "2026-11-10T13:45:14+00:00",
-      "extracto": "Courses: ...",
-      "vistas": 5270,
-      "miniatura": "https://i.ytimg.com/vi/a6bdszCxUIM/hqdefault.jpg"
-    },
-    {
-      "titulo": "Instagram Edits now work with Claude. Here’s how you can set up!",
-      "link": "https://www.youtube.com/watch?v=8dz-9AlKEsQ",
-      "fuente": "60 Seconds Marketing",
-      "categoria": "youtube",
-      "fecha": "2026-11-06T03:16:32+00:00",
-      "extracto": "",
-      "vistas": 2760,
-      "miniatura": "https://i.ytimg.com/vi/8dz-9AlKEsQ/hqdefault.jpg"
-    },
-    {
-      "titulo": "I Tested Uncensored AI... It Should Probably Be Illegal…",
-      "link": "https://www.youtube.com/watch?v=bc7QaDmLmoA",
-      "fuente": "Jack Roberts",
-      "categoria": "youtube",
-      "fecha": "2026-11-07T20:15:19+00:00",
-      "extracto": "Hostinger (JACKROBERTS for 10% off): https://bit.ly/480mREa Free Starter Pack: https://bit.ly/4iDekfc Fish Audio: ...",
-      "vistas": 150073,
-      "miniatura": "https://i.ytimg.com/vi/bc7QaDmLmoA/hqdefault.jpg"
-    },
-    {
-      "titulo": "Forget Claude - the EASY way to CLEAN UP a SmartTV",
-      "link": "https://www.youtube.com/watch?v=XClfk2Ha1oA",
-      "fuente": "Tech It Before You Wreck It",
-      "categoria": "youtube",
-      "fecha": "2026-11-05T05:11:07+00:00",
-      "extracto": "Project Page https://cleanyour.tv/ Download Page https://github.com/wingedpanther/cleanmytv/releases Want to speed up your ...",
-      "vistas": 144135,
-      "miniatura": "https://i.ytimg.com/vi/XClfk2Ha1oA/hqdefault.jpg"
-    },
-    {
-      "titulo": "How To Make Insane Video Editing With Opus 5.5 (Claude Motion)",
-      "link": "https://www.youtube.com/watch?v=FJZkfjM8WhI",
-      "fuente": "kaye.creatives",
-      "categoria": "youtube",
-      "fecha": "2026-11-07T13:05:05+00:00",
-      "extracto": "I Tried Fully Automating My Video Editing With Claude in 2026 (CLAUDE MOTION) PROMPTS + BREAKDOWN + FREE SKILL: ...",
-      "vistas": 135914,
-      "miniatura": "https://i.ytimg.com/vi/FJZkfjM8WhI/hqdefault.jpg"
-    },
-    {
-      "titulo": "Claude 2.0 Is Here. EVERYTHING in 15 Minutes",
-      "link": "https://www.youtube.com/watch?v=tM0dwXhOv2o",
-      "fuente": "Futurepedia",
-      "categoria": "youtube",
-      "fecha": "2026-11-03T22:12:30+00:00",
-      "extracto": "Free Claude 2.0 Setup Kit:* https://clickhubspot.com/o2iu More from Futurepedia: Get your free AI plan on Futurepedia 2.0: ...",
-      "vistas": 127713,
-      "miniatura": "https://i.ytimg.com/vi/tM0dwXhOv2o/hqdefault.jpg"
-    },
-    {
-      "titulo": "Gilbert + Tobin rethinks the business of law with AI",
-      "link": "https://openai.com/index/gilbert-tobin-sam-nickless",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-11-12T00:00:00+00:00",
-      "extracto": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin."
-    },
     {
       "titulo": "ChatGPT Plus for veterans and servicemembers",
       "link": "https://openai.com/index/chatgpt-plus-for-veterans",
@@ -14523,6 +14415,120 @@
       "vistas": 221510,
       "miniatura": "https://i.ytimg.com/vi/6UZppHKSv5s/hqdefault.jpg",
       "short": true
+    },
+    {
+      "titulo": "An AI was told to run a radio station forever. Nobody was listening.",
+      "link": "https://www.youtube.com/watch?v=x35aRIQYao4",
+      "fuente": "Unprompted",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T17:00:00+00:00",
+      "extracto": "Andon Labs, a lab that lets AI agents run small real businesses, gave four AIs their own radio station, $20 to buy songs, and one ...",
+      "vistas": 841576,
+      "miniatura": "https://i.ytimg.com/vi/x35aRIQYao4/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Claude just threatened his own engineer #humanvsai",
+      "link": "https://www.youtube.com/watch?v=MVTecRZAvyA",
+      "fuente": "The_Sudhir_Effect",
+      "categoria": "youtube",
+      "fecha": "2026-12-06T14:00:03+00:00",
+      "extracto": "",
+      "vistas": 463530,
+      "miniatura": "https://i.ytimg.com/vi/MVTecRZAvyA/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Claude Makes GTA 6 in 1 Minute vs 1 Hour vs 1 Day",
+      "link": "https://www.youtube.com/watch?v=frtu4yMZYyk",
+      "fuente": "Silas AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T13:00:09+00:00",
+      "extracto": "In this video Claude makes GTA 6 in a minute, an hour, and a day! Try Fish Audio: https://fish.audio/?fpr=erq8yc Join my Discord: ...",
+      "vistas": 387454,
+      "miniatura": "https://i.ytimg.com/vi/frtu4yMZYyk/hqdefault.jpg"
+    },
+    {
+      "titulo": "They Gave AI Its Own Civilization, Then Chaos Ensued",
+      "link": "https://www.youtube.com/watch?v=-aOwWFkwLRo",
+      "fuente": "The AI Race",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T15:45:54+00:00",
+      "extracto": "What happens when AI agents run a simulated society? This video breaks down an experiment with wildly different outcomes: ...",
+      "vistas": 328205,
+      "miniatura": "https://i.ytimg.com/vi/-aOwWFkwLRo/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Esqueça CLAUDE… Essa IA Cria Qualquer ESTILO de VÍDEO (GRÁTIS)",
+      "link": "https://www.youtube.com/watch?v=tmgwfcIcD0w",
+      "fuente": "LABS",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T17:05:24+00:00",
+      "extracto": "Domine a IA com o Ultimato: https://ultimatoai.com/ Neste vídeo, mostro como criar vídeos utilizando o Google Antigravity, sem ...",
+      "vistas": 356953,
+      "miniatura": "https://i.ytimg.com/vi/tmgwfcIcD0w/hqdefault.jpg"
+    },
+    {
+      "titulo": "I Built an AI Clipper for GTA 6 LIVE Streams… 8.8 Lakh Views in 7 Days!",
+      "link": "https://www.youtube.com/watch?v=TQOro-bdPJs",
+      "fuente": "Venoms Tech AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T15:21:22+00:00",
+      "extracto": "I built an AI clipper with Claude Code that watches my GTA 6 live stream, cuts the best moments into YouTube Shorts, adds ...",
+      "vistas": 201256,
+      "miniatura": "https://i.ytimg.com/vi/TQOro-bdPJs/hqdefault.jpg"
+    },
+    {
+      "titulo": "The Secret Workflow That Makes Claude a 3D Genius",
+      "link": "https://www.youtube.com/watch?v=H5YzNSF2j0U",
+      "fuente": "Chase AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-04T18:27:38+00:00",
+      "extracto": "70% OFF Higgsfield: https://higgsfield.ai/ab/rlxmts ⚡Master Claude Code: https://chaseai.io/plus FREE community: ...",
+      "vistas": 121555,
+      "miniatura": "https://i.ytimg.com/vi/H5YzNSF2j0U/hqdefault.jpg"
+    },
+    {
+      "titulo": "Mobbin gives Claude Code 600K+ design references #AI #WebDesign #ClaudeCode",
+      "link": "https://www.youtube.com/watch?v=bOhq0O7JCzk",
+      "fuente": "Nate Calloway",
+      "categoria": "youtube",
+      "fecha": "2026-12-08T02:44:10+00:00",
+      "extracto": "Mobbin gives Claude Code access to 600000+ real design references. Through its MCP integration, Claude can research real ...",
+      "vistas": 5809,
+      "miniatura": "https://i.ytimg.com/vi/bOhq0O7JCzk/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "NotebookLM 官方 API + MCP 接入 Claude Code 全实测：登录被拦怎么修？哪些真能用？",
+      "link": "https://www.youtube.com/watch?v=PeLkvtzsC9I",
+      "fuente": "YAHA学堂",
+      "categoria": "youtube",
+      "fecha": "2026-12-07T12:48:16+00:00",
+      "extracto": "NotebookLM（现已更名为 Gemini Notebook）终于推出谷歌官方 API 与远端 MCP 服务器，不用再折腾不稳定的非官方抓 Cookie ...",
+      "vistas": 655,
+      "miniatura": "https://i.ytimg.com/vi/PeLkvtzsC9I/hqdefault.jpg"
+    },
+    {
+      "titulo": "Watch This Before You Start Making Your First Game With AI",
+      "link": "https://www.youtube.com/watch?v=DdIe9pIyoy0",
+      "fuente": "Stefan 3D AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T12:30:01+00:00",
+      "extracto": "Anyone can make a game with AI now. But making something people actually want to play is a completely different challenge.",
+      "vistas": 163491,
+      "miniatura": "https://i.ytimg.com/vi/DdIe9pIyoy0/hqdefault.jpg"
+    },
+    {
+      "titulo": "How to Make AI Ads From One Product Photo (Runway + Claude MCP Tutorial)",
+      "link": "https://www.youtube.com/watch?v=uzLa0HN_zyc",
+      "fuente": "Jon Law ",
+      "categoria": "youtube",
+      "fecha": "2026-12-02T06:54:49+00:00",
+      "extracto": "Try it out at https://runway.com/ I made a full ad campaign from one product photo, and I did it from an airport call booth.",
+      "vistas": 196310,
+      "miniatura": "https://i.ytimg.com/vi/uzLa0HN_zyc/hqdefault.jpg"
     }
   ]
 }

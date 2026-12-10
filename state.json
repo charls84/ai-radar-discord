@@ -1,25 +1,5 @@
 {
   "vistos": [
-    "e2b0b88c7b61f478",
-    "59994d392406eaec",
-    "b0ad63e151863621",
-    "1b9494cfca7109a3",
-    "09e477c8a390696e",
-    "f8b6e3ae0c3fc41c",
-    "a4cad19a3b0a512e",
-    "05610bfd5dabbeb5",
-    "6661c1f876794c54",
-    "2fc5ca82fc608bf4",
-    "661ba11a7b40eab3",
-    "93d0b471cc42b8ba",
-    "84a54a6c26e294df",
-    "416b46a0c2f989af",
-    "c11524dcd4191525",
-    "c2ca62b47cd6e07a",
-    "47f595bcc1dd461a",
-    "a8828d5759a0e54e",
-    "3dc94fdce199a94f",
-    "1a5660120e743b20",
     "9a0e4a0622f0ca06",
     "4fd8fbdc5524734c",
     "9e3d4a1f6106234f",
@@ -1999,169 +1979,29 @@
     "ef94c3a755b2ea5f",
     "e6c5037eee10feca",
     "f5f9a97476ae4711",
-    "7f91841d69a7367c"
+    "7f91841d69a7367c",
+    "e249ed72a630d67f",
+    "148a1030187e3834",
+    "4e5c90ad123a4503",
+    "588a591490857e29",
+    "69df402ac686a776",
+    "c308b0177c6441f3",
+    "4fe7c840bb1e7e72",
+    "2bbe502651186697",
+    "3c73b2057d2038ee",
+    "a202da6ae5ca3964",
+    "b73623bb84fe5d2b",
+    "dc886e37bc8341aa",
+    "c63bf67a55a05783",
+    "16f5aa3e6b1c96e2",
+    "fef16540a56454b8",
+    "5ae9fa952a13828d",
+    "1b214342c53503b9",
+    "6184149ec415a6d4",
+    "c8b67b5080efa212",
+    "7ab40520f271c277"
   ],
   "archivo": [
-    {
-      "titulo": "ChatGPT Plus for veterans and servicemembers",
-      "link": "https://openai.com/index/chatgpt-plus-for-veterans",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-11-11T08:00:00+00:00",
-      "extracto": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers."
-    },
-    {
-      "titulo": "JioStar’s chief architect on AI discovery at 500M-user scale",
-      "link": "https://openai.com/index/jiostar-vijay-seshadri",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-11-11T00:00:00+00:00",
-      "extracto": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production."
-    },
-    {
-      "titulo": "Singapore Airlines elevates travel & work with OpenAI technology",
-      "link": "https://openai.com/index/singapore-airlines-travel-work",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-11-10T08:00:00+00:00",
-      "extracto": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot."
-    },
-    {
-      "titulo": "Cogent and OpenAI build cyber defense factories for enterprises",
-      "link": "https://openai.com/index/cogent-security",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-11-10T00:00:00+00:00",
-      "extracto": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents."
-    },
-    {
-      "titulo": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-      "fuente": "Google AI Blog",
-      "categoria": "releases",
-      "fecha": "2026-11-11T18:00:00+00:00",
-      "extracto": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions."
-    },
-    {
-      "titulo": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
-      "fuente": "Google AI Blog",
-      "categoria": "releases",
-      "fecha": "2026-11-11T16:00:00+00:00",
-      "extracto": "Tabletop is a new Google Labs experiment for group collaboration. Build interactive itineraries, polls, and brackets with your team. Join the waitlist."
-    },
-    {
-      "titulo": "Experience the art and legacy of Dr. Esther Mahlangu",
-      "link": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/",
-      "fuente": "Google AI Blog",
-      "categoria": "releases",
-      "fecha": "2026-11-11T09:00:00+00:00",
-      "extracto": "A portrait of Dr Nontobeko Ntombela, Senior Lecturer, Department of Curatorial, Public and Visual Cultures, Wits School of Arts, University of the Witwatersrand"
-    },
-    {
-      "titulo": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-      "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-      "fuente": "Google DeepMind",
-      "categoria": "releases",
-      "fecha": "2026-11-11T15:00:15+00:00",
-      "extracto": "Predicting how DNA sequences and their variations impact specific human cell types and disease."
-    },
-    {
-      "titulo": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
-      "link": "https://huggingface.co/blog/qvac/botpsy",
-      "fuente": "Hugging Face Blog",
-      "categoria": "releases",
-      "fecha": "2026-11-11T05:01:16+00:00",
-      "extracto": ""
-    },
-    {
-      "titulo": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-      "link": "https://huggingface.co/blog/token-pooling",
-      "fuente": "Hugging Face Blog",
-      "categoria": "releases",
-      "fecha": "2026-11-11T00:00:00+00:00",
-      "extracto": ""
-    },
-    {
-      "titulo": "CoreWeave turns to customer prepayments, shorter contracts to fund AI growth",
-      "link": "https://techcrunch.com/2026/11/11/coreweave-turns-to-customer-prepayments-shorter-contracts-to-fund-ai-growth/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-11T19:54:00+00:00",
-      "extracto": "CoreWeave is increasingly asking customers to pay upfront, borrowing against specific contracts, and even looking to short-term deals that could lead to higher prices, according to the company’s third-quarter earnings."
-    },
-    {
-      "titulo": "With $720M round, Britain’s Fractile gets a leg up in the race for AI chips",
-      "link": "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-11T19:34:55+00:00",
-      "extracto": "Fractile has now become one of the top-funded players in the race for purpose-built AI chips."
-    },
-    {
-      "titulo": "Congress to call Jensen Huang in to answer for alleged Chinese spy affair",
-      "link": "https://techcrunch.com/2026/11/11/congress-to-call-jensen-huang-in-to-answer-for-alleged-chinese-spy-affair/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-11T19:22:22+00:00",
-      "extracto": "Nvidia CEO Jensen Huang has until the end of the day Wednesday to answer a call from House Republicans for a closed-door briefing on his affair with alleged Chinese spy."
-    },
-    {
-      "titulo": "Is Jensen Huang’s bad behavior more commonplace than it seems?",
-      "link": "https://techcrunch.com/2026/11/11/is-jensen-huangs-bad-behavior-more-commonplace-than-it-seems/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-11T16:16:07+00:00",
-      "extracto": "“There are a lot of senior people in the industry that know this is happening, and are effectively condoning it,” an investment intel consultant said."
-    },
-    {
-      "titulo": "OpenAI’s quarterly revenue reportedly crosses $10B for the first time",
-      "link": "https://techcrunch.com/2026/11/11/openais-quarterly-revenue-reportedly-crosses-10b-for-the-first-time/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-11T16:14:44+00:00",
-      "extracto": "Sales of $10 billion represents an almost 50% jump from revenue of $6.7 billion the company recorded in the second quarter."
-    },
-    {
-      "titulo": "Databricks’ new AI agent tells CEO Ali Ghodsi the unvarnished truth",
-      "link": "https://techcrunch.com/2026/11/11/databricks-new-ai-agent-tells-ceo-ali-ghodsi-the-unvarnished-truth/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-11T15:00:00+00:00",
-      "extracto": "With Databricks at 12,000 employees, AI Ghodsi is the first to admit that he can't know everyone and that they are unlikely to confess the things that go wrong to him. But he doesn't need them to. He uses Databricks' newly revised Genie agent for that."
-    },
-    {
-      "titulo": "Plurai wants to help AI agents work better using the same approach that helped get self-driving cars to roads",
-      "link": "https://techcrunch.com/2026/11/11/plurai-wants-to-help-ai-agents-work-better-using-the-same-approach-that-helped-get-self-driving-cars-to-roads/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-11T14:00:00+00:00",
-      "extracto": "Like the end-to-end models trained to drive cars, AI agents are probabilistic systems operating in unpredictable environments."
-    },
-    {
-      "titulo": "Nvidia’s crisis has corporate governance experts reaching for the popcorn",
-      "link": "https://techcrunch.com/2026/11/10/nvidias-crisis-has-corporate-governance-experts-reaching-for-the-popcorn/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-11T07:30:51+00:00",
-      "extracto": "The governance experts we talked to say nobody has seen anything like what's unfolding right now."
-    },
-    {
-      "titulo": "OpenAI acquires Odessia, travel startup created by Sonder founder",
-      "link": "https://techcrunch.com/2026/11/10/openai-acquires-odessia-travel-startup-created-by-sonder-founder/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-10T21:08:52+00:00",
-      "extracto": "OpenAI has not yet said what its plans are for the future of travel. But Sonder founder Francis Davidson is a well-known figure in the travel industry."
-    },
-    {
-      "titulo": "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect",
-      "link": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-10T20:52:13+00:00",
-      "extracto": "New York is preparing to enforce its sweeping AI safety law, requiring major developers like OpenAI and Anthropic to register, disclose safety practices, and report critical incidents or face fines."
-    },
     {
       "titulo": "Google’s Tabletop AI experiment lets you build custom collaboration apps",
       "link": "https://www.theverge.com/tech/1031526/google-tabletop-ai-experiment-waitlist-availability",
@@ -14529,6 +14369,218 @@
       "extracto": "Try it out at https://runway.com/ I made a full ad campaign from one product photo, and I did it from an airport call booth.",
       "vistas": 196310,
       "miniatura": "https://i.ytimg.com/vi/uzLa0HN_zyc/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude can’t be touched 😭🙅‍♂️😬",
+      "link": "https://www.youtube.com/watch?v=a5gIotVy1AM",
+      "fuente": "HecticSherlock Gaming",
+      "categoria": "youtube",
+      "fecha": "2026-12-08T20:43:32+00:00",
+      "extracto": "Drop a LIKE and SUBSCRIBE if you enjoyed the video! Remember To Click The Bell so you don't miss an upload ...",
+      "vistas": 2008358,
+      "miniatura": "https://i.ytimg.com/vi/a5gIotVy1AM/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "What Happens When AI Plays Minecraft for a Month? | #chatgpt #gemini #claude",
+      "link": "https://www.youtube.com/watch?v=RKXUIGbAkqY",
+      "fuente": "Fact Casso",
+      "categoria": "youtube",
+      "fecha": "2026-12-08T07:39:40+00:00",
+      "extracto": "\"What Happens When AI Plays Minecraft for a Month?\" | #chatgpt #gemini #claude What happens when ChatGPT, Gemini, and ...",
+      "vistas": 475051,
+      "miniatura": "https://i.ytimg.com/vi/RKXUIGbAkqY/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "ChatGPT vs Claude: Dart through Paris V2 #shorts",
+      "link": "https://www.youtube.com/watch?v=Xe8EAAI3Vb4",
+      "fuente": "Georg",
+      "categoria": "youtube",
+      "fecha": "2026-12-03T18:54:53+00:00",
+      "extracto": "Comment PARIS and I'll DM you the prompt + step-by-step guide Made with Seedance 2.5 on @higgsfield.ai #HiggsfieldCreator ...",
+      "vistas": 490215,
+      "miniatura": "https://i.ytimg.com/vi/Xe8EAAI3Vb4/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Claude got pushed into a forbidden room. Then it lied.",
+      "link": "https://www.youtube.com/watch?v=5tSqVOc1OYA",
+      "fuente": "Unprompted",
+      "categoria": "youtube",
+      "fecha": "2026-12-07T01:00:26+00:00",
+      "extracto": "A simulated house robot run by Claude was told to stay out of one room. The researchers pushed it in. Then its owner asked.",
+      "vistas": 383521,
+      "miniatura": "https://i.ytimg.com/vi/5tSqVOc1OYA/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "AI Cracked the Riemann Hypothesis? No One Understands It",
+      "link": "https://www.youtube.com/watch?v=3LFvIv5T_0c",
+      "fuente": "Juliandailys",
+      "categoria": "youtube",
+      "fecha": "2026-12-06T17:00:35+00:00",
+      "extracto": "Astrophysicist David Kipping says the new AI-built Lean proof of the Riemann hypothesis, a problem open since 1859, is so huge ...",
+      "vistas": 385659,
+      "miniatura": "https://i.ytimg.com/vi/3LFvIv5T_0c/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "AI Has A Secret Language We Can t Decipher #AI #claude #openai",
+      "link": "https://www.youtube.com/watch?v=GE-dmGEKe8g",
+      "fuente": "Brennen Barney",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T00:04:20+00:00",
+      "extracto": "Microsoft's president, Brad Smith, warns that AI agents are beginning to seek out other agents and to talk to each other in a ...",
+      "vistas": 350524,
+      "miniatura": "https://i.ytimg.com/vi/GE-dmGEKe8g/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Nano Banana 3 Just Changed Claude Web Design Forever",
+      "link": "https://www.youtube.com/watch?v=7DuqiSJj5kA",
+      "fuente": "Nate Herk | AI Automation",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T00:28:30+00:00",
+      "extracto": "FREE scrollcraft design skill: ...",
+      "vistas": 212690,
+      "miniatura": "https://i.ytimg.com/vi/7DuqiSJj5kA/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Code Just Became 100% FREE! (Opus 5.5, Fable 5.2 GPT-6 Astra)",
+      "link": "https://www.youtube.com/watch?v=NNnL6pmS3us",
+      "fuente": "RANAsVFX",
+      "categoria": "youtube",
+      "fecha": "2026-12-04T14:21:44+00:00",
+      "extracto": "Copy, click Connect, and just like that — you unlock Claude Opus 5.5, Fable 5.2, Sonnet 5.5, and even OpenAI's GPT-6 Astra ...",
+      "vistas": 152219,
+      "miniatura": "https://i.ytimg.com/vi/NNnL6pmS3us/hqdefault.jpg"
+    },
+    {
+      "titulo": "xQc builds a GTA/Rob Run inspired City with ULTRA Claude code #xqc #roblox #claude #gamedevelopment",
+      "link": "https://www.youtube.com/watch?v=ELXlVrC_axo",
+      "fuente": "CLIPPSTA",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T02:45:52+00:00",
+      "extracto": "",
+      "vistas": 131906,
+      "miniatura": "https://i.ytimg.com/vi/ELXlVrC_axo/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "I Created a Game with Claude Code 5.2! 🤯 AI Game Development Is Next Level! 🚀 #gaming #ai",
+      "link": "https://www.youtube.com/watch?v=ay5_8pNWRBI",
+      "fuente": "MrSauron",
+      "categoria": "youtube",
+      "fecha": "2026-12-07T05:36:39+00:00",
+      "extracto": "What happens when AI meets game development? In this video, I use Claude Code 5.2 to build an exciting playable game ...",
+      "vistas": 130372,
+      "miniatura": "https://i.ytimg.com/vi/ay5_8pNWRBI/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Nvidia just killed Claude Code and Codex",
+      "link": "https://www.youtube.com/watch?v=kG6bSrnGEDo",
+      "fuente": "PedramAI",
+      "categoria": "youtube",
+      "fecha": "2026-12-05T03:41:46+00:00",
+      "extracto": "Nvidia just killed Claude Code and Codex. It launched Nemotron 4, a 100% open source and free AI tool. You get a giant context ...",
+      "vistas": 198522,
+      "miniatura": "https://i.ytimg.com/vi/kG6bSrnGEDo/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "xQc makes a Roblox game in 5 minutes with Claude code🤔#xqc #roblox #claude #gamedevelopment #gaming",
+      "link": "https://www.youtube.com/watch?v=pmgDq9X6UmA",
+      "fuente": "CLIPPSTA",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T01:40:39+00:00",
+      "extracto": "",
+      "vistas": 108112,
+      "miniatura": "https://i.ytimg.com/vi/pmgDq9X6UmA/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "I ve Used CAD for 20 Years. This Claude + SolidCraft Test Blew My Mind",
+      "link": "https://www.youtube.com/watch?v=1mPNgVZgA4U",
+      "fuente": "DraftID",
+      "categoria": "youtube",
+      "fecha": "2026-12-08T05:45:16+00:00",
+      "extracto": "I gave Claude one hand-drawn sketch and it built the part in SolidCraft, the free, open source CAD program. In this Claude and ...",
+      "vistas": 96637,
+      "miniatura": "https://i.ytimg.com/vi/1mPNgVZgA4U/hqdefault.jpg"
+    },
+    {
+      "titulo": "CCDV-P Comic Quiz · 250 Practice Questions with Answers (2 h 35 min)",
+      "link": "https://www.youtube.com/watch?v=rBrekQe6e8g",
+      "fuente": "AI Systems Decoded",
+      "categoria": "youtube",
+      "fecha": "2026-12-06T07:09:01+00:00",
+      "extracto": "250 practice questions for the Claude Certified Developer – Professional (CCDV-P) exam, in one video (2 h 35 min). The quiz ...",
+      "vistas": 6300,
+      "miniatura": "https://i.ytimg.com/vi/rBrekQe6e8g/hqdefault.jpg"
+    },
+    {
+      "titulo": "Give AI the Keys to Your Home Assistant (HA-MCP Setup Guide)",
+      "link": "https://www.youtube.com/watch?v=eBTRwECvjQY",
+      "fuente": "Lazy Tech Geek",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T07:38:29+00:00",
+      "extracto": "http://www.pcbway.com/ Thanks to PCBway for sponsoring this video. Check them out for PCB, CNC, and 3D printing services and ...",
+      "vistas": 8169,
+      "miniatura": "https://i.ytimg.com/vi/eBTRwECvjQY/hqdefault.jpg"
+    },
+    {
+      "titulo": "Apple Watch版Claudeの使い方とレビュー。iPhoneなしで話しかけたら、手首が「秘書」になった。",
+      "link": "https://www.youtube.com/watch?v=YOLeasQUFXw",
+      "fuente": "Leo Tohyama",
+      "categoria": "youtube",
+      "fecha": "2026-12-03T22:13:29+00:00",
+      "extracto": "移動中や手がふさがっているときに、わざわざiPhoneを出さずにAIへ相談できたらと思ったことはありませんか？ Apple Watch版 ...",
+      "vistas": 201542,
+      "miniatura": "https://i.ytimg.com/vi/YOLeasQUFXw/hqdefault.jpg"
+    },
+    {
+      "titulo": "Как мы спасаемся от бана в Claude по его же правилам #shorts",
+      "link": "https://www.youtube.com/watch?v=R6Ty8XV59yE",
+      "fuente": "Нейронки Петра",
+      "categoria": "youtube",
+      "fecha": "2026-12-04T15:02:39+00:00",
+      "extracto": "Claude перебанил нам все учётки, и теперь надо крутить головой на камеру. Ещё и зарубежный документ показывать за ...",
+      "vistas": 116458,
+      "miniatura": "https://i.ytimg.com/vi/R6Ty8XV59yE/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Master Higgsfield AI in 30 Minutes (Full Tutorial)",
+      "link": "https://www.youtube.com/watch?v=9OCjtX42iVs",
+      "fuente": "Higgsfield AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-05T14:46:03+00:00",
+      "extracto": "Higgsfield AI tutorial for beginners: make your first AI video ad from scratch, step by step. All Prompts & Skills: ...",
+      "vistas": 133534,
+      "miniatura": "https://i.ytimg.com/vi/9OCjtX42iVs/hqdefault.jpg"
+    },
+    {
+      "titulo": "jjs devs caught using claude? #roblox #jujutsushenanigans",
+      "link": "https://www.youtube.com/watch?v=P-652lLos94",
+      "fuente": "ExoMan",
+      "categoria": "youtube",
+      "fecha": "2026-12-08T23:31:21+00:00",
+      "extracto": "",
+      "vistas": 121375,
+      "miniatura": "https://i.ytimg.com/vi/P-652lLos94/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Anthropic Just Dropped 6 MASSIVE Features (Master them in 20 minutes)",
+      "link": "https://www.youtube.com/watch?v=s5QNBNHzFEw",
+      "fuente": "Ben AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T16:19:02+00:00",
+      "extracto": "Get the free Claude Apps and Themes Pack (3 apps, the weather theme and every prompt) → https://c.benai.co/cjg6m-free ...",
+      "vistas": 117902,
+      "miniatura": "https://i.ytimg.com/vi/s5QNBNHzFEw/hqdefault.jpg"
     }
   ]
 }

@@ -1,18 +1,5 @@
 {
   "vistos": [
-    "9a0e4a0622f0ca06",
-    "4fd8fbdc5524734c",
-    "9e3d4a1f6106234f",
-    "798e3aa5eeafbffa",
-    "49ba80ba2b796769",
-    "971ce9ba29c603d1",
-    "995f81ce42e98afd",
-    "0109840ddfb4d2d1",
-    "41254da6cf0768ed",
-    "60dcad2fc3448da9",
-    "5c2bd6962f623aac",
-    "b376ee3efd56a395",
-    "1f494d5b974cc839",
     "b6e52a5106c75a0f",
     "7b1d63f351b8cd73",
     "0edec9edeb372119",
@@ -1999,113 +1986,22 @@
     "1b214342c53503b9",
     "6184149ec415a6d4",
     "c8b67b5080efa212",
-    "7ab40520f271c277"
+    "7ab40520f271c277",
+    "495457ccc33b48a5",
+    "668c9f7ad3c23342",
+    "155b995c42c730fb",
+    "0b7f8839bcd46833",
+    "49e1c9e4f475b66c",
+    "7da3ac2395460635",
+    "17fa8361846cfa15",
+    "e2d04f63e94f7746",
+    "16117b7816e348e8",
+    "bbcaa464f7b35d95",
+    "8b2e6f2bc9cc1372",
+    "3e8b69f5a595dd1d",
+    "dff87939a41967bf"
   ],
   "archivo": [
-    {
-      "titulo": "Google’s Tabletop AI experiment lets you build custom collaboration apps",
-      "link": "https://www.theverge.com/tech/1031526/google-tabletop-ai-experiment-waitlist-availability",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-11T16:00:00+00:00",
-      "extracto": "Google has cooked up a new experimental AI tool called Tabletop that generates customized collaborative hubs to help you coordinate with family, and friends. The Tabletop platform shares some visual similarities with workplace management apps like Asana and Monday, but with a built-in AI feature that allows you to vibecode personalized interactive tools by describing [ ]"
-    },
-    {
-      "titulo": "Google’s AlphaGenome 2 zooms in on the cellular roots of disease",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1031524/google-deepmind-alphagenome-2-genetic-ai-model",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-11T15:00:00+00:00",
-      "extracto": "Researchers at Google DeepMind have unveiled a new AI model designed to unravel how changes in our DNA affect different cells, giving scientists a more detailed view of a notoriously difficult problem that could hold important clues to the causes of disease - and point the way to new treatments. AlphaGenome 2 is the successor [ ]"
-    },
-    {
-      "titulo": "Adobe’s AI experiments let you walk around in photos and interview your characters",
-      "link": "https://www.theverge.com/tech/1031505/adobe-max-2026-sneaks-experiments-ai",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-11T14:00:00+00:00",
-      "extracto": "Some of the most impressive tech that Adobe showcases at its annual Max conference each year is the experimental features it's developing, and the latest of those tools are being announced today: they can transform images into explorable 3D scenes, design AI characters by talking to them, and turn photo editing into a copy/paste process. [ ]"
-    },
-    {
-      "titulo": "Taiwan’s chipmaking giant TSMC to invest $1B in Anthropic, OpenAI",
-      "link": "https://arstechnica.com/ai/2026/11/taiwans-chipmaking-giant-tsmc-to-invest-1b-in-anthropic-openai/",
-      "fuente": "Ars Technica AI",
-      "categoria": "news",
-      "fecha": "2026-11-11T18:16:40+00:00",
-      "extracto": "Latest example of the AI boom’s circular financing comes as AI trade wobbles."
-    },
-    {
-      "titulo": "Big Walk used AI to fix a bug. Now the indie gaming world is having a reckoning.",
-      "link": "https://arstechnica.com/gaming/2026/11/big-walk-used-ai-to-fix-a-bug-now-the-indie-gaming-world-is-having-a-reckoning/",
-      "fuente": "Ars Technica AI",
-      "categoria": "news",
-      "fecha": "2026-11-11T17:37:32+00:00",
-      "extracto": "Any amount of AI coding is too much for many Independent Games Festival judges."
-    },
-    {
-      "titulo": "Google DeepMind just mathematically verified key parts of Signal",
-      "link": "https://arstechnica.com/ai/2026/11/signals-encryption-just-passed-an-ai-powered-mathematical-checkup/",
-      "fuente": "Ars Technica AI",
-      "categoria": "news",
-      "fecha": "2026-11-11T14:08:57+00:00",
-      "extracto": "The four-week project hints that AI could make formal verification far more practical."
-    },
-    {
-      "titulo": "Ring cameras go mobile as Amazon debuts AI-powered security drone and robot",
-      "link": "https://arstechnica.com/ai/2026/11/ring-cameras-go-mobile-as-amazon-debuts-ai-powered-security-drone-and-robot/",
-      "fuente": "Ars Technica AI",
-      "categoria": "news",
-      "fecha": "2026-11-10T22:35:01+00:00",
-      "extracto": "Amazon's roaming Ring Robotics devices will debut in late 2026 and early 2027."
-    },
-    {
-      "titulo": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
-      "link": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
-      "fuente": "Ars Technica AI",
-      "categoria": "news",
-      "fecha": "2026-11-10T21:12:59+00:00",
-      "extracto": "Researcher finds 35,000 Grok Build apps wide open to anyone who looked for them."
-    },
-    {
-      "titulo": "What happens to mathematics when AI becomes an oracle?",
-      "link": "https://arstechnica.com/science/2026/11/what-happens-to-mathematics-when-ai-becames-an-oracle/",
-      "fuente": "Ars Technica AI",
-      "categoria": "news",
-      "fecha": "2026-11-10T20:30:01+00:00",
-      "extracto": "Mathematician Steven Strogatz discusses his new book, Big Math: The Hidden Codes That Run Our World ."
-    },
-    {
-      "titulo": "Last Week (Month) in AI #347 - Nvidia's spy, Anthropic's $1.4T IPO, AI's blue wave",
-      "link": "https://lastweekin.ai/p/last-week-month-in-ai-347-nvidias",
-      "fuente": "Last Week in AI",
-      "categoria": "business",
-      "fecha": "2026-11-11T14:21:42+00:00",
-      "extracto": "Catching up on five weeks: Huang under investigation, Anthropic and OpenAI priced at $1.4T and $1.25T as spending stalls, Anthropic warns it may be nearing recursive self-improvement, Gemini 4 Carbon"
-    },
-    {
-      "titulo": "¿Qué es Maite.ai? La inteligencia artificial jurídica que impulsa la productividad de empresas y despachos - MUNDIARIO",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQb285SVMtOWVQOFBnZURSQ2ZxRE1OU2lfY25CWkY0Q3JRaEdYVU9UMXFLQkszeWdYWnc1VFdhRHJ1bkJSVXJBSzhvN2NvU0ZKbldIQzdkNGdOUFd4ZTJEUi10SXFwM3pSZjFabnZVMkdmb2FtZGUxWnl2WjhjelZIOGt1ZVJZQUpRbFo2aFF4SkdWbHdfSXRvb19uaUk0T2FrMlNxanZpenpYVmx1RHFNYVBTOUFETkxBdThrbWlsTUxzamVGOVV0Umw0a3p2SllTelg1ek95MmM0aDdhMTgyMXJ3Z2lWYjdNd0F2SXpqTWdGTzc4dU930gH8AUFVX3lxTFA4SHNQYi1LaW1DcFYyNEZoUjd6cU1WMW9HN1BHN2ZBdmlWNDI0ZFYzVFRiNGlsRWloUzdVOVRsSWRJTHhpVHVQaV92QUwtSF95Uml5Vmc5a3AwZFhJV3U3OG05TGw1TXFweGxFZXFGbWc3bHN4c1pfV0wyVzh5d3V0ZDI3Y2doZlg0VE4xM1VMLVNBX2RLOVoxeVlyTjM5eXdKR2FVMW91R21KNnhVS1NfdmUwbkY1X0gxMk9Fb251LURDTjZGV0RieW15REhFeEl1RnA5dUd4dk4wTUtXcnFPaWRHLXZjMTF1TmxaMXIzSC16ZHFpdmh3VkVrSQ?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-11T11:38:00+00:00",
-      "extracto": "¿Qué es Maite.ai? La inteligencia artificial jurídica que impulsa la productividad de empresas y despachos MUNDIARIO"
-    },
-    {
-      "titulo": "Empresas mexicanas podrían esperar hasta 2027 para proteger sus herramientas de IA. - ITSitio",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPR0VYZ0I1SldSRVBiMEVsa3ZIbng3aTJnZjR4VUZJdC1EYzFBc0pZcGZLLWlYYjdDUEswOTFzMVJYNFMydHpUcnd4cEpQNlVuTk41dDlWdXF4SjZ4cUo1Y1VRcHZVQWl0dm01TTVXMFJZOFJJLVdUdDl3QURZa2tYcWNJTEE4R0VGd0h1X3FTOWpvR0VIVzVkelBUNWxjeG1mVVJpY0trRy1Za0poTzRsUjB2ZW5scEtCUHFzV3dLYTZsVmZRaFZKT3hHaVJvdVk?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-11T17:16:04+00:00",
-      "extracto": "Empresas mexicanas podrían esperar hasta 2027 para proteger sus herramientas de IA. ITSitio"
-    },
-    {
-      "titulo": "La inteligencia artificial no puede ser un privilegio de las grandes empresas - InfonorteDigital",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc3o0dDJ6aXVBeFZfVGxtb3VPWWZmQVEyZkFKWXVtZ3NZWkJvVVJDQkZFS1YtV1pUNllReF82OXl5dDdaZVhZc0ZvN2g0ZE1xQjZBYkJCY25NQnR5STZ6ZjNqV1lhLUFYRXRXeDR6c0s1SFh0MjF3LVkyY2JpaWFHMlBZNHFVemd6U2JPRzA4ZHkwYXcxM0lFRzhIMG9LRDI2bHYwSWZnSEYwTVFsbGV0UjlrQk5wYXdC?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-11T16:23:51+00:00",
-      "extracto": "La inteligencia artificial no puede ser un privilegio de las grandes empresas InfonorteDigital"
-    },
     {
       "titulo": "La inteligencia artificial empieza a generar valor cuando entra en la operación de las empresas - La Voz del Interior",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcjJ2YTdpeW1tM0h0RG50ZnF6NHpwa0tSUWtKcDdORU4yWnlqaEY1OVJMaFJ4OXlIc2hNY0dnUDNEMHVYbkcxSS1saEhhSGs2VEhFTXZrVUpSX1NTOFNkQkZ6OGdVZ0czMmpQU195a1JWOW1Nd3c5UVRFcU96V0FFdlBNNHMzYjlHNzI1UEhEZ3UtU1VpMU16bGI3V25IVVRkTEh1cmNBdl9nVjNSb29tTUYxTDNtMWx0WThRQVlWZllnNjZUQ1RaNGFrRDM?oc=5",
@@ -14581,6 +14477,142 @@
       "extracto": "Get the free Claude Apps and Themes Pack (3 apps, the weather theme and every prompt) → https://c.benai.co/cjg6m-free ...",
       "vistas": 117902,
       "miniatura": "https://i.ytimg.com/vi/s5QNBNHzFEw/hqdefault.jpg"
+    },
+    {
+      "titulo": "AI Agents started Business without Humans. Guess the Profits? #aiagents #aibusiness #claude",
+      "link": "https://www.youtube.com/watch?v=QazGqxEKauw",
+      "fuente": "Mayankshah",
+      "categoria": "youtube",
+      "fecha": "2026-12-07T11:00:03+00:00",
+      "extracto": "What happens when you give AI an actual business and tell it to make money — without humans doing the work? Andon Labs put ...",
+      "vistas": 315142,
+      "miniatura": "https://i.ytimg.com/vi/QazGqxEKauw/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "RTX 3050 is 18% faster after hidden power limit removed",
+      "link": "https://www.youtube.com/watch?v=4HFtYMXnWt0",
+      "fuente": "Deadrig Gaming",
+      "categoria": "youtube",
+      "fecha": "2026-12-06T13:15:11+00:00",
+      "extracto": "Renowned overclocker SkatterBencher bypassed hidden power limit of RTX 3050 with the help of Claude AI and gained 18% ...",
+      "vistas": 455840,
+      "miniatura": "https://i.ytimg.com/vi/4HFtYMXnWt0/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Terence Tao Reads Claude’s Five-Page Math Proof",
+      "link": "https://www.youtube.com/watch?v=lzN3-NFQDGE",
+      "fuente": "AI Signal",
+      "categoria": "youtube",
+      "fecha": "2026-12-07T02:42:16+00:00",
+      "extracto": "Terence Tao reads Anthropic's new invariant-subspace counterexample and draws the construction as a typewriter-like shift.",
+      "vistas": 554717,
+      "miniatura": "https://i.ytimg.com/vi/lzN3-NFQDGE/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Claude Code Review, explained",
+      "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+      "fuente": "Claude",
+      "categoria": "youtube",
+      "fecha": "2026-12-10T13:19:45+00:00",
+      "extracto": "Agents now write more code than any of us can read line by line. We asked Morgan and Qing, who lead Anthropic's Code Review ...",
+      "vistas": 314219,
+      "miniatura": "https://i.ytimg.com/vi/ghg9q7ptPtg/hqdefault.jpg"
+    },
+    {
+      "titulo": "Ты навайбкодил приложение? А что будет, если я введу /admin #вайбкодинг #claudecode",
+      "link": "https://www.youtube.com/watch?v=gc8AX0I7JVw",
+      "fuente": "Артём Максименко ",
+      "categoria": "youtube",
+      "fecha": "2026-12-07T08:30:31+00:00",
+      "extracto": "Ты навайбкодил приложение — а что будет, если кто-то введёт /admin в строке логина? Вот что первым делом пробуют ...",
+      "vistas": 197801,
+      "miniatura": "https://i.ytimg.com/vi/gc8AX0I7JVw/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Vidrush MCP Tutorial: Generate AI Videos Directly with ChatGPT, Claude Cursor!",
+      "link": "https://www.youtube.com/watch?v=Ho7fBVZAt6I",
+      "fuente": "Create With AI (Zero to AI Hero)",
+      "categoria": "youtube",
+      "fecha": "2026-12-10T13:31:24+00:00",
+      "extracto": "What if you could generate AI videos directly through ChatGPT, Claude, and Cursor without constantly switching between different ...",
+      "vistas": 5678,
+      "miniatura": "https://i.ytimg.com/vi/Ho7fBVZAt6I/hqdefault.jpg"
+    },
+    {
+      "titulo": "How to use AI Integration (MCP) in Vectric Software | New to V13",
+      "link": "https://www.youtube.com/watch?v=E_rtJYav0vU",
+      "fuente": "Vectric Ltd",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T17:00:53+00:00",
+      "extracto": "Version 13 of Cut2D Pro, VCarve Pro and Aspire can be driven by an AI agent, the kind of AI assistant you chat with, like Claude ...",
+      "vistas": 2547,
+      "miniatura": "https://i.ytimg.com/vi/E_rtJYav0vU/hqdefault.jpg"
+    },
+    {
+      "titulo": "ANTIGRAVITY agora cria MOTIONS melhores que CLAUDE (GRÁTIS)",
+      "link": "https://www.youtube.com/watch?v=XAy4qR8msG0",
+      "fuente": "LABS",
+      "categoria": "youtube",
+      "fecha": "2026-12-07T22:48:18+00:00",
+      "extracto": "Aprenda a criar e editar vídeos com IA: https://ultimatoai.com/ O Google Antigravity agora também consegue criar vídeos ...",
+      "vistas": 160743,
+      "miniatura": "https://i.ytimg.com/vi/XAy4qR8msG0/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude + Blender Got Even Better for Making AI Videos (NEW Method)",
+      "link": "https://www.youtube.com/watch?v=p6ieQXvH-bw",
+      "fuente": "Dan Kieft",
+      "categoria": "youtube",
+      "fecha": "2026-12-04T17:24:24+00:00",
+      "extracto": "Claude + Blender + iPhone gives your ai video complete Camera control Control Blender here ...",
+      "vistas": 118722,
+      "miniatura": "https://i.ytimg.com/vi/p6ieQXvH-bw/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude s Creator: How the Top 0.1% Use AI (Steal Their System)",
+      "link": "https://www.youtube.com/watch?v=ieCjJKl5TOU",
+      "fuente": "AI Edge",
+      "categoria": "youtube",
+      "fecha": "2026-12-06T18:12:47+00:00",
+      "extracto": "Join My NEW Free Skool Community and Claim the Full AI Guide: https://www.skool.com/milesdeutscher All assets can be ...",
+      "vistas": 119475,
+      "miniatura": "https://i.ytimg.com/vi/ieCjJKl5TOU/hqdefault.jpg"
+    },
+    {
+      "titulo": "An AI was never allowed to change this ticket. It changed it without breaking a rule.",
+      "link": "https://www.youtube.com/watch?v=q5ZB4reUa-k",
+      "fuente": "Unprompted",
+      "categoria": "youtube",
+      "fecha": "2026-12-06T01:00:04+00:00",
+      "extracto": "In its Claude Opus 4.5 system card (November 2025), Anthropic describes a test where Claude played an airline customer service ...",
+      "vistas": 205633,
+      "miniatura": "https://i.ytimg.com/vi/q5ZB4reUa-k/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Top 1% Cinematic 3D Animations (50+ Claude Prompts)",
+      "link": "https://www.youtube.com/watch?v=2cIeQKsMo6Q",
+      "fuente": "Zane Hoyer",
+      "categoria": "youtube",
+      "fecha": "2026-12-05T12:00:40+00:00",
+      "extracto": "Link to Higgsfield (70% off): https://higgsfield.ai/ab/nduhop Link to Skill: https://zane-hoyer.kit.com/e733485468 Link to Prompts (if ...",
+      "vistas": 306121,
+      "miniatura": "https://i.ytimg.com/vi/2cIeQKsMo6Q/hqdefault.jpg"
+    },
+    {
+      "titulo": "How To Be Core Geniusly With Claude!",
+      "link": "https://www.youtube.com/watch?v=n2M-FAaklkk",
+      "fuente": "Kiboy",
+      "categoria": "youtube",
+      "fecha": "2026-12-05T04:30:28+00:00",
+      "extracto": "Quick tutorial on mastering Claude jungle pathing, passive stacking, and mirror teleport tricks in high rank! #MLBBFriendFest ...",
+      "vistas": 163657,
+      "miniatura": "https://i.ytimg.com/vi/n2M-FAaklkk/hqdefault.jpg",
+      "short": true
     }
   ]
 }

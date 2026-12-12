@@ -1,15 +1,5 @@
 {
   "vistos": [
-    "b6e52a5106c75a0f",
-    "7b1d63f351b8cd73",
-    "0edec9edeb372119",
-    "b277a57965de401b",
-    "6964d2b94bab36c1",
-    "d0a5e2da29805eb5",
-    "6aa2f7d25b4fa77c",
-    "05c0bee30add6757",
-    "63f5d78f15474774",
-    "3d498915572d20bb",
     "0157cdfaebaf6b31",
     "a88d25602d8eccfa",
     "be341faa0042e38c",
@@ -1999,89 +1989,19 @@
     "bbcaa464f7b35d95",
     "8b2e6f2bc9cc1372",
     "3e8b69f5a595dd1d",
-    "dff87939a41967bf"
+    "dff87939a41967bf",
+    "3f750c59ec2bf24d",
+    "14c3842d86cab0e7",
+    "7fe8a5dab8d89591",
+    "504385c2fd73eb16",
+    "accb8448efaf7320",
+    "9529f5e25953d2e2",
+    "8ac7f2075a107101",
+    "c0efea1530803fa5",
+    "4e700873869a960d",
+    "a72e5a7e8bdf1dc1"
   ],
   "archivo": [
-    {
-      "titulo": "La inteligencia artificial empieza a generar valor cuando entra en la operación de las empresas - La Voz del Interior",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcjJ2YTdpeW1tM0h0RG50ZnF6NHpwa0tSUWtKcDdORU4yWnlqaEY1OVJMaFJ4OXlIc2hNY0dnUDNEMHVYbkcxSS1saEhhSGs2VEhFTXZrVUpSX1NTOFNkQkZ6OGdVZ0czMmpQU195a1JWOW1Nd3c5UVRFcU96V0FFdlBNNHMzYjlHNzI1UEhEZ3UtU1VpMU16bGI3V25IVVRkTEh1cmNBdl9nVjNSb29tTUYxTDNtMWx0WThRQVlWZllnNjZUQ1RaNGFrRDM?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-11T14:11:43+00:00",
-      "extracto": "La inteligencia artificial empieza a generar valor cuando entra en la operación de las empresas La Voz del Interior"
-    },
-    {
-      "titulo": "Alto consumo de inteligencia artificial contrasta con la falta de controles en las empresas - Revista SUMMA",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb2ticTFpeV85b3NaQUlBMjlFRVREN0FCUHBqMWZ5VnVBUE15Zy1sMmJJMzRoLWFVT1NkMHhTZ1FxU1VIc2VZMmwxNTZscTZBMkk1TVVQRExOZV95bk52SVpROGxFZHF3TTdYMXNlaU9FZjhqQ2RsS3p4VENZNXNZaTd4Y0dVbE1lMG1XNzFSekFLR29vNHdMOEs5WEppNWN5czlMSEpUZTYySmlfakR5ay1Dd1JBdkV5?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-10T23:17:38+00:00",
-      "extracto": "Alto consumo de inteligencia artificial contrasta con la falta de controles en las empresas Revista SUMMA"
-    },
-    {
-      "titulo": "CMO en México: Creatividad humana vs. IA - El Ecosistema Startup",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5OMnM3WVoxYlV5N2JLQ285SjhDanNQV2ZfMVJoTUhBaFRIS0NUWEk1RDhCNVZnZ05ZNlQtaHowVVkyc1luZmRpOVlOUmtVSkRNaElrXzlsUG9HM0dwRDFGdHJVazhHMEFxUWZ2QU5qMy1ycTRvbEMxcA?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-11T04:33:52+00:00",
-      "extracto": "CMO en México: Creatividad humana vs. IA El Ecosistema Startup"
-    },
-    {
-      "titulo": "La Semana de Inteligencia Artificial en Tel Aviv reúne a investigadores y empresas - Aurora Israel",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZkJ0cEw5LWhRTVZIcVMzSDBWejBaRU83REg2TU80eGE3MXpBd2ZPX1lPR0FnbTMwWmFSbkZBZHNNNkMwQzAtUF9sZUVXX3Q1NVltZDdWYnNsbDVxRnk3RjN1bHNLYnprS2tZVkJLUF91LTZkZFZLVHotV1lwM3VnNVFKd0Q?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-11T10:51:14+00:00",
-      "extracto": "La Semana de Inteligencia Artificial en Tel Aviv reúne a investigadores y empresas Aurora Israel"
-    },
-    {
-      "titulo": "La inteligencia artificial en el mundo de las inversiones - Gestión",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNmpXOGVUMXlYTlFja3RTaTh3dTZLa0Jtak5CRjFNLVoyN3dUeFNrdHExS2lOX2l2RUxCRlFmcEo3ejJ6bHJVMFpNUVVjR1VrVWMxUm4zODdONC1DcklhYWVFLWN5eWpaWTJWMlgxSjRFYW9rZFlVZ1hOM19TY2xBSVd6ZnhLOEFjWGVGZGhTRkZGMU5jckp1bEE2OF9aX1VmV0xvOFU2Tk4wLS1HSGEzdGY0NGtwaVNHVlhUOGo3LUlfSlU2RDN6a3NSY3A4TjJYSGxmemFHZi1EaGtNQVE?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-11T15:08:55+00:00",
-      "extracto": "La inteligencia artificial en el mundo de las inversiones Gestión"
-    },
-    {
-      "titulo": "Solo 18% de empresas en LATAM gobierna su IA: claves - El Ecosistema Startup",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVjdmbThlQnpwdDRKcjFjNFJNaW55RVRtRHRUSWJON1Q4eEFuRUhrUllsMkduU1ZPSFl6RFBaZHVVNFJINDk4eWlFS3VsMjFMeFNwc2haQWZuOURPd0xQY2htSE1UcTAyWlEyYlA1VXozQWZWX2VqdFdjYnhYcENxZktuTFVXYndW?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-10T23:09:27+00:00",
-      "extracto": "Solo 18% de empresas en LATAM gobierna su IA: claves El Ecosistema Startup"
-    },
-    {
-      "titulo": "Equifax: la IA da escala, pero LatAm exige criterio - El Ecosistema Startup",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeFhZaUdZaTYxNTVQSjZ6dXk4SWNCWU5nN1JsUUxFU0JfVDQ4ZXhaSElTNDl4TDRDb0JMMFl5aF94Q1Nqa3JCOFR3VUdIT2pPWkk3WlJhdW9UR21qY0syR2NvVWI0ZkFFTE5xOTFvMi1WN1FXQnQwNUFfV2NtVzRqSFRVYndSeFE?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-11T04:36:32+00:00",
-      "extracto": "Equifax: la IA da escala, pero LatAm exige criterio El Ecosistema Startup"
-    },
-    {
-      "titulo": "Inteligencia artificial en las empresas: qué deben evaluar antes de incorporarla y cómo está cambiando el desarrollo de software - El Observador",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRU5mVi1xZmhYLTZXZ3VNRnB5dUtXNzNBNkVEOU96ZFpndHZqMHZJcWhqNDJpS1pTMDQ4bDhNTDFUekVJMWpaSHFiOUJVaHpSeW12ZndqckdVUTFkbjg0T21aY3A2OUhoY015RVIzZm5NUVNWRjVPWDVnWHN3alZ6Vk1HNWg5aEJXVXNoSS1BbUpRY3EzWF9HZmhVQ3o1UHpBQ0Z4TEVMR1dqMDJUaGVnSDFIY2lVaWI0bHlEbkQwaGlycjJJYktqTFBNdXZKNHRJeVBEejJ6U2ItSnpFZEM4NzhWVTJBaklrNmpxX1ZJWUR1NzdLV0UtNm5ZLXBTbF93V2c?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-11T13:36:00+00:00",
-      "extracto": "Inteligencia artificial en las empresas: qué deben evaluar antes de incorporarla y cómo está cambiando el desarrollo de software El Observador"
-    },
-    {
-      "titulo": "Especialistas abordan el impacto de la inteligencia artificial y la confianza digital en los negocios durante AMCHAMDR Talks - RC Noticias",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNkhnZGg2WXRva1Y2eHk0bExuSVl3ZG03OE5XNzRQR2FCblNPS2hLRzBnb09HVFV3cnlOMWRpYXVhZ0RYRXkzMEFDUXZfazZzS1dzNVJxblEyUGp5NFVETzcwNDNVcklpN2dpdkRpY1dqMC1wTzlqNjh0TExzMzVQVFNLdWxLOWpmemhTeXhJZHBQTFlTSXdLTl9iM1dXVkhKUE5MSWtqZENLQnpHbW16YTFyNlRnZmVqZnlzSW1PalpBeEdSMnpnU0gxeXRWcjdiazJkREI0a0RMRXhiR2xjOXA5SnJoQQ?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-11T14:18:43+00:00",
-      "extracto": "Especialistas abordan el impacto de la inteligencia artificial y la confianza digital en los negocios durante AMCHAMDR Talks RC Noticias"
-    },
-    {
-      "titulo": "Pequeños negocios toman las riendas de su publicidad y desafían el modelo tradicional con inteligencia artificial - El Dia.com.do",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcmkxMUlHR0NQd3F5a3lyeEkzY1hPVVA4bFFhRXhkVDQ2UXpFRHlWemdSYi1JYlR1UjNzeDF6bWVxXzI1dE02X25STGp2cUJ6dGZJbm5oLWJRU1FpWk9uZ0EzMk9YcmhNMklDUTVZeERnMFluc3BUbnBqT0kySnZROEctbk5ZT2taUTI0MDhaT1pEQjBQUEI0QkgydUtnRFNZYzlYTGNkUFo3ZWo5VFpObmZDVm1HV0FucGNoSFBzeC1oYThKZXg3UVF5cG1QNFA2?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-11T11:00:00+00:00",
-      "extracto": "Pequeños negocios toman las riendas de su publicidad y desafían el modelo tradicional con inteligencia artificial El Dia.com.do"
-    },
     {
       "titulo": "Anthropic’s I.P.O. and the Clubby Business of A.I. - The New York Times",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU2JLM2NpM2tmaXR1MTJvb0VXczItSHBOaTdacGVsSDRPRzBHbWJYLTk4ZWY3enJISGdreml2aElvRk5oYm9UbWsxRWRxcnVCc0xobHJtYW1tSzhwRmhZUWE3Vmt2MlNTSTVuVS1hUzlTLVBQaFMyQ2hpS24yWlNOM0czR2Y?oc=5",
@@ -14612,6 +14532,110 @@
       "extracto": "Quick tutorial on mastering Claude jungle pathing, passive stacking, and mirror teleport tricks in high rank! #MLBBFriendFest ...",
       "vistas": 163657,
       "miniatura": "https://i.ytimg.com/vi/n2M-FAaklkk/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Introducing Explore",
+      "link": "https://www.youtube.com/watch?v=fUFePz0A2bs",
+      "fuente": "Claude",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T18:51:59+00:00",
+      "extracto": "Introducing Explore, a new page in Claude for finding artifacts people have made and making your own version. Now in beta.",
+      "vistas": 733704,
+      "miniatura": "https://i.ytimg.com/vi/fUFePz0A2bs/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Just Released the New Rules of How to Prompt it",
+      "link": "https://www.youtube.com/watch?v=QvQciQvf9Zo",
+      "fuente": "Nate Herk | AI Automation",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T17:03:00+00:00",
+      "extracto": "FREE First Client SOP: ...",
+      "vistas": 176702,
+      "miniatura": "https://i.ytimg.com/vi/QvQciQvf9Zo/hqdefault.jpg"
+    },
+    {
+      "titulo": "Master 97% of Claude Duet in Under 23 Minutes",
+      "link": "https://www.youtube.com/watch?v=tDE2FVehUw4",
+      "fuente": "Nate Herk | AI Automation",
+      "categoria": "youtube",
+      "fecha": "2026-12-11T03:26:57+00:00",
+      "extracto": "FREE AI OS Template: ...",
+      "vistas": 143321,
+      "miniatura": "https://i.ytimg.com/vi/tDE2FVehUw4/hqdefault.jpg"
+    },
+    {
+      "titulo": "Use Gemini 4 Neon inside Claude Code",
+      "link": "https://www.youtube.com/watch?v=58-OOZBOwCM",
+      "fuente": "Charlie Hills",
+      "categoria": "youtube",
+      "fecha": "2026-12-05T23:41:12+00:00",
+      "extracto": "Google just overtook Claude in the AI race. Gemini 4 Neon does the building, Claude checks the work, and you keep your whole ...",
+      "vistas": 23554,
+      "miniatura": "https://i.ytimg.com/vi/58-OOZBOwCM/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "J’ai testé l’intégration MCP de @PolloAI directement dans Claude #PolloAi #MCP #Claude",
+      "link": "https://www.youtube.com/watch?v=mND7UpZTAgQ",
+      "fuente": "IATOMIQ",
+      "categoria": "youtube",
+      "fecha": "2026-12-10T18:15:23+00:00",
+      "extracto": "",
+      "vistas": 1109,
+      "miniatura": "https://i.ytimg.com/vi/mND7UpZTAgQ/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "WILD Things People are Using Claude For",
+      "link": "https://www.youtube.com/watch?v=66Bye5iy9_c",
+      "fuente": "NextWork",
+      "categoria": "youtube",
+      "fecha": "2026-12-05T18:15:17+00:00",
+      "extracto": "Start building things people built with AI: free 7-day challenge ...",
+      "vistas": 341147,
+      "miniatura": "https://i.ytimg.com/vi/66Bye5iy9_c/hqdefault.jpg"
+    },
+    {
+      "titulo": "🤯 Claude-க்கு ஆப்பு வைத்த Amazon⚠️AI War END? 🔥 #shorts #amazon",
+      "link": "https://www.youtube.com/watch?v=aGAJQ1AUy0E",
+      "fuente": "Tamil Tech - MrTT",
+      "categoria": "youtube",
+      "fecha": "2026-12-08T04:52:28+00:00",
+      "extracto": "Amazon has entered the open-weight AI race with Amazon Ergo! A powerful AI model designed for coding, automation and AI ...",
+      "vistas": 277963,
+      "miniatura": "https://i.ytimg.com/vi/aGAJQ1AUy0E/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Claude AI CRASHED xQc s $10K PC Vibe Coding a Roblox Game (not clickbait)",
+      "link": "https://www.youtube.com/watch?v=hchAxhGURCY",
+      "fuente": "xQc",
+      "categoria": "youtube",
+      "fecha": "2026-12-11T13:30:37+00:00",
+      "extracto": "Streaming every day on Twitch and Kick! https://twitch.tv/xqc https://kick.com/xqc Stay Connected with xQc: ▻Twitter: ...",
+      "vistas": 291039,
+      "miniatura": "https://i.ytimg.com/vi/hchAxhGURCY/hqdefault.jpg"
+    },
+    {
+      "titulo": "People are Doing Crazy Things with Claude (12 Examples)",
+      "link": "https://www.youtube.com/watch?v=XGyc4Q7wAVE",
+      "fuente": "Jay E | RoboNuggets",
+      "categoria": "youtube",
+      "fecha": "2026-12-08T09:57:56+00:00",
+      "extracto": "Get the Claude PDF guide for free ...",
+      "vistas": 271911,
+      "miniatura": "https://i.ytimg.com/vi/XGyc4Q7wAVE/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude ha ucciso gli architetti: dalla foto di una planimetria a una casa 3D in cui cammini",
+      "link": "https://www.youtube.com/watch?v=rJf5J2Qh5h0",
+      "fuente": "Michele Cotti",
+      "categoria": "youtube",
+      "fecha": "2026-12-06T11:31:00+00:00",
+      "extracto": "Claude ha ucciso gli architetti: dalla foto di una planimetria a una casa 3D in cui cammini La guida completa con i prompt è gratis ...",
+      "vistas": 154773,
+      "miniatura": "https://i.ytimg.com/vi/rJf5J2Qh5h0/hqdefault.jpg",
       "short": true
     }
   ]

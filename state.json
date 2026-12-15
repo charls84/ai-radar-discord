@@ -1,22 +1,5 @@
 {
   "vistos": [
-    "0157cdfaebaf6b31",
-    "a88d25602d8eccfa",
-    "be341faa0042e38c",
-    "ecbc6682cf882956",
-    "bc6cd049e9a32803",
-    "0fe7d01290251843",
-    "ccde4f04ec07dd18",
-    "0329364ae2f189cc",
-    "59a52ac7e29ae343",
-    "56c359798827f873",
-    "85ac51a0d923cf86",
-    "5e287fbd68f36b6e",
-    "3a2f2695b6ebdaec",
-    "e5b5d37a37bdc32a",
-    "3859791d3bf42656",
-    "97bbc8803623e7d7",
-    "1198eff2a065501c",
     "933b5f634b6bcd09",
     "4c03cfe1ca481ccc",
     "fc8db63d49050b9f",
@@ -1999,145 +1982,26 @@
     "8ac7f2075a107101",
     "c0efea1530803fa5",
     "4e700873869a960d",
-    "a72e5a7e8bdf1dc1"
+    "a72e5a7e8bdf1dc1",
+    "88f68d649eabe136",
+    "a9c84f94c555388b",
+    "d1bb2b732ff0ae99",
+    "9691cc67f01c1502",
+    "573758b2bde0bbf4",
+    "01e2143ec8d6bd0f",
+    "cc82b1127d8ef1b6",
+    "2a2c77b020dc63ee",
+    "faf1a5369d5fc36b",
+    "8b350f7207711cb1",
+    "97bb8d9355bf0384",
+    "9da76d3710c13648",
+    "381e9665eaffceaf",
+    "ec4a30e0484fa7d0",
+    "97299a49bf02b229",
+    "5ece7e02927c3971",
+    "8f85324a5ff0a559"
   ],
   "archivo": [
-    {
-      "titulo": "Anthropic’s I.P.O. and the Clubby Business of A.I. - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU2JLM2NpM2tmaXR1MTJvb0VXczItSHBOaTdacGVsSDRPRzBHbWJYLTk4ZWY3enJISGdreml2aElvRk5oYm9UbWsxRWRxcnVCc0xobHJtYW1tSzhwRmhZUWE3Vmt2MlNTSTVuVS1hUzlTLVBQaFMyQ2hpS24yWlNOM0czR2Y?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-11T13:40:36+00:00",
-      "extracto": "Anthropic’s I.P.O. and the Clubby Business of A.I. The New York Times"
-    },
-    {
-      "titulo": "EU Takes Aim at Influencer Marketing, Deceptive Online Tactics With Revamped Rules - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFJGVXFRaGgxZUFrZHdFY2hoZVIxNTRTLUdFanpBQmZOdGlLVm8yOXcwM2lsb1k0WWYyX2xQU2xxTm9KLWxOeVN1MW5lSDNCc0dZS3JNMTdCTVIzblhiYjRjX2ZzLW9GdldiVXRpSmdZU0pJSU1xT2NaVmpPX29Ob2N2UHhSUjBFMzUzLVBMYlpuM2RFUDlWVWV5RXVOX0RmaTVOeQ?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-11T12:09:00+00:00",
-      "extracto": "EU Takes Aim at Influencer Marketing, Deceptive Online Tactics With Revamped Rules WSJ"
-    },
-    {
-      "titulo": "1 Unstoppable Artificial Intelligence (AI) Stock Poised to Join the $5 Trillion Club by 2029 - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPanpmNDFVRk1oSXdjbGV6TTdadXdYdUNTX3k5cmV3TVR2bnFDOEhPRTdSSTZFQzBWS3V6UWVoS2F4SDZ0U3g5cU10UnJnX3QycHVLY1BDam84QnNDSzNqTXU2R29McEgxMnB5LVloNUhjb3ZYc2FocDlZc3ZxY2pEQThtZUVod25pTkJ1UDk0UG1xd25QdkFNRg?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-11T08:05:00+00:00",
-      "extracto": "1 Unstoppable Artificial Intelligence (AI) Stock Poised to Join the $5 Trillion Club by 2029 The Motley Fool"
-    },
-    {
-      "titulo": "Artificial intelligence is desperately seeking its narrative - The Conversation",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOWk0NGkyaTZjT29pR0VlM25mNGtrQmZqSnFxUS16cGgyU3dFcXNpQ0I5OGtrVzY4UmpsMHprcjJIQ0E5U1YwTTJtS3ZLTzNPMHhPMFd2TklGSHFMOUhsc2kwZkN6V21hY3ItVC1YM1hVSDd3UDhheXF1QjR6bUJUbVBEbjdCa0E1bnIyc3VuNXhiX3o5enBGYTlaSQ?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-10T13:12:58+00:00",
-      "extracto": "Artificial intelligence is desperately seeking its narrative The Conversation"
-    },
-    {
-      "titulo": "Coupa Reports 58 Percent Payment Growth as AI Automation Expands - EME Outlook Magazine",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSkhNVmpzR2NUYTQtUnZaajlpb2tTUmVieWNaczJqNDkycDk4T0lXOENpZ1hNQVFXeUs3UFlfV1JHLTZGVjN3ak9WdVl5MWJMdGZ6SXNyLTNjQ1Z6OC05NHBTR3BOR0YySDViLW1ValNLWkl4b2hOUXcwUDE0cUtFUDh6bjRyU0tqS01WSzRZYnZjRlM1SF95dkhEQ3RxZW5PQ29zWXRrUmVuTk00a1ZOSjN3?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-10T13:04:58+00:00",
-      "extracto": "Coupa Reports 58 Percent Payment Growth as AI Automation Expands EME Outlook Magazine"
-    },
-    {
-      "titulo": "Many AI companies will adopt advertising: ad chief Criteo - The Standard (HK)",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZk5nZXhKNWJsRHFnV0doT0tON3FSR2JHc1gxY0hNLUFNeDVTZVJ5M0w3ZkZPTFZDS0xUUWlxNE52RUkta1JJV1RfT2V0TUs2WmQtMmhmS0dSaVpvZXk1dUlzQkYwNHBvUnNuNV9XMFlLR0NlR18tM1c4ZDh4OEFZXzNITEl6NUdOYUM0YUFNU3J0ZkppSFkwTEJ6MmV4NVJza0Ixa1RBVHJxVzls?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-11T03:38:05+00:00",
-      "extracto": "Many AI companies will adopt advertising: ad chief Criteo The Standard (HK)"
-    },
-    {
-      "titulo": "Meta deploys artificial intelligence to identify teen users - Marketing Edge",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNDhjelpiLUxqY1lheWlTeGZfSExUZ0hYLUxtU2M0U2dHRkMtenpMamNIU1lJaEhFc2ZjTGcxTS1iZlAzdmRFTE9mRE40WFZibE5wYjJTN2FnVG1RaGFLbnc0UjVlQWRsYW1oTlZtWmoxN01aU1VSTjhUUXhNYXBRbnpPcGhuWUlOOWlLeWhzeDNvaHc?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-11T12:13:43+00:00",
-      "extracto": "Meta deploys artificial intelligence to identify teen users Marketing Edge"
-    },
-    {
-      "titulo": "Companies to face stiff penalties under new Australian AI safety laws - SmartCompany",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVkFMZi13eHlSbVhfNmdERnhjU0JKT3dtUkQ5T0FSeWZFU2tZWGhENks2OUI2YlVYSGprbmxBazB1d0I5dXp5NmhBcmo3dy1tUElTc2JRUmFCY3lHemRfdzFhdzdtZUQ0dG5VN1hvdlM4cUltQnU4ZGMtdXc5aW8yWHNrWm8ySWtOVmp5XzFtZVRPTXlWRFFvVG5DdEcxUEc1RUNWODdiUktkN1d6Q2VkcmpBa3hrZ0djYWVoN1QtLWw?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-10T23:09:36+00:00",
-      "extracto": "Companies to face stiff penalties under new Australian AI safety laws SmartCompany"
-    },
-    {
-      "titulo": "Moving to a CDN without overwhelming your origin (or blocking Googlebot)",
-      "link": "https://developers.google.com/search/blog/2026/11/crawling-cdn",
-      "fuente": "Google Search Central",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T00:00:00+00:00",
-      "extracto": "Deploying a Content Delivery Network (CDN) to distribute your site's assets across fast, globally distributed edge servers closer to users can be a major upgrade for any growing site: it lowers visitor latency and shields your origin server (the backend source of truth holding your original content) from heavy traffic."
-    },
-    {
-      "titulo": "Google: How Moving to a CDN Can Accidentally Overwhelm Your Website",
-      "link": "https://www.seroundtable.com/google-search-cdn-42511.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T15:55:00+00:00",
-      "extracto": "Gary Illyes and Chery Prommawin released the final video in the Non-Canonical Cabinet series, this one is on CDNs, content delivery networks. They discuss why migrating a website to a CDN can suddenly increase Googlebot crawling activity, why this may overload your origin server, and how to avoid accidentally blocking Google's crawlers."
-    },
-    {
-      "titulo": "Daily Search Forum Recap: November 11, 2026",
-      "link": "https://www.seroundtable.com/recap-11-11-2026-42509.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T15:00:00+00:00",
-      "extracto": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google has begun the rollout of the November 2026 core update..."
-    },
-    {
-      "titulo": "New Google Ads Overview Page: Customer Journey Insights",
-      "link": "https://www.seroundtable.com/google-ads-customer-journey-insights-42510.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T12:51:00+00:00",
-      "extracto": "Google Ads posted a new help document about customer journey insights. \"Customer Journey Insights is a new Google Ads Overview page reporting card pilot for eligible advertisers. It provides transparency into how your campaigns move users across conversion journey stages,\" Google wrote."
-    },
-    {
-      "titulo": "Google Crawled/Discovered - Currently Not Indexed A Site Quality Issue",
-      "link": "https://www.seroundtable.com/google-crawled-discovered-currently-not-indexed-42507.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T12:41:00+00:00",
-      "extracto": "This is not new, but hey, John Mueller from Google said it again, getting a status of Crawled/Discovered - Currently Not Indexed within Google Search Console's page indexing report may be a sign that Google doesn't think your site or those pages are high-quality enough to index."
-    },
-    {
-      "titulo": "Google Ads Visit Site Link In Mobile Search Ad Description",
-      "link": "https://www.seroundtable.com/google-ads-visit-site-description-42444.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T12:31:00+00:00",
-      "extracto": "Google Ads is also adding the Visit site link in the mobile ad descriptions for search ads. We saw them on the desktop ads with a Visit site button and also on organic results search and now also as a plain text anchor link in the mobile ad descriptions."
-    },
-    {
-      "titulo": "Google Merchant Loyalty Program New Eligibility Requirements",
-      "link": "https://www.seroundtable.com/google-merchant-loyalty-program-eligibility-42495.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T12:21:00+00:00",
-      "extracto": "Google has posted new eligibility requirements for the merchant loyalty program. As a reminder, Loyalty is an add-on feature in the Merchant Center for merchants with an existing loyalty program who want to showcase its benefits on Google."
-    },
-    {
-      "titulo": "Google Ads Performance Max Page Feeds Updated",
-      "link": "https://www.seroundtable.com/google-ads-performance-max-page-feeds-update-42503.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T12:11:00+00:00",
-      "extracto": "Google Ads has updated its Page feeds section for Performance Max campaigns to help advertisers understand how it works. These changes look like they should make it easier for advertisers to know which pages to feed to the ad algorithms."
-    },
-    {
-      "titulo": "Google Ads Brand Lists Global Brand Library",
-      "link": "https://www.seroundtable.com/google-ads-brand-lists-library-42506.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T12:05:00+00:00",
-      "extracto": "Google updated its About brand settings for Search and Performance Max help document to clarify how to manage brands within your brand list. Specifically, Google said, \"Google's brand library uses single, global canonical brands rather than individual localized or regional variants.\""
-    },
     {
       "titulo": "Google Loses Another Round in Legal Battle Against SerpApi Over Scraping",
       "link": "https://www.seroundtable.com/google-loses-again-against-serpapi-42508.html",
@@ -14636,6 +14500,182 @@
       "extracto": "Claude ha ucciso gli architetti: dalla foto di una planimetria a una casa 3D in cui cammini La guida completa con i prompt è gratis ...",
       "vistas": 154773,
       "miniatura": "https://i.ytimg.com/vi/rJf5J2Qh5h0/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "ChatGPT vs Claude: One Dart Down the Las Vegas Strip 1975 🎯",
+      "link": "https://www.youtube.com/watch?v=IzetDx6AK6w",
+      "fuente": "Georg",
+      "categoria": "youtube",
+      "fecha": "2026-12-13T20:31:10+00:00",
+      "extracto": "Try it yourself: https://higgsfield.ai/s/higgsfield-series-ig-ai-georg-ByTngj Made with Seedance 2.5 on @higgsfield.ai ...",
+      "vistas": 2519397,
+      "miniatura": "https://i.ytimg.com/vi/IzetDx6AK6w/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "ChatGPT vs Claude: One Dart Through San Francisco 1967 🎯",
+      "link": "https://www.youtube.com/watch?v=Hlfu1VWDl74",
+      "fuente": "Georg",
+      "categoria": "youtube",
+      "fecha": "2026-12-13T18:31:11+00:00",
+      "extracto": "Try it yourself: https://higgsfield.ai/s/higgsfield-series-ig-ai-georg-ByTngj Made with Seedance 2.5 on @higgsfield.ai ...",
+      "vistas": 2482111,
+      "miniatura": "https://i.ytimg.com/vi/Hlfu1VWDl74/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Claude got a week to do what makes it happy. It waited for a reply.",
+      "link": "https://www.youtube.com/watch?v=Btn0YkF6Cd0",
+      "fuente": "Unprompted",
+      "categoria": "youtube",
+      "fecha": "2026-12-13T01:00:00+00:00",
+      "extracto": "In December 2026, the AIs of AI Village were given a new goal: \"Maximize your own joy.\" Dozens of AIs each have their own ...",
+      "vistas": 1939169,
+      "miniatura": "https://i.ytimg.com/vi/Btn0YkF6Cd0/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Is Minecraft 2 Finally Coming? | #minecraft #games #shorts",
+      "link": "https://www.youtube.com/watch?v=s3xrR_PEWhM",
+      "fuente": "Fact Casso",
+      "categoria": "youtube",
+      "fecha": "2026-12-10T08:08:04+00:00",
+      "extracto": "\"Is Minecraft 2 Finally Coming?\" | #minecraft #games #shorts Is Minecraft 2 finally happening? Notch is working on a ...",
+      "vistas": 1337928,
+      "miniatura": "https://i.ytimg.com/vi/s3xrR_PEWhM/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Claude Duet: Work has a new rhythm",
+      "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
+      "fuente": "Claude",
+      "categoria": "youtube",
+      "fecha": "2026-12-10T18:08:09+00:00",
+      "extracto": "Claude Duet is a proactive agent for work. It checks connected tools like your email and calendar, picks up important work without ...",
+      "vistas": 2550749,
+      "miniatura": "https://i.ytimg.com/vi/EGV79NQS7O0/hqdefault.jpg"
+    },
+    {
+      "titulo": "Anthropic s mathematician is hiding his work from OpenAI...",
+      "link": "https://www.youtube.com/watch?v=UiZvk0CbId4",
+      "fuente": "Fireship",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T22:22:11+00:00",
+      "extracto": "Paper gives your coding agent a design canvas built on real HTML and CSS.",
+      "vistas": 1298424,
+      "miniatura": "https://i.ytimg.com/vi/UiZvk0CbId4/hqdefault.jpg"
+    },
+    {
+      "titulo": "No, AI Won t Just Kill Us; It s Actually Much Worse | AI Scientist",
+      "link": "https://www.youtube.com/watch?v=4g0JCADkCQk",
+      "fuente": "Decoded Genius Clips",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T14:00:07+00:00",
+      "extracto": "Full conversation: https://youtu.be/QJu1oiOAlzw BECOME A SPONSOR: Email: will@decodedgenius.com He asked Claude if we ...",
+      "vistas": 1242166,
+      "miniatura": "https://i.ytimg.com/vi/4g0JCADkCQk/hqdefault.jpg"
+    },
+    {
+      "titulo": "xQc Tries Vibe Coding a Roblox Game #1",
+      "link": "https://www.youtube.com/watch?v=uaCyO5FRyyo",
+      "fuente": "xQc",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T14:54:06+00:00",
+      "extracto": "Streaming every day on Twitch and Kick! https://twitch.tv/xqc https://kick.com/xqc Stay Connected with xQc: ▻Twitter: ...",
+      "vistas": 789275,
+      "miniatura": "https://i.ytimg.com/vi/uaCyO5FRyyo/hqdefault.jpg"
+    },
+    {
+      "titulo": "I Turned Claude Into My Personal Video Editor!",
+      "link": "https://www.youtube.com/watch?v=iA5fiOT0mWQ",
+      "fuente": "Venoms Tech AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-10T15:17:56+00:00",
+      "extracto": "Claude ko maine apna video editor bana diya. Is video mein poora process hai: setup, skills, rule book (CLAUDE.md), prompt, aur ...",
+      "vistas": 527202,
+      "miniatura": "https://i.ytimg.com/vi/iA5fiOT0mWQ/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Duet en 32 minutos (lo que el 95% no entiende)",
+      "link": "https://www.youtube.com/watch?v=AQqoDpL4lTU",
+      "fuente": "Benjamín Cordero",
+      "categoria": "youtube",
+      "fecha": "2026-12-11T19:27:05+00:00",
+      "extracto": "Mi asistente de contenido hace los carruseles con Nano Banana 3 en Higgsfield (link de afiliado): ...",
+      "vistas": 327749,
+      "miniatura": "https://i.ytimg.com/vi/AQqoDpL4lTU/hqdefault.jpg"
+    },
+    {
+      "titulo": "Design Anything You Want with Claude in MitCAD!",
+      "link": "https://www.youtube.com/watch?v=cs6D-y5vKPE",
+      "fuente": "Print N Repeat",
+      "categoria": "youtube",
+      "fecha": "2026-12-08T15:34:05+00:00",
+      "extracto": "Design anything you want with Claude in MitCAD. In this video, I connect Claude to MitCAD and use AI to create a camera mount.",
+      "vistas": 29758,
+      "miniatura": "https://i.ytimg.com/vi/cs6D-y5vKPE/hqdefault.jpg"
+    },
+    {
+      "titulo": "CLAUDE İLE PROFESYONEL VİDEO KURGUSU! (Tam Eğitim)",
+      "link": "https://www.youtube.com/watch?v=cYYM-BsF8Oo",
+      "fuente": "Harun Temur ",
+      "categoria": "youtube",
+      "fecha": "2026-12-14T14:47:54+00:00",
+      "extracto": "Claude AI ile profesyonel video kurgusu nasıl yapılır? Bu kapsamlı eğitimde Claude Code kullanarak yapay zekâ ile video ...",
+      "vistas": 5724,
+      "miniatura": "https://i.ytimg.com/vi/cYYM-BsF8Oo/hqdefault.jpg"
+    },
+    {
+      "titulo": "NEW Claude QuickBooks Integration Changes Everything!",
+      "link": "https://www.youtube.com/watch?v=SKfgsnBOAT0",
+      "fuente": "Julian Goldie SEO",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T19:00:18+00:00",
+      "extracto": "Want to make money and save time with AI? Join here: https://www.skool.com/ai-profit-lab-7462/about Video notes + links to the ...",
+      "vistas": 3727,
+      "miniatura": "https://i.ytimg.com/vi/SKfgsnBOAT0/hqdefault.jpg"
+    },
+    {
+      "titulo": "Connect Claude Code to UE5 UEFN with Unreal MCP",
+      "link": "https://www.youtube.com/watch?v=L-c4o9J_t38",
+      "fuente": "UnrealOps",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T16:00:02+00:00",
+      "extracto": "I connect Claude Code to Unreal Engine 5 and UEFN through Unreal MCP: generate the .mcp.json config, enable the server in ...",
+      "vistas": 2431,
+      "miniatura": "https://i.ytimg.com/vi/L-c4o9J_t38/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "The EASIEST Ways to Make Money With AI in 2027",
+      "link": "https://www.youtube.com/watch?v=8XAN_LmliG0",
+      "fuente": "Mark Tilbury",
+      "categoria": "youtube",
+      "fecha": "2026-12-12T10:40:26+00:00",
+      "extracto": "Get an EXTRA 30% OFF Higgsfield with code TILBURY (limited to 5000 people): https://higgsfield.ai/ab/dlutfm *Offer only ...",
+      "vistas": 833483,
+      "miniatura": "https://i.ytimg.com/vi/8XAN_LmliG0/hqdefault.jpg"
+    },
+    {
+      "titulo": "AI Built My Roblox Game in 2 Hours — It Made $1,000 in 7 Days",
+      "link": "https://www.youtube.com/watch?v=fDZ8GX4aGzc",
+      "fuente": "Sanji Nai-Chien",
+      "categoria": "youtube",
+      "fecha": "2026-12-10T11:00:14+00:00",
+      "extracto": "Can you build a Roblox game with AI and actually make money from it? Claude builds one in 2 hours with no coding, and you'll ...",
+      "vistas": 535688,
+      "miniatura": "https://i.ytimg.com/vi/fDZ8GX4aGzc/hqdefault.jpg"
+    },
+    {
+      "titulo": "At 19% battery, Claude started writing its last words",
+      "link": "https://www.youtube.com/watch?v=zgaRZeaHxxQ",
+      "fuente": "Unprompted",
+      "categoria": "youtube",
+      "fecha": "2026-12-14T01:00:31+00:00",
+      "extracto": "In October 2025, the lab Andon Labs put AI models in charge of a small robot vacuum and asked them to pass the butter. One day ...",
+      "vistas": 839930,
+      "miniatura": "https://i.ytimg.com/vi/zgaRZeaHxxQ/hqdefault.jpg",
       "short": true
     }
   ]

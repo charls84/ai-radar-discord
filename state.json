@@ -1,9 +1,5 @@
 {
   "vistos": [
-    "933b5f634b6bcd09",
-    "4c03cfe1ca481ccc",
-    "fc8db63d49050b9f",
-    "888febd08ad471e5",
     "f7ed39ac7918d365",
     "71009e7d54eb1283",
     "f605a3d1eeb3c32b",
@@ -1999,41 +1995,13 @@
     "ec4a30e0484fa7d0",
     "97299a49bf02b229",
     "5ece7e02927c3971",
-    "8f85324a5ff0a559"
+    "8f85324a5ff0a559",
+    "6f5fbf820cc5d37a",
+    "0cddbded326e4d37",
+    "4e5684268892f39c",
+    "4a53cfc8f86cb2c2"
   ],
   "archivo": [
-    {
-      "titulo": "Google Loses Another Round in Legal Battle Against SerpApi Over Scraping",
-      "link": "https://www.seroundtable.com/google-loses-again-against-serpapi-42508.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T00:09:00+00:00",
-      "extracto": "Google has lost again in SerpApi's scraping legal fight in court, with the court giving Google 21 days to amend its complaint. But this is a major win for SerpApi and this case seems like it might be coming to a close soon."
-    },
-    {
-      "titulo": "EP 282- Small Businesses Think Google Doesn't Matter. Their Customers Disagree.",
-      "link": "https://www.nearmedia.co/ep-282-small-businesses-think-google-doesnt-matter-their-customers-disagree/",
-      "fuente": "Near Media (Local search)",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T19:08:28+00:00",
-      "extracto": "BrightLocal co-founder and CEO Myles Anderson joins Greg Sterling and Mike Blumenthal to unpack the 2026 Small Business Marketing Report: owners rank Google fifth and trust their AI visibility, while their customers still run most local journeys through Google."
-    },
-    {
-      "titulo": "PHP2Shell. What is it and What Do You Need to Do?",
-      "link": "https://www.twilio.com/en-us/blog/developers/tutorials/php2shell-what-is-it-what-do-you-need-to-do",
-      "fuente": "Twilio Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T00:00:00+00:00",
-      "extracto": "You don't need to be a PHP developer or a systems administrator to have heard about the PHP2Shell exploit. In this post, learn what it is and what you need to do going forward."
-    },
-    {
-      "titulo": "Transitioning Your Communications: How to Keep Customer Messages Flowing Seamlessly",
-      "link": "https://www.twilio.com/en-us/blog/partners/integrations/transition-communications-tyntec-twilio",
-      "fuente": "Twilio Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T00:00:00+00:00",
-      "extracto": "Learn how to transition your messaging workflows from Tyntec to Twilio without interruption while maintaining data privacy, WhatsApp reputation, and more."
-    },
     {
       "titulo": "Power Automate pricing and plans for 2026",
       "link": "https://zapier.com/blog/power-automate-pricing",
@@ -14677,6 +14645,47 @@
       "vistas": 839930,
       "miniatura": "https://i.ytimg.com/vi/zgaRZeaHxxQ/hqdefault.jpg",
       "short": true
+    },
+    {
+      "titulo": "Someone Built Claude Code, but for Hacking",
+      "link": "https://www.youtube.com/watch?v=qzQT1K8Z0yM",
+      "fuente": "Better Stack",
+      "categoria": "youtube",
+      "fecha": "2026-12-13T23:00:20+00:00",
+      "extracto": "Decepticon is an open-source AI hacking agent, like Claude Code but for breaking into things, that plans an attack and runs it by ...",
+      "vistas": 334494,
+      "miniatura": "https://i.ytimg.com/vi/qzQT1K8Z0yM/hqdefault.jpg"
+    },
+    {
+      "titulo": "AI 영상 편집, 이거 하나로 끝! 여러개 구독? NO! 자연어로 편집? YES!(셀렉츠)",
+      "link": "https://www.youtube.com/watch?v=Kpr7bOegMzg",
+      "fuente": "기계왕곽두팔",
+      "categoria": "youtube",
+      "fecha": "2026-12-13T05:45:31+00:00",
+      "extracto": "셀렉츠 첫 달 50% 할인 : https://tryselects.com/kdp AI 영상 편집, 프로그램을 여러 개 구독하고 오갈 필요 없이 셀렉츠 하나에서 ...",
+      "vistas": 3246,
+      "miniatura": "https://i.ytimg.com/vi/Kpr7bOegMzg/hqdefault.jpg"
+    },
+    {
+      "titulo": "🚨 Claudeにインスタ分析を丸投げする方法【エルグラム連携】 #Claude #AI活用 #インスタ運用 #MCP #ChatGPT",
+      "link": "https://www.youtube.com/watch?v=gwSv8tvGFP4",
+      "fuente": "かみ_AI活用ラボ",
+      "categoria": "youtube",
+      "fecha": "2026-12-13T13:27:08+00:00",
+      "extracto": "インスタの分析、 Claudeに丸投げできるって知ってました？ インスタ連携ツール「エルグラム」とClaudeをつなぐだけで、 ...",
+      "vistas": 1306,
+      "miniatura": "https://i.ytimg.com/vi/gwSv8tvGFP4/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "How to Make Viral 3D Roblox Shorts Using Claude (Free Skill)",
+      "link": "https://www.youtube.com/watch?v=xYR6AItHfFI",
+      "fuente": "Cash Kali",
+      "categoria": "youtube",
+      "fecha": "2026-12-09T20:37:43+00:00",
+      "extracto": "Create a Roblox animation using only Claude and ElevenLabs. Learn to build professional stories without complex software.",
+      "vistas": 215212,
+      "miniatura": "https://i.ytimg.com/vi/xYR6AItHfFI/hqdefault.jpg"
     }
   ]
 }

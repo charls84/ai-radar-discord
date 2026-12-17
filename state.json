@@ -1,14 +1,5 @@
 {
   "vistos": [
-    "f7ed39ac7918d365",
-    "71009e7d54eb1283",
-    "f605a3d1eeb3c32b",
-    "494386b01a37ddbc",
-    "555147902b0b98c7",
-    "a5381ed297c03ab3",
-    "2b2d930fa9714f6c",
-    "8d017f4f8e591d39",
-    "59d8a6b8e682dade",
     "476691556dcfcff0",
     "419bd2dfa2cceb7d",
     "28247e7fa2f8b24e",
@@ -1999,81 +1990,18 @@
     "6f5fbf820cc5d37a",
     "0cddbded326e4d37",
     "4e5684268892f39c",
-    "4a53cfc8f86cb2c2"
+    "4a53cfc8f86cb2c2",
+    "dffdc0c201eab96c",
+    "4236a6be8ff543c9",
+    "68f3368a15f1f93e",
+    "d02f64d7df0f2f3f",
+    "c862617b1a856f1d",
+    "73729bbb3b366f97",
+    "0f411f76bf00ff02",
+    "aa2f7368d1f96c6a",
+    "74eb0314aaf5dc90"
   ],
   "archivo": [
-    {
-      "titulo": "Power Automate pricing and plans for 2026",
-      "link": "https://zapier.com/blog/power-automate-pricing",
-      "fuente": "Zapier Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T05:00:00+00:00",
-      "extracto": "The first time someone at a Microsoft shop notices their Power Automate bill is higher than expected, they usually look for a pricing page. What they find is a grid with three plans, a $5,000/month add-on that isn't a typo, and the slow realization that the free tier they've been using doesn't include the connectors they actually need. Microsoft offers a few different plans, each built for a different use case, layered on top of whatever you're a..."
-    },
-    {
-      "titulo": "Lindy pricing and plans for 2026",
-      "link": "https://zapier.com/blog/lindy-pricing",
-      "fuente": "Zapier Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T05:00:00+00:00",
-      "extracto": "As a small business owner running multiple newsletters, I'm always hunting for ways to claw back a few hours. So my ears perked up when I first heard Lindy AI's pitch that it could save me time. Of course, I had questions: namely, how much does it actually cost to save me that time? I dug in, and here's what you need to know about Lindy's plans, credits, hidden costs, and how it stacks up against Zapier before you commit. Table of contents: What..."
-    },
-    {
-      "titulo": "How to get a Google Gemini API key—and use the Gemini API",
-      "link": "https://zapier.com/blog/gemini-api",
-      "fuente": "Zapier Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T05:00:00+00:00",
-      "extracto": "OpenAI and Anthropic models can read text and look at images just fine, but video is a big no-no. If you're building a tool or a product that absolutely needs that type of media, you'd have to engineer a long workaround, decomposing it into multiple images and then feeding them as an input. A big techie flex if you manage to do it, but is it worth the time? Google has the answer if you want to go faster. Its latest models, led by Gemini 4 Carbon,..."
-    },
-    {
-      "titulo": "n8n pricing: Is it worth it?",
-      "link": "https://zapier.com/blog/n8n-pricing",
-      "fuente": "Zapier Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T05:00:00+00:00",
-      "extracto": "When I got married, my mom and I visited countless bakeries looking for the perfect wedding cake. Nothing quite hit the mark. So she did what any completely rational mother of the bride would do: she made the cake herself. It ended up being perfectly customized to our specifications (raspberry dark chocolate with buttercream frosting)—but it also added more than a few gray hairs and kept her up until 2 a.m. the night before, hand-perfecting the i..."
-    },
-    {
-      "titulo": "Gumloop pricing: Is it worth it?",
-      "link": "https://zapier.com/blog/gumloop-pricing",
-      "fuente": "Zapier Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T05:00:00+00:00",
-      "extracto": "I'm still looking for a cab service that shows the full price range before I even book. Something like: \"Base fare $12 + possible surge $0-$4 depending on traffic and demand.\" Hey, I can dream. Gumloop's pricing gets close to that idea. It's transparent, but since it runs on credits, the total cost can still vary based on how your workflows run and how often you run them. Knowing the possible range makes it easier to plan without mentally refresh..."
-    },
-    {
-      "titulo": "Make.com pricing: Is it worth it? [2026]",
-      "link": "https://zapier.com/blog/make-com-pricing",
-      "fuente": "Zapier Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T04:00:00+00:00",
-      "extracto": "Not to get all \"back in my day\" about it, but texting etiquette today is so different from when I was in high school. Gen Z seems to have an aversion to long text blocks, so instead, it's multiple messages with one idea per text (sometimes in quick succession). But if you had a cell phone in 2009, you remember phone plans that charged per text, not per month. When you don't have unlimited texting, every message has a cost—so you make sure every t..."
-    },
-    {
-      "titulo": "Microservices best practices every automation engineer should know",
-      "link": "https://blog.n8n.io/microservices-best-practices/",
-      "fuente": "n8n Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T20:39:16+00:00",
-      "extracto": "Discover microservices best practices to build resilient systems. Learn what the best patterns look like and how workflow automation fits into the process."
-    },
-    {
-      "titulo": "Batch processing patterns for workflow automation at scale",
-      "link": "https://blog.n8n.io/batch-processing/",
-      "fuente": "n8n Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T20:36:22+00:00",
-      "extracto": "Learn batch processing patterns for scalable workflows, including chunking, rate limits, retries. Discover the tools that put these patterns into practice."
-    },
-    {
-      "titulo": "Scribe v3 by ElevenLabs",
-      "link": "https://www.producthunt.com/products/elevenlabs",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T18:18:20+00:00",
-      "extracto": "Speech to text with 27% fewer errors in 90+ languages Discussion | Link"
-    },
     {
       "titulo": "Mister Blocks",
       "link": "https://www.producthunt.com/products/mister-blocks",
@@ -14686,6 +14614,99 @@
       "extracto": "Create a Roblox animation using only Claude and ElevenLabs. Learn to build professional stories without complex software.",
       "vistas": 215212,
       "miniatura": "https://i.ytimg.com/vi/xYR6AItHfFI/hqdefault.jpg"
+    },
+    {
+      "titulo": "Introducing widgets on iOS",
+      "link": "https://www.youtube.com/watch?v=Vyf_xvsn4Os",
+      "fuente": "Claude",
+      "categoria": "youtube",
+      "fecha": "2026-12-14T17:54:39+00:00",
+      "extracto": "Make your own Home Screen widgets with Claude. Describe what you want to see, like notes for your next meeting or a pickleball ...",
+      "vistas": 1580950,
+      "miniatura": "https://i.ytimg.com/vi/Vyf_xvsn4Os/hqdefault.jpg"
+    },
+    {
+      "titulo": "One Student + Claude AI Just Found a Hidden Dwarf Planet in 5 Hours!",
+      "link": "https://www.youtube.com/watch?v=bvSwumLz-vo",
+      "fuente": "Swastik ",
+      "categoria": "youtube",
+      "fecha": "2026-12-10T10:15:28+00:00",
+      "extracto": "An astrophysics PhD student gave Anthropic's Claude Fable 5.2 a single prompt and 100 GB of storage to scan public NASA ...",
+      "vistas": 688170,
+      "miniatura": "https://i.ytimg.com/vi/bvSwumLz-vo/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Hill climbing with Claude Code",
+      "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+      "fuente": "Claude",
+      "categoria": "youtube",
+      "fecha": "2026-12-15T20:52:38+00:00",
+      "extracto": "An eval is a test that scores your AI app, and hill climbing is a loop that raises the score one change at a time. Learn how to use ...",
+      "vistas": 382000,
+      "miniatura": "https://i.ytimg.com/vi/rjI-Xieb9v8/hqdefault.jpg"
+    },
+    {
+      "titulo": "15 Mind Blowing Ways to Use Claude in 2027",
+      "link": "https://www.youtube.com/watch?v=8ccw0DznyRQ",
+      "fuente": "Nate Herk | AI Automation",
+      "categoria": "youtube",
+      "fecha": "2026-12-13T15:15:57+00:00",
+      "extracto": "6 FREE Clay skills to land your first clients: https://dub.sh/4HTmLIR How I built an AI agency from 0 to over $1 million per year: ...",
+      "vistas": 284539,
+      "miniatura": "https://i.ytimg.com/vi/8ccw0DznyRQ/hqdefault.jpg"
+    },
+    {
+      "titulo": "Qwen 4 + Hermes Agent 1.0 is INSANE (Why I Dropped Claude Code)",
+      "link": "https://www.youtube.com/watch?v=PfL1_K4_rp0",
+      "fuente": "Kai",
+      "categoria": "youtube",
+      "fecha": "2026-12-10T15:30:01+00:00",
+      "extracto": "Hermes Agent 1.0 + Qwen 4 35B A3B can be a free local AI agent that you leave running overnight. But with Hermes's default ...",
+      "vistas": 211921,
+      "miniatura": "https://i.ytimg.com/vi/PfL1_K4_rp0/hqdefault.jpg"
+    },
+    {
+      "titulo": "I Tested GPT-6.3 Astra. What You Need to Know.",
+      "link": "https://www.youtube.com/watch?v=c8Y0PckYY-s",
+      "fuente": "Nate Herk | AI Automation",
+      "categoria": "youtube",
+      "fecha": "2026-12-11T22:46:48+00:00",
+      "extracto": "Try Higgsfield with Astra: https://higgsfield.ai/ab/tdbybj FREE Scrollcraft Website Design Skill: ...",
+      "vistas": 190889,
+      "miniatura": "https://i.ytimg.com/vi/c8Y0PckYY-s/hqdefault.jpg"
+    },
+    {
+      "titulo": "Dreamina MCP·CLI × Claude Code｜AIエージェント1人で商品広告を大量制作！最新AIマーケティング活用術",
+      "link": "https://www.youtube.com/watch?v=ZXtH8ShPzHE",
+      "fuente": "リーダークリプト Leader of Crypto",
+      "categoria": "youtube",
+      "fecha": "2026-12-14T14:01:55+00:00",
+      "extracto": "https://dreamina.capcut.com/ai-tool/marketing-studio?utm_medium=social&utm_source=youtube&utm_campaign= ...",
+      "vistas": 73664,
+      "miniatura": "https://i.ytimg.com/vi/ZXtH8ShPzHE/hqdefault.jpg"
+    },
+    {
+      "titulo": "MCP vs API: Why Do AI Agents Need MCP If We Already Have APIs?",
+      "link": "https://www.youtube.com/watch?v=PwNgM-SoLq8",
+      "fuente": "Tech with Nabin",
+      "categoria": "youtube",
+      "fecha": "2026-12-13T03:30:18+00:00",
+      "extracto": "What is MCP (Model Context Protocol), and why do we need it if we already have APIs? Short answer: MCP doesn't replace APIs.",
+      "vistas": 1704,
+      "miniatura": "https://i.ytimg.com/vi/PwNgM-SoLq8/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Plug Claude Into Your Facebook Ads (Meta s Official Connector)",
+      "link": "https://www.youtube.com/watch?v=X35LTIhYBPg",
+      "fuente": "John Simon",
+      "categoria": "youtube",
+      "fecha": "2026-12-13T07:14:04+00:00",
+      "extracto": "You can now plug Claude straight into your Facebook and Instagram ads, and Meta built the plug themselves. Talk to your ad ...",
+      "vistas": 1972,
+      "miniatura": "https://i.ytimg.com/vi/X35LTIhYBPg/hqdefault.jpg",
+      "short": true
     }
   ]
 }

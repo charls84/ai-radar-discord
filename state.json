@@ -1,14 +1,5 @@
 {
   "vistos": [
-    "476691556dcfcff0",
-    "419bd2dfa2cceb7d",
-    "28247e7fa2f8b24e",
-    "445b18e169507a26",
-    "bc293452bcbedc87",
-    "0b273fcde1150b91",
-    "ab9c8ec372231eb2",
-    "49c074abcab30fdd",
-    "035ab6d04c0dd266",
     "bd30ba25487a1eab",
     "558273eed7b410bf",
     "067ab2307be227ee",
@@ -1999,81 +1990,18 @@
     "73729bbb3b366f97",
     "0f411f76bf00ff02",
     "aa2f7368d1f96c6a",
-    "74eb0314aaf5dc90"
+    "74eb0314aaf5dc90",
+    "135a599e1c0d0b1e",
+    "5156376aa45fda99",
+    "112ba059c136864d",
+    "0c4b49866935e839",
+    "a70027a5a72dd118",
+    "2e82ce2185e4e27f",
+    "42e546b115a57dff",
+    "fea1089286e88224",
+    "5a3cf719d60e04f7"
   ],
   "archivo": [
-    {
-      "titulo": "Mister Blocks",
-      "link": "https://www.producthunt.com/products/mister-blocks",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T03:26:18+00:00",
-      "extracto": "Take a picture of your LEGO and AI will make a build Discussion | Link"
-    },
-    {
-      "titulo": "RigSpark",
-      "link": "https://www.producthunt.com/products/rigspark",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T01:26:24+00:00",
-      "extracto": "Know which AI to run on your own computer Discussion | Link"
-    },
-    {
-      "titulo": "bonds chat",
-      "link": "https://www.producthunt.com/products/bonds-2",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T05:07:26+00:00",
-      "extracto": "Multiplayer AI that dies if you and your friends flake Discussion | Link"
-    },
-    {
-      "titulo": "Valin",
-      "link": "https://www.producthunt.com/products/valin",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T13:06:44+00:00",
-      "extracto": "Your private memory for everything you save. Discussion | Link"
-    },
-    {
-      "titulo": "Mitra MCP",
-      "link": "https://www.producthunt.com/products/mitra-5",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T18:52:46+00:00",
-      "extracto": "Give your AI agents access to your personal phone line Discussion | Link"
-    },
-    {
-      "titulo": "Muse Ember by Meta",
-      "link": "https://www.producthunt.com/products/meta-ai",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-09T22:14:58+00:00",
-      "extracto": "Meta's low-cost AI model for high-volume agent tasks Discussion | Link"
-    },
-    {
-      "titulo": "Subscriptrack",
-      "link": "https://www.producthunt.com/products/subscriptrack",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T14:06:07+00:00",
-      "extracto": "Connect your email, see every subscription you pay for Discussion | Link"
-    },
-    {
-      "titulo": "MiniMax H3-Image",
-      "link": "https://www.producthunt.com/products/minimax",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T16:35:28+00:00",
-      "extracto": "Bringing 4K image generation into the 10-second era Discussion | Link"
-    },
-    {
-      "titulo": "Shot.video",
-      "link": "https://www.producthunt.com/products/shot-video",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T11:14:30+00:00",
-      "extracto": "Multi-camera videos with the phones you already own Discussion | Link"
-    },
     {
       "titulo": "Xolace",
       "link": "https://www.producthunt.com/products/xolace",
@@ -14707,6 +14635,99 @@
       "vistas": 1972,
       "miniatura": "https://i.ytimg.com/vi/X35LTIhYBPg/hqdefault.jpg",
       "short": true
+    },
+    {
+      "titulo": "AI Scientist Grills Claude AI Over Superintelligence And Extinction",
+      "link": "https://www.youtube.com/watch?v=4U1aaTW8rzE",
+      "fuente": "Decoded Genius Clips",
+      "categoria": "youtube",
+      "fecha": "2026-12-14T14:00:03+00:00",
+      "extracto": "Full conversation: https://youtu.be/QJu1oiOAlzw BECOME A SPONSOR: Email: will@decodedgenius.com Will read him nine ...",
+      "vistas": 1155419,
+      "miniatura": "https://i.ytimg.com/vi/4U1aaTW8rzE/hqdefault.jpg"
+    },
+    {
+      "titulo": "xQc made Claude works for 24 hours and things got WEIRD 💀",
+      "link": "https://www.youtube.com/watch?v=kzWGREoHf4I",
+      "fuente": "ClipClapz",
+      "categoria": "youtube",
+      "fecha": "2026-12-11T12:39:27+00:00",
+      "extracto": "xqc #roblox #gaming #funny #fyp.",
+      "vistas": 700410,
+      "miniatura": "https://i.ytimg.com/vi/kzWGREoHf4I/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "xQc DEMOTES Claude Fable 5.2 and Puts ChatGPT Astra 6.3 in Charge to code his Roblox Game",
+      "link": "https://www.youtube.com/watch?v=6PB11HC_pzA",
+      "fuente": "xQc",
+      "categoria": "youtube",
+      "fecha": "2026-12-12T08:07:04+00:00",
+      "extracto": "Streaming every day on Twitch and Kick! https://twitch.tv/xqc https://kick.com/xqc Stay Connected with xQc: ▻Twitter: ...",
+      "vistas": 385137,
+      "miniatura": "https://i.ytimg.com/vi/6PB11HC_pzA/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Projects Are INSANE When You Set Them Up Right",
+      "link": "https://www.youtube.com/watch?v=iLyIkPecgXs",
+      "fuente": "Brooke Wright - AI Strategist + Educator",
+      "categoria": "youtube",
+      "fecha": "2026-12-11T21:00:03+00:00",
+      "extracto": "Join my community here: https://www.skool.com/wright-mode-membership/about Claude just completely rebuilt Projects. If you've ...",
+      "vistas": 346351,
+      "miniatura": "https://i.ytimg.com/vi/iLyIkPecgXs/hqdefault.jpg"
+    },
+    {
+      "titulo": "🔥 I Built a FULLY Voice-Acted AI Game From Scratch Using Dreamina MCP Claude!",
+      "link": "https://www.youtube.com/watch?v=OfZUcqRi-IM",
+      "fuente": "𝘉𝘭𝘰𝘤𝘬𝘝𝘦𝘳𝘴𝘦 𝘈𝘐",
+      "categoria": "youtube",
+      "fecha": "2026-12-17T05:02:05+00:00",
+      "extracto": "Try SeedAudio 1.5 On Dreamina AI: ...",
+      "vistas": 4811,
+      "miniatura": "https://i.ytimg.com/vi/OfZUcqRi-IM/hqdefault.jpg"
+    },
+    {
+      "titulo": "Davinci resolve MCP | claude chatgpt free MCP server | free davinci resolve MCP | viral claude MCP",
+      "link": "https://www.youtube.com/watch?v=WpbW4CMoybE",
+      "fuente": "TechnoMean",
+      "categoria": "youtube",
+      "fecha": "2026-12-11T14:12:15+00:00",
+      "extracto": "",
+      "vistas": 1114,
+      "miniatura": "https://i.ytimg.com/vi/WpbW4CMoybE/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "The new Adobe AI features you can t ignore #Adobe #Innovation",
+      "link": "https://www.youtube.com/watch?v=9zA8PH952KE",
+      "fuente": "Christina Edit",
+      "categoria": "youtube",
+      "fecha": "2026-12-12T08:02:43+00:00",
+      "extracto": "Adobe Max announced a new AI integration for Adobe apps. Learn how the MCP connector will link ChatGPT and Claude to your ...",
+      "vistas": 463,
+      "miniatura": "https://i.ytimg.com/vi/9zA8PH952KE/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "I Paid Claude $100 to Make Custom Skins...",
+      "link": "https://www.youtube.com/watch?v=lp-PWi6KNX8",
+      "fuente": "Premfn",
+      "categoria": "youtube",
+      "fecha": "2026-12-11T21:44:39+00:00",
+      "extracto": "I Paid Claude $100 to Make Custom Skins... music rights: \"Getting It Done\" Kevin MacLeod (incompetech.com) Licensed under ...",
+      "vistas": 391463,
+      "miniatura": "https://i.ytimg.com/vi/lp-PWi6KNX8/hqdefault.jpg"
+    },
+    {
+      "titulo": "How to get the most out of Claude Duet",
+      "link": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
+      "fuente": "Claude",
+      "categoria": "youtube",
+      "fecha": "2026-12-12T19:16:06+00:00",
+      "extracto": "Claude Duet, a proactive agent for work, is out of research preview. Here's one workday with it, message by message.",
+      "vistas": 339245,
+      "miniatura": "https://i.ytimg.com/vi/GdhaI9s6Unc/hqdefault.jpg"
     }
   ]
 }

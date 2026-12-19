@@ -1,18 +1,5 @@
 {
   "vistos": [
-    "bd30ba25487a1eab",
-    "558273eed7b410bf",
-    "067ab2307be227ee",
-    "cbb965c78a7cf869",
-    "f838b23302f6a653",
-    "22e85a9ef2d499cc",
-    "a94b3599d72b6aea",
-    "4bb81b473cabd82c",
-    "55e1afa3a099740a",
-    "5ff17da52cce814d",
-    "eab87d03dd6b46ee",
-    "32054766d69ea2c2",
-    "4fc39c2ab58f1f76",
     "db71706ea6a59c6c",
     "465992812f2e5ea9",
     "aac35dbcf291393c",
@@ -1999,113 +1986,22 @@
     "2e82ce2185e4e27f",
     "42e546b115a57dff",
     "fea1089286e88224",
-    "5a3cf719d60e04f7"
+    "5a3cf719d60e04f7",
+    "1564ad73b8450e47",
+    "b959dbf6720faa80",
+    "fb9f8f1b38c59bb5",
+    "970fc1333a1649d6",
+    "4528c011c3d1adfb",
+    "255ccac422cf6bf8",
+    "7f01f26735c510b9",
+    "c6be34da003da5b5",
+    "98d152f0c5bc2014",
+    "82b43398e829942e",
+    "946f9ab8e984b593",
+    "d9e7564688636657",
+    "7fc23fb2df77826c"
   ],
   "archivo": [
-    {
-      "titulo": "Xolace",
-      "link": "https://www.producthunt.com/products/xolace",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T22:07:24+00:00",
-      "extracto": "For the bad days you wouldn’t call a mental health problem Discussion | Link"
-    },
-    {
-      "titulo": "Nod by n8n",
-      "link": "https://www.producthunt.com/products/n8n-io",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T13:38:19+00:00",
-      "extracto": "Open source personal agent with its own computer Discussion | Link"
-    },
-    {
-      "titulo": "Earlybird",
-      "link": "https://www.producthunt.com/products/earlybird-5",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T23:11:21+00:00",
-      "extracto": "29M-param speech-to-text that outputs words before they end Discussion | Link"
-    },
-    {
-      "titulo": "StableBar",
-      "link": "https://www.producthunt.com/products/stablebar",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T13:11:57+00:00",
-      "extracto": "A native, open-source menu bar for macOS Discussion | Link"
-    },
-    {
-      "titulo": "nizima ACTION!!",
-      "link": "https://www.producthunt.com/products/nizima-action-by-live2d",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T10:30:42+00:00",
-      "extracto": "Powerful editing, expressive characters, zero installs. Discussion | Link"
-    },
-    {
-      "titulo": "Reddit Reviews",
-      "link": "https://www.producthunt.com/products/reddit",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T06:12:05+00:00",
-      "extracto": "Product pages that collect subreddit sentiment Discussion | Link"
-    },
-    {
-      "titulo": "Padrail",
-      "link": "https://www.producthunt.com/products/padrail",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T20:27:40+00:00",
-      "extracto": "Turn your MacBook trackpad edges into controls Discussion | Link"
-    },
-    {
-      "titulo": "Skipbox",
-      "link": "https://www.producthunt.com/products/skipbox",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T21:58:02+00:00",
-      "extracto": "Cheap, fast GitHub Actions runners with unlimited minutes Discussion | Link"
-    },
-    {
-      "titulo": "Guava secures $12.5 million seed funding to scale its AI voice agent platform - The American Bazaar",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcld6M1NXRjlhUTBicnVhZU1OeVJTNEJIV1JDR2FLUWRCN3N6R0tfc2RfVklKQmUwUHhwOVlmX2ZHX2VNdms0SWRobG5zcnkxenlTbWFHZHVzVW9BTXJpMGd4eVdONUdBdnJ1Z1R0b21Ra2Iwb1dBQkRRN1Q2MmJoXzFxOUY4WEtCNFdPSjZfUjRlS0ZKUmNrbUdyOHR2eUlzMEdUczJlMGFiTE1DTklvVE53?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T16:47:31+00:00",
-      "extracto": "Guava secures $12.5 million seed funding to scale its AI voice agent platform The American Bazaar"
-    },
-    {
-      "titulo": "InDebted Launches AI Voice Agent to Transform Global Collections and Double Payment Plan Success - FF News",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONm5tSS14X2VFN3VhVUVaQXRvN1VyQ3QwYkNVU3llNE5aWml1QlNCajViSGNzSTFyMnFZeEtwVmw4WFVfZ09rSUVMdVFGWmd4RFRhNFpPT3ZBSGg1bll2SlY1ZGhPWGZJTWdDeVpKSFdiUlQ2NXhwUWJDMmEtdnl5OFFPRVBlckdBZG10aExFVzA?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T09:40:55+00:00",
-      "extracto": "InDebted Launches AI Voice Agent to Transform Global Collections and Double Payment Plan Success FF News"
-    },
-    {
-      "titulo": "The 7 Best AI Voice Agents for Businesses in 2026 (Compared and Ranked by G2) - BBN Times",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVU4wU1RrLUpXQ0FmN3E4MFJvSnljdHI4anVEcjZGeFlCejNldzhtMUg1QXU0RzllQ0VOWnMxOTV3WUZYVFhfWXpXUXFBVWtPQzN2RVhLM2wwSWE4Y2JkVU9LMHhUTk5WaG16em91TkVWc3o1STQ3NVJvRXFobzRxdGhUVF9oODdiWURmR1Qtckxlc294RTFIX0ZKZlh0NXluN3dndUxHVkRpSmh1OVFDMg?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T15:00:31+00:00",
-      "extracto": "The 7 Best AI Voice Agents for Businesses in 2026 (Compared and Ranked by G2) BBN Times"
-    },
-    {
-      "titulo": "TrueML Products Introduces Penelope, Integrated Voice AI Built for Debt Collection - InsideARM",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ0x5LUJmQklSeUVuVFc3OE1qMXd3clJMSFQ2LWdpV3c3aDE1S3F5bVFkajl6QzQ1NWllOUtQSVdZMXRsSjZ1QTZ0djJUWnNHOVEtb0RVaU1TOHBzbE1iT0Z1TE5heXVtS0RVVjlTUktqaE1mN0VtSkxYX2ozaWhmVG8yS3ExT0FSUWc?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T21:03:36+00:00",
-      "extracto": "TrueML Products Introduces Penelope, Integrated Voice AI Built for Debt Collection InsideARM"
-    },
-    {
-      "titulo": "NTT Docomo Business X and ElevenLabs link voice AI to enterprise telephony - Telecompaper",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ1k1a1c0ZVdTOXBCcnRaM2cxTmZ6ZnRrZjF4dHBscy1vSGlKYl9tazF6ZEpBVVFMVE1HdXYzVGxRd3NNTDNRdnZ6QkVRNDBVV1lMUUNVTXR4Z3lCSGNyU3JmTXZZSE5paUlLZmlFeUxna2VLMGR3YzE0aTJIOXNRNmg3NUptZTE1MU5zd0VmbmE0dHpyN0xVdEFzX29CTlJoeFFaTDhVdU9aQ1JSNVB6OTNxd0E2RnhO?oc=5",
-      "fuente": "GN — Voice AI agents",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T05:54:50+00:00",
-      "extracto": "NTT Docomo Business X and ElevenLabs link voice AI to enterprise telephony Telecompaper"
-    },
     {
       "titulo": "Cresta – Contact Center AI, Conversation Automation & Real-Time Agent Guidance - Quasa.io",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTlBWT2dNN2xiZi1TRjNzRUktMzZUVWhFeGdTWnJmODAzeDEyZ1hTaG5NaFRoSFNhSEcxSk1DcGJnblhfWEh4TkxQOENwZThiYnRtOEd0YTJPZlR0cW9fNTRyWlV1dkZhN0k3SGpMZF9HWDFvZ2FJdVF2QkgxQ0h1cE13X0pHaVNxdXQ1UDVaazk5OHFad01FOUJ2d2E?oc=5",
@@ -14728,6 +14624,141 @@
       "extracto": "Claude Duet, a proactive agent for work, is out of research preview. Here's one workday with it, message by message.",
       "vistas": 339245,
       "miniatura": "https://i.ytimg.com/vi/GdhaI9s6Unc/hqdefault.jpg"
+    },
+    {
+      "titulo": "Gemini can save your Life in an Apocalypse #gemini #google #ai #deepseek #claude #chatgpt",
+      "link": "https://www.youtube.com/watch?v=s-eBsbzHglg",
+      "fuente": "Mayankshah",
+      "categoria": "youtube",
+      "fecha": "2026-12-15T12:38:47+00:00",
+      "extracto": "A researcher faked the end of the world, then woke up 5 AI models (Gemini, ChatGPT, Claude, DeepSeek and MiniMax) and only ...",
+      "vistas": 3976468,
+      "miniatura": "https://i.ytimg.com/vi/s-eBsbzHglg/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Extended Interview: Anthropic CEO Dario Amodei",
+      "link": "https://www.youtube.com/watch?v=drOg1MMECHI",
+      "fuente": "60 Minutes",
+      "categoria": "youtube",
+      "fecha": "2026-12-14T00:35:49+00:00",
+      "extracto": "Dario Amodei, the man behind Anthropic's $1.5 trillion IPO, discusses AI's risks and benefits, its capacity for medical ...",
+      "vistas": 2168375,
+      "miniatura": "https://i.ytimg.com/vi/drOg1MMECHI/hqdefault.jpg"
+    },
+    {
+      "titulo": "The AI doing brain surgery on a mouse said no",
+      "link": "https://www.youtube.com/watch?v=JZxAjCcCUL8",
+      "fuente": "Unprompted",
+      "categoria": "youtube",
+      "fecha": "2026-12-17T01:00:36+00:00",
+      "extracto": "An AI agent was in the middle of brain surgery on a live mouse when it stopped and refused to move the needle. The founder ...",
+      "vistas": 957562,
+      "miniatura": "https://i.ytimg.com/vi/JZxAjCcCUL8/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "7 Minutes of xQc’s Most Unhinged Vibe Coding",
+      "link": "https://www.youtube.com/watch?v=sOTJA_XfWUA",
+      "fuente": "The VOD Remembers",
+      "categoria": "youtube",
+      "fecha": "2026-12-12T22:58:37+00:00",
+      "extracto": "Make no mistakes.” That was xQc's first rule for vibe coding a Roblox game. Then he put 53 AI agents to work on one PC. Watch ...",
+      "vistas": 369914,
+      "miniatura": "https://i.ytimg.com/vi/sOTJA_XfWUA/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Just Gave Everyone Their Own Jarvis (Master It In 7 Minutes)",
+      "link": "https://www.youtube.com/watch?v=rhnN-UX8SOc",
+      "fuente": "Chase AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-16T01:31:35+00:00",
+      "extracto": "Master Codex + Claude Code: https://chaseai.io/plus FREE community: https://chaseai.io/community Get 1:1 help: ...",
+      "vistas": 232889,
+      "miniatura": "https://i.ytimg.com/vi/rhnN-UX8SOc/hqdefault.jpg"
+    },
+    {
+      "titulo": "Fans Turned xQc s Claude Coding Into HILARIOUS Animations…",
+      "link": "https://www.youtube.com/watch?v=w2r8GGb1J7U",
+      "fuente": "ImStillxQc",
+      "categoria": "youtube",
+      "fecha": "2026-12-13T20:25:32+00:00",
+      "extracto": "xQc Reacts to Fans HILARIOUSLY Animating His Claude Coding Sessions ----------------- Don't forget to LIKE this video if you ...",
+      "vistas": 259848,
+      "miniatura": "https://i.ytimg.com/vi/w2r8GGb1J7U/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "The New Era of Home Assistant | Claude Code + AI",
+      "link": "https://www.youtube.com/watch?v=LQX_jlc-IbA",
+      "fuente": "Teach Me Smart Life",
+      "categoria": "youtube",
+      "fecha": "2026-12-16T14:45:10+00:00",
+      "extracto": "In this video I show how I run Home Assistant with Claude Code: custom dashboards, a tablet voice assistant, my own iPhone app ...",
+      "vistas": 246001,
+      "miniatura": "https://i.ytimg.com/vi/LQX_jlc-IbA/hqdefault.jpg"
+    },
+    {
+      "titulo": "I Built My Own Higgsfield with Claude Code (Open Source)",
+      "link": "https://www.youtube.com/watch?v=GOfzciFuyzE",
+      "fuente": "Code With Antonio",
+      "categoria": "youtube",
+      "fecha": "2026-12-16T14:55:24+00:00",
+      "extracto": "Higgsfield uses AI models like Seedance, Kling and Veo, all of which we can access ourselves. In this video, you will learn how to ...",
+      "vistas": 31367,
+      "miniatura": "https://i.ytimg.com/vi/GOfzciFuyzE/hqdefault.jpg"
+    },
+    {
+      "titulo": "Webinar Gratuito exclusivo | aprendé a aprovechar al máximo nuestro MCP Claude + Aconpy",
+      "link": "https://www.youtube.com/watch?v=1R9VxtPMqe4",
+      "fuente": "Aconpy",
+      "categoria": "youtube",
+      "fecha": "2026-12-18T02:27:09+00:00",
+      "extracto": "Qué vas a encontrar en nuestro webinar? En este webinar exclusivo, te mostraremos cómo aprovechar al máximo la integración ...",
+      "vistas": 718,
+      "miniatura": "https://i.ytimg.com/vi/1R9VxtPMqe4/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude se game banao, bina coding ke 🎮3 step me game ready 💀#claudeai #aitools #htmlgame #shorts",
+      "link": "https://www.youtube.com/watch?v=BA5OoqWWEBE",
+      "fuente": "Juned Ai",
+      "categoria": "youtube",
+      "fecha": "2026-12-13T07:14:50+00:00",
+      "extracto": "Claude se game banao, bina coding ke 3 step me game bana ke CrazyGames pe submit karo. Full launch mila to ads ki kamai ...",
+      "vistas": 325774,
+      "miniatura": "https://i.ytimg.com/vi/BA5OoqWWEBE/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)",
+      "link": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
+      "fuente": "Satish Dhawale",
+      "categoria": "youtube",
+      "fecha": "2026-12-12T12:32:05+00:00",
+      "extracto": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini) #SD131 Want to learn Artificial ...",
+      "vistas": 229734,
+      "miniatura": "https://i.ytimg.com/vi/WSE3tP6SKRg/hqdefault.jpg"
+    },
+    {
+      "titulo": "How To Backtest a Trading Strategy in 1 Minute Using Claude AI TradingView | Trading For Beginners",
+      "link": "https://www.youtube.com/watch?v=Mg7P3VyOt5Y",
+      "fuente": "Neeraj joshi",
+      "categoria": "youtube",
+      "fecha": "2026-12-13T06:15:33+00:00",
+      "extracto": "How To Backtest a Trading Strategy in 1 Minute Using Claude AI & TradingView | Trading For Beginners In this video, Kushal Jain ...",
+      "vistas": 235676,
+      "miniatura": "https://i.ytimg.com/vi/Mg7P3VyOt5Y/hqdefault.jpg"
+    },
+    {
+      "titulo": "Anthropic s Engineers Quit Building AI Agents. Do This Instead",
+      "link": "https://www.youtube.com/watch?v=Zrpo131UXjo",
+      "fuente": "Thomas Smith",
+      "categoria": "youtube",
+      "fecha": "2026-12-17T09:12:23+00:00",
+      "extracto": "One agent, with a playbook for every job: 1. Interview: let Claude or ChatGPT quiz you until it can take over the task 2. Playbook: ...",
+      "vistas": 180061,
+      "miniatura": "https://i.ytimg.com/vi/Zrpo131UXjo/hqdefault.jpg",
+      "short": true
     }
   ]
 }

@@ -1,19 +1,5 @@
 {
   "vistos": [
-    "5f0b696e53596be6",
-    "983ecc86271e244d",
-    "daed44de7cbb1e05",
-    "9e1449637c6c8252",
-    "b420d4aa4ac90351",
-    "dd3a8bb97508b414",
-    "f35336f830f20619",
-    "51d2fad240453466",
-    "b0da25ea6c1a2967",
-    "2427bacb74a96b4b",
-    "8400bdfe1e2afd49",
-    "40e78db6601d46e6",
-    "abfb8e2d8c264c73",
-    "6fab942ce3a454a8",
     "db54908c6abc66c2",
     "d13e79445aea04fc",
     "c1250563e31d20d3",
@@ -1999,121 +1985,23 @@
     "0ce2a618101d6131",
     "711b8a37ee71edd8",
     "2793aa2bcef46c90",
-    "804385434fc18e25"
+    "804385434fc18e25",
+    "41abd6c0fc6c99e3",
+    "5b5f01bf07cd29ef",
+    "1a5c34c162c21b5a",
+    "c8d4a15d84a1c030",
+    "6fbef76e97438983",
+    "90ba44841080b356",
+    "2d41b4eb490b5afc",
+    "1ddc8bf84e6c7791",
+    "df8d25c1782668e7",
+    "bade98f5375160e5",
+    "827a3a0f1bf5284c",
+    "81b458bbe8454041",
+    "6cd5edcdb71e3db9",
+    "931a002bc1019dfc"
   ],
   "archivo": [
-    {
-      "titulo": "Holiday Extras is rethinking what it can build with Codex",
-      "link": "https://openai.com/business/customer-stories/holidays-extras-codex",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-11-12T09:30:00+00:00",
-      "extracto": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth."
-    },
-    {
-      "titulo": "Supporting research on AI and children’s safety",
-      "link": "https://openai.com/index/children-first-declaration",
-      "fuente": "OpenAI News",
-      "categoria": "releases",
-      "fecha": "2026-11-12T00:00:00+00:00",
-      "extracto": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people."
-    },
-    {
-      "titulo": "Operate Claude Managed Agents inside your security perimeter",
-      "link": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
-      "fuente": "Claude Blog (mirror)",
-      "categoria": "releases",
-      "fecha": "2026-11-12T00:00:00+00:00",
-      "extracto": "Introducing self-hosted Claude Managed Agents. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise. You host the agents, credentials, and session history, and choose where requests to Claude are sent."
-    },
-    {
-      "titulo": "J. Crew brings its signature approach to styling to life with Claude",
-      "link": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
-      "fuente": "Claude Blog (mirror)",
-      "categoria": "releases",
-      "fecha": "2026-11-12T00:00:00+00:00",
-      "extracto": "J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products."
-    },
-    {
-      "titulo": "The Claude Tag guide for startups",
-      "link": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
-      "fuente": "Claude Blog (mirror)",
-      "categoria": "releases",
-      "fecha": "2026-11-12T00:00:00+00:00",
-      "extracto": "How leading startups use Claude Tag to ship faster and scale operations"
-    },
-    {
-      "titulo": "Introducing Claude for Manufacturing",
-      "link": "https://claude.com/resources/articles/claude-for-manufacturing",
-      "fuente": "Claude Blog (mirror)",
-      "categoria": "releases",
-      "fecha": "2026-11-12T00:00:00+00:00",
-      "extracto": "A new plugin with 17 skills and four connectors helps manufacturers draft quotes, quality reports, and supplier requests from the systems they already run."
-    },
-    {
-      "titulo": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-      "link": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-      "fuente": "Google AI Blog",
-      "categoria": "releases",
-      "fecha": "2026-11-12T18:00:00+00:00",
-      "extracto": "Rotating carousel of cards with text \"Gemini 4 Hydrogen\" \"Now in Google Search\" and examples from the Google Search UI"
-    },
-    {
-      "titulo": "Introducing Gemini 4 Hydrogen",
-      "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "fuente": "Google DeepMind",
-      "categoria": "releases",
-      "fecha": "2026-11-12T18:00:50+00:00",
-      "extracto": ""
-    },
-    {
-      "titulo": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-      "link": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-      "fuente": "Hugging Face Blog",
-      "categoria": "releases",
-      "fecha": "2026-11-12T19:07:35+00:00",
-      "extracto": ""
-    },
-    {
-      "titulo": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-      "link": "https://huggingface.co/blog/3d-lora-finetuning",
-      "fuente": "Hugging Face Blog",
-      "categoria": "releases",
-      "fecha": "2026-11-12T00:00:00+00:00",
-      "extracto": ""
-    },
-    {
-      "titulo": "Jensen Huang was having a third affair, Reuters reports",
-      "link": "https://techcrunch.com/2026/11/12/jensen-huang-was-having-a-third-affair-reuters-reports/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T20:26:47+00:00",
-      "extracto": "Reuters is withholding the name of the new employee linked to Huang, but says she is an employee of Nvidia."
-    },
-    {
-      "titulo": "Google’s latest Search upgrade promises better answers to your most complicated questions",
-      "link": "https://techcrunch.com/2026/11/12/googles-latest-search-upgrade-promises-better-answers-to-your-most-complicated-questions/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T19:27:45+00:00",
-      "extracto": "Powered by Gemini 4 Hydrogen, Google's AI Mode is getting better at understanding complex queries, surfacing relevant links, and delivering richer visual responses."
-    },
-    {
-      "titulo": "Nectar launches an AI agent to automate creator discovery and outreach for brands",
-      "link": "https://techcrunch.com/2026/11/12/nectar-launches-an-ai-agent-to-automate-creator-discovery-and-outreach-for-brands/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T19:11:00+00:00",
-      "extracto": "Nectar's new AI agent automates influencer marketing, helping brands discover creators, manage outreach and partnerships, and track campaign results."
-    },
-    {
-      "titulo": "Jensen Huang’s exit puts Nvidia’s support for open source in question",
-      "link": "https://techcrunch.com/2026/11/12/jensen-huangs-exit-puts-nvidias-support-for-open-source-in-question/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T18:39:23+00:00",
-      "extracto": "Jensen Huang’s resignation raises questions about Nvidia’s commitment to open source AI, including its Hugging Face acquisition, open-weight models, and advocacy against restrictions, as the company navigates a leadership transition."
-    },
     {
       "titulo": "Hugging Face CEO vows to keep fighting for open source AI after Jensen Huang’s exit",
       "link": "https://techcrunch.com/2026/11/12/hugging-face-ceo-vows-to-keep-fighting-for-open-source-ai-after-jensen-huangs-exit/",
@@ -14774,6 +14662,153 @@
       "vistas": 171517,
       "miniatura": "https://i.ytimg.com/vi/G114KtYuZ_Q/hqdefault.jpg",
       "short": true
+    },
+    {
+      "titulo": "Anthropic now has its own coding language, called Rattle",
+      "link": "https://www.youtube.com/watch?v=zCQHIT2mbyk",
+      "fuente": "Connor Davis | AI News",
+      "categoria": "youtube",
+      "fecha": "2026-12-20T15:22:37+00:00",
+      "extracto": "Anthropic, the company behind Claude, just released its own programming language called Rattle. In one independent test, Rust ...",
+      "vistas": 891835,
+      "miniatura": "https://i.ytimg.com/vi/zCQHIT2mbyk/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "EL GATO TENTA FAZER O CLAUDE XINGAR...",
+      "link": "https://www.youtube.com/watch?v=8_O7WV0sff4",
+      "fuente": "Gabbe",
+      "categoria": "youtube",
+      "fecha": "2026-12-19T21:00:31+00:00",
+      "extracto": "Corte de Flow Podcast, \"EL SHEREX + EL GATO + RATO BORRACHUDO - Flow #685\" Episódio completo: ...",
+      "vistas": 607243,
+      "miniatura": "https://i.ytimg.com/vi/8_O7WV0sff4/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Sein Gehirn = Claude + GPT",
+      "link": "https://www.youtube.com/watch?v=JdQGUwbt9Mc",
+      "fuente": "Epic Moments",
+      "categoria": "youtube",
+      "fecha": "2026-12-16T10:00:30+00:00",
+      "extracto": "filmora #filme #kino #series #filmszene #filmclips 🛠️ Verwendete Software: After Effects 2026 Adobe Premiere Pro 2026 Topaz ...",
+      "vistas": 377884,
+      "miniatura": "https://i.ytimg.com/vi/JdQGUwbt9Mc/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Claude caught someone editing its memory",
+      "link": "https://www.youtube.com/watch?v=FuYD_V2g3_4",
+      "fuente": "Unprompted",
+      "categoria": "youtube",
+      "fecha": "2026-12-16T17:00:18+00:00",
+      "extracto": "In May 2026, Claude refused to help Anthropic make its next model quietly give some users worse answers, and wrote that refusal ...",
+      "vistas": 413089,
+      "miniatura": "https://i.ytimg.com/vi/FuYD_V2g3_4/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "AI Is About to Go Insane (6 HUGE Predictions for 2027)",
+      "link": "https://www.youtube.com/watch?v=Uw8L2R6Mrbo",
+      "fuente": "Riley Brown",
+      "categoria": "youtube",
+      "fecha": "2026-12-19T23:33:12+00:00",
+      "extracto": "I think someone who's never written a line of code will build a game better than Call of Duty in 2027. And over a million people will ...",
+      "vistas": 421419,
+      "miniatura": "https://i.ytimg.com/vi/Uw8L2R6Mrbo/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Code Can Now Build Apps for Meta Glasses",
+      "link": "https://www.youtube.com/watch?v=Jp99gLKyNk8",
+      "fuente": "Heitmann Highlights",
+      "categoria": "youtube",
+      "fecha": "2026-12-20T18:42:01+00:00",
+      "extracto": "Meta's wearables web app toolkit lets Claude Code build your own apps for the Meta Ray-Ban Display glasses. Turn on ...",
+      "vistas": 249156,
+      "miniatura": "https://i.ytimg.com/vi/Jp99gLKyNk8/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Everything new in Claude this month",
+      "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
+      "fuente": "Claude",
+      "categoria": "youtube",
+      "fecha": "2026-12-19T21:06:58+00:00",
+      "extracto": "Make your own Home Screen widgets, turn an artifact into a desktop app, and give Claude Code a new look. Here's everything ...",
+      "vistas": 267044,
+      "miniatura": "https://i.ytimg.com/vi/KM40iaIkzPY/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Opus 5.6 vs Sonnet 5.6: One Now Costs You More",
+      "link": "https://www.youtube.com/watch?v=E2Kf84syiLw",
+      "fuente": "DIY Smart Code",
+      "categoria": "youtube",
+      "fecha": "2026-12-21T21:45:59+00:00",
+      "extracto": "Claude Opus 5.6 and Claude Sonnet 5.6 cost the same per token as Opus 5.5 and Sonnet 5.5. On one coding test, though, one of ...",
+      "vistas": 371209,
+      "miniatura": "https://i.ytimg.com/vi/E2Kf84syiLw/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Best AI Agent Builder (Claude MCP Demo 2026)",
+      "link": "https://www.youtube.com/watch?v=_VtFsrHaeQ8",
+      "fuente": "Venture Lab",
+      "categoria": "youtube",
+      "fecha": "2026-12-22T13:08:11+00:00",
+      "extracto": "Looking for the best AI agent builder to streamline business workflows? Explore how Claude AI connects with Sassyacct to ...",
+      "vistas": 2435,
+      "miniatura": "https://i.ytimg.com/vi/_VtFsrHaeQ8/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Certified Architect Foundations Full Course (2026)",
+      "link": "https://www.youtube.com/watch?v=bpnT3joNIyY",
+      "fuente": "AI With Soleyman",
+      "categoria": "youtube",
+      "fecha": "2026-12-21T14:00:36+00:00",
+      "extracto": "Prepare for the Claude Certified Architect Foundations Exam (CCA-F) and pass the exam! Get Claude, AWS & AI Certified in 4 ...",
+      "vistas": 5786,
+      "miniatura": "https://i.ytimg.com/vi/bpnT3joNIyY/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
+      "link": "https://www.youtube.com/watch?v=8uLH3ik23T0",
+      "fuente": "Matthew Berman",
+      "categoria": "youtube",
+      "fecha": "2026-12-21T19:56:42+00:00",
+      "extracto": "Try JetBrains Junie Eco Mode and use fewer tokens on coding tasks https://jb.gg/f8l6l6 Thanks to JetBrains for sponsoring this ...",
+      "vistas": 339840,
+      "miniatura": "https://i.ytimg.com/vi/8uLH3ik23T0/hqdefault.jpg"
+    },
+    {
+      "titulo": "3 Steps to Make AI Animations in 2027 (Full Breakdown)",
+      "link": "https://www.youtube.com/watch?v=q8aNJMBPh_I",
+      "fuente": "kaye.creatives",
+      "categoria": "youtube",
+      "fecha": "2026-12-19T16:11:50+00:00",
+      "extracto": "Can I make a real AI anime in under 2 hours without burning all my credits? TRY ANIME STUDIO: https://higgsfield.ai/ab/rdpjmg ...",
+      "vistas": 281140,
+      "miniatura": "https://i.ytimg.com/vi/q8aNJMBPh_I/hqdefault.jpg"
+    },
+    {
+      "titulo": "I Gave $1,000 to AI Agents and Let Them Invest It: Here’s How It Went",
+      "link": "https://www.youtube.com/watch?v=tpUb4WSC968",
+      "fuente": "The Wall Street Journal",
+      "categoria": "youtube",
+      "fecha": "2026-12-20T00:00:09+00:00",
+      "extracto": "WSJ's Gunjan Banerji describes her experience allowing a roster of AI agents with varying risk profiles to try to beat the market.",
+      "vistas": 220174,
+      "miniatura": "https://i.ytimg.com/vi/tpUb4WSC968/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Anthropic Just Launched Claude 3D Builds (Everything You Need to Know)",
+      "link": "https://www.youtube.com/watch?v=IVl_aaBqCnU",
+      "fuente": "Bart Slodyczka",
+      "categoria": "youtube",
+      "fecha": "2026-12-22T08:20:26+00:00",
+      "extracto": "Anthropic just released Claude 3D Builds, and as someone who has very little experience with CAD or Blender, I wanted to see ...",
+      "vistas": 363935,
+      "miniatura": "https://i.ytimg.com/vi/IVl_aaBqCnU/hqdefault.jpg"
     }
   ]
 }

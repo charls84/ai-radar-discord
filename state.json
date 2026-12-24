@@ -1,14 +1,5 @@
 {
   "vistos": [
-    "db54908c6abc66c2",
-    "d13e79445aea04fc",
-    "c1250563e31d20d3",
-    "7c1165afc6baf6e5",
-    "cb1e342c913d45a9",
-    "43a31b9f713c9be4",
-    "ebafd2575602751e",
-    "12adfb15b6ad0a12",
-    "d197d130a8e78a76",
     "fbdf324f447d091d",
     "8aca57cac8045e21",
     "5a8fd522dc2ec2d9",
@@ -1999,81 +1990,18 @@
     "827a3a0f1bf5284c",
     "81b458bbe8454041",
     "6cd5edcdb71e3db9",
-    "931a002bc1019dfc"
+    "931a002bc1019dfc",
+    "cc2a6c4705cc6f77",
+    "3827a00afab9156a",
+    "23c66293392385e3",
+    "592122e9da276eff",
+    "b4133e8342219d75",
+    "090e69fc496c227b",
+    "ea55d49dc57d017f",
+    "0cf3e04808d33432",
+    "6142cea3b464560e"
   ],
   "archivo": [
-    {
-      "titulo": "Hugging Face CEO vows to keep fighting for open source AI after Jensen Huang’s exit",
-      "link": "https://techcrunch.com/2026/11/12/hugging-face-ceo-vows-to-keep-fighting-for-open-source-ai-after-jensen-huangs-exit/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T17:36:40+00:00",
-      "extracto": "Hugging Face's CEO pledged to keep fighting for open source AI after Huang's exit, raising questions about Nvidia's $12.9 billion acquisition."
-    },
-    {
-      "titulo": "United Airlines blocks AI agents from booking flights, citing cybersecurity risks",
-      "link": "https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T17:17:58+00:00",
-      "extracto": "The airline said it will not allow customers to use AI agents to book flights and manage reservations."
-    },
-    {
-      "titulo": "SoftBank’s billion-dollar loss may have put a cap on AI’s natural gas ambitions",
-      "link": "https://techcrunch.com/2026/11/12/softbanks-billion-dollar-loss-may-have-put-a-cap-on-ais-natural-gas-ambitions/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T17:00:52+00:00",
-      "extracto": "SoftBank lost over $3 billion preordering natural gas turbines to power AI data centers. Here's what the loss means to power markets."
-    },
-    {
-      "titulo": "Phota Labs uses AI to turn everyday photos into professional-looking shots",
-      "link": "https://techcrunch.com/2026/11/12/phota-labs-uses-ai-to-turn-everyday-photos-into-professional-looking-shots/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T17:00:00+00:00",
-      "extracto": "Rather than giving consumers yet another photo-editing tool, Phota Labs aims to use advances in AI to automate the editing process so it’s easier for anyone to turn everyday moments into better photos."
-    },
-    {
-      "titulo": "Jensen Huang agrees to testify before Congress",
-      "link": "https://techcrunch.com/2026/11/12/jensen-huang-agrees-to-testify-before-congress/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T16:36:37+00:00",
-      "extracto": "Huang, who was ousted as CEO following reports of an alleged affair with a woman suspected of spying for China, agreed to testify Wednesday after several senior lawmakers threatened to subpoena him."
-    },
-    {
-      "titulo": "Five ways Jensen Huang’s ouster from Nvidia could damage the AI industry",
-      "link": "https://techcrunch.com/2026/11/12/five-ways-jensen-huangs-ouster-from-nvidia-could-damage-the-ai-industry/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T16:32:33+00:00",
-      "extracto": "Nvidia's ousted CEO Jensen Huang's downfall isn’t just your run-of-the-mill salacious billionaire sex scandal. He was using his influence to push the AI industry in some very specific ways."
-    },
-    {
-      "titulo": "Trump floats Apple chairman Tim Cook as Jensen Huang’s successor",
-      "link": "https://techcrunch.com/2026/11/12/trump-floats-apple-chairman-tim-cook-as-jensen-huangs-successor/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T16:12:44+00:00",
-      "extracto": "In a post on Truth Social, President Trump says only one man can take Jensen Huang's place as head of Nvidia: Tim Cook."
-    },
-    {
-      "titulo": "Jensen Huang is out at Nvidia — who is Colette Kress, his interim replacement?",
-      "link": "https://techcrunch.com/2026/11/12/jensen-huang-is-out-at-nvidia-who-is-colette-kress-his-interim-replacement/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T15:37:29+00:00",
-      "extracto": "Nvidia CFO Colette Kress is taking over as an interim replacement for longtime CEO Jensen Huang, who is embroiled in scandal."
-    },
-    {
-      "titulo": "Norwest pushes deeper into AI with new $4B fund",
-      "link": "https://techcrunch.com/2026/11/12/norwest-pushes-deeper-into-ai-with-new-4b-fund/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T15:18:14+00:00",
-      "extracto": "This is the investment firm's largest fund to date."
-    },
     {
       "titulo": "Cyberattack on Fireworks AI allowed hackers to access Notion customers’ chat transcripts",
       "link": "https://techcrunch.com/2026/11/12/cyberattack-on-fireworks-ai-allowed-hackers-to-access-notion-customers-chat-transcripts/",
@@ -14809,6 +14737,101 @@
       "extracto": "Anthropic just released Claude 3D Builds, and as someone who has very little experience with CAD or Blender, I wanted to see ...",
       "vistas": 363935,
       "miniatura": "https://i.ytimg.com/vi/IVl_aaBqCnU/hqdefault.jpg"
+    },
+    {
+      "titulo": "EL GATO MONTOU UMA EMPRESA SÓ DE IA 😂 #elgato #claude #ia #flowpodcast",
+      "link": "https://www.youtube.com/watch?v=plUADIRWcIU",
+      "fuente": "Loren",
+      "categoria": "youtube",
+      "fecha": "2026-12-19T15:30:03+00:00",
+      "extracto": "No Flow, o El Gato mostrou como pede um projeto pra IA: um agente procura ferramenta no GitHub, outro é o juiz, tem um só pra ...",
+      "vistas": 1132713,
+      "miniatura": "https://i.ytimg.com/vi/plUADIRWcIU/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "OpenAl GPT-Ada just took us closer to the singularity🤯 #openai #chatgpt #ai #linux #claude",
+      "link": "https://www.youtube.com/watch?v=uMRolofMPEs",
+      "fuente": "Spawnlaunch",
+      "categoria": "youtube",
+      "fecha": "2026-12-21T23:04:34+00:00",
+      "extracto": "",
+      "vistas": 931889,
+      "miniatura": "https://i.ytimg.com/vi/uMRolofMPEs/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "100% of Claude Code is written by Claude | Anthropic Engineering Team and Lex Fridman",
+      "link": "https://www.youtube.com/watch?v=8dHMivj4wmA",
+      "fuente": "Lex Clips",
+      "categoria": "youtube",
+      "fecha": "2026-12-21T13:00:12+00:00",
+      "extracto": "Lex Fridman Podcast full episode: https://youtube.com/watch?v=Ghu6Od2nCuA Thank you for listening ❤ Check out our ...",
+      "vistas": 493963,
+      "miniatura": "https://i.ytimg.com/vi/8dHMivj4wmA/hqdefault.jpg"
+    },
+    {
+      "titulo": "comment MCP and I will send you the Link 🔗 and prompt@picsart #picsartmcp #picsartpartner #getrich",
+      "link": "https://www.youtube.com/watch?v=z3fbpdb3PXI",
+      "fuente": "FinanceWith_Yashu",
+      "categoria": "youtube",
+      "fecha": "2026-12-18T13:55:03+00:00",
+      "extracto": "",
+      "vistas": 20630,
+      "miniatura": "https://i.ytimg.com/vi/z3fbpdb3PXI/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Claude Built My Twinmotion 2027 Scene (MCP First Look)",
+      "link": "https://www.youtube.com/watch?v=VQdOZRbH398",
+      "fuente": "The Revit Kid",
+      "categoria": "youtube",
+      "fecha": "2026-12-18T20:27:35+00:00",
+      "extracto": "Twinmotion 2027 just dropped and I have one word: MCP. MCP means I can connect Claude (or ChatGPT) directly to Twinmotion.",
+      "vistas": 13172,
+      "miniatura": "https://i.ytimg.com/vi/VQdOZRbH398/hqdefault.jpg"
+    },
+    {
+      "titulo": "How to connect Claude to AutoCAD (AutoCAD MCP Tutorial)",
+      "link": "https://www.youtube.com/watch?v=EjmTR_C1lwU",
+      "fuente": "Simulation Corner",
+      "categoria": "youtube",
+      "fecha": "2026-12-22T11:00:21+00:00",
+      "extracto": "In this AutoCAD MCP tutorial, learn how to connect Claude to AutoCAD using Model Context Protocol (MCP) and Claude Desktop ...",
+      "vistas": 4083,
+      "miniatura": "https://i.ytimg.com/vi/EjmTR_C1lwU/hqdefault.jpg"
+    },
+    {
+      "titulo": "I Tested AI in Rhino 9 - Here s How to Use It",
+      "link": "https://www.youtube.com/watch?v=meM0lnqlI5c",
+      "fuente": "Urban Decoders",
+      "categoria": "youtube",
+      "fecha": "2026-12-19T13:00:05+00:00",
+      "extracto": "Use Rhino MCP with Grasshopper to automate parametric design workflows. Learn how to edit definitions using natural language ...",
+      "vistas": 3641,
+      "miniatura": "https://i.ytimg.com/vi/meM0lnqlI5c/hqdefault.jpg"
+    },
+    {
+      "titulo": "Make Claude design like Apple #claudecode",
+      "link": "https://www.youtube.com/watch?v=xtbP6F52TI8",
+      "fuente": "Owen Meridian",
+      "categoria": "youtube",
+      "fecha": "2026-12-17T16:27:23+00:00",
+      "extracto": "What if Claude could make anything you build look like Apple designed it? There's a free collection on GitHub called ...",
+      "vistas": 257492,
+      "miniatura": "https://i.ytimg.com/vi/xtbP6F52TI8/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "xQc MAKES Unreal Engine GAME With CLAUDE OPUS 🤯 #xqc #claude #vibecoding",
+      "link": "https://www.youtube.com/watch?v=7tpw08uznow",
+      "fuente": "starzy",
+      "categoria": "youtube",
+      "fecha": "2026-12-22T04:17:14+00:00",
+      "extracto": "xQc MAKES Unreal Engine GAME With CLAUDE OPUS.",
+      "vistas": 406842,
+      "miniatura": "https://i.ytimg.com/vi/7tpw08uznow/hqdefault.jpg",
+      "short": true
     }
   ]
 }

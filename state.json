@@ -1,15 +1,5 @@
 {
   "vistos": [
-    "fbdf324f447d091d",
-    "8aca57cac8045e21",
-    "5a8fd522dc2ec2d9",
-    "1f7f7c9291b736a1",
-    "c95a2fac556e00d3",
-    "f10dff34cb036190",
-    "ad1f0e28c533294c",
-    "4f3543fe49a50282",
-    "51e0205856ad7554",
-    "3904d064a2a5354f",
     "1a4fc33d6648440c",
     "cf0143d55d1d44e2",
     "a1348dc95bb92908",
@@ -1999,89 +1989,19 @@
     "090e69fc496c227b",
     "ea55d49dc57d017f",
     "0cf3e04808d33432",
-    "6142cea3b464560e"
+    "6142cea3b464560e",
+    "8dec583d4a8d97db",
+    "75fecb1cec9b3af6",
+    "4bfc80029243ef18",
+    "6b0e3ddd2fe53c07",
+    "63117305649dabef",
+    "2c5fd4fb44e4de53",
+    "7d6b1f6e111f3a1e",
+    "1c3c16816bba297f",
+    "fbe2c3394d370af9",
+    "744946d6a87961b5"
   ],
   "archivo": [
-    {
-      "titulo": "Cyberattack on Fireworks AI allowed hackers to access Notion customers’ chat transcripts",
-      "link": "https://techcrunch.com/2026/11/12/cyberattack-on-fireworks-ai-allowed-hackers-to-access-notion-customers-chat-transcripts/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T15:02:28+00:00",
-      "extracto": "This is Fireworks' second data breach in as many months."
-    },
-    {
-      "titulo": "Nine Korean startups vie for a spot in Disrupt 2027’s Startup Battlefield 200 competition",
-      "link": "https://techcrunch.com/2026/11/12/nine-korean-startups-vie-for-a-spot-in-disrupt-2027s-startup-battlefield-200-competition/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T13:26:25+00:00",
-      "extracto": "The startups work across the deep tech sector, including healthcare, fintech, energy, semiconductors, and AI. All nine are looking to enter the U.S."
-    },
-    {
-      "titulo": "Who could replace Jensen Huang? A highly unscientific list of possible successors",
-      "link": "https://techcrunch.com/2026/11/11/who-could-replace-jensen-huang-a-highly-unscientific-list-of-possible-successors/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T03:13:10+00:00",
-      "extracto": "Nvidia has no succession plan and a CEO in hot water, so we’ve drafted a shortlist."
-    },
-    {
-      "titulo": "Nvidia’s stock drops as board reportedly preps to oust CEO Jensen Huang",
-      "link": "https://techcrunch.com/2026/11/11/nvidias-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-11T23:28:45+00:00",
-      "extracto": "As soon as Wednesday evening, Nvidia's board could decide to remove its founder and CEO of 33 years."
-    },
-    {
-      "titulo": "Jensen Huang accused of having another affair — with an Nvidia exec",
-      "link": "https://techcrunch.com/2026/11/11/jensen-huang-accused-of-having-another-affair-with-a-nvidia-exec/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-11T23:17:05+00:00",
-      "extracto": "Jensen Huang, who has come under fire for admitting to an affair with a woman accused of being a Chinese intelligence agent, has been accused of having a separate affair with an Nvidia subordinate."
-    },
-    {
-      "titulo": "Why the data center you dread might never even be built",
-      "link": "https://techcrunch.com/video/why-the-data-center-you-dread-might-never-even-be-built/",
-      "fuente": "TechCrunch AI",
-      "categoria": "news",
-      "fecha": "2026-11-11T20:15:15+00:00",
-      "extracto": "The data center boom is running into serious real-world obstacles, from widespread local opposition and permitting delays to a scramble for electricity. Before those challenges even come into play, though, there s a more basic problem: A lot of the projects being announced may never get built in the first place. With billions of dollars in AI infrastructure [ ]"
-    },
-    {
-      "titulo": "No, AI agents did not discover a previously unknown Maya site",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1032125/ai-agents-maya-site-archeology-discovery",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T19:42:40+00:00",
-      "extracto": "Armed with a team of AI agents, Google researcher Pietro Miotti claimed earlier this week to have discovered a potentially unmapped Maya site in Mexico. There was just one problem: The site had already been discovered and was published in an academic journal last year. The incident, which sparked criticism among archeologists online, underscores a [ ]"
-    },
-    {
-      "titulo": "Oh, Palantir is ‘progressive’ now, is it?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1032126/alex-baby-you-were-recorded-on-video",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T18:06:54+00:00",
-      "extracto": "I had other things to do today, but Alex Karp's pathetic attempt to pivot back to the left gave me no choice but to put them on hold. Last week's elections were a bloodbath for the right, a problem for all the wannabe fash founders who had tied their political fortunes to a \"vibe shift\" [ ]"
-    },
-    {
-      "titulo": "The Jensen Huang scandal is hardly over",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1032069/jensen-huang-resignation-affair-chips-smuggling",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T17:44:33+00:00",
-      "extracto": "I was certain, until the story of Jensen Huang's second affair hit, that Huang was bulletproof. After all, why wouldn't he be? He's placed himself indispensably at the center of the AI industry and famously had no succession plan at Nvidia. In fact, he's the only CEO Nvidia has ever had. L' tat c'est moi. Then [ ]"
-    },
-    {
-      "titulo": "AI chatbots are recommending fake retail websites, study finds",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1032020/gemini-chatgpt-perplexity-shopping-test-risky-fake-websites-citations",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T17:00:00+00:00",
-      "extracto": "Shoppers using AI chatbots to research products or find places to buy items could be directed to imposters and other risky websites, a new study found. The study conducted by IP protection firm Podqi and shared exclusively with The Verge prompted ChatGPT, Gemini, and Perplexity with a handful of shopping-related questions involving a selection of [ ]"
-    },
     {
       "titulo": "More game developers are starting to use generative AI",
       "link": "https://www.theverge.com/games/1032085/gdc-festival-of-gaming-annual-survey-ai-layoffs",
@@ -14832,6 +14752,112 @@
       "vistas": 406842,
       "miniatura": "https://i.ytimg.com/vi/7tpw08uznow/hqdefault.jpg",
       "short": true
+    },
+    {
+      "titulo": "Did Anthropic just kill Rust?",
+      "link": "https://www.youtube.com/watch?v=04MpTEsSTHE",
+      "fuente": "Fireship",
+      "categoria": "youtube",
+      "fecha": "2026-12-21T20:12:46+00:00",
+      "extracto": "Greptile's AI code reviews now come included with your ChatGPT usage. Connect your account and get 100 free credits: ...",
+      "vistas": 1903705,
+      "miniatura": "https://i.ytimg.com/vi/04MpTEsSTHE/hqdefault.jpg"
+    },
+    {
+      "titulo": "¿Por qué fracasó el juego de Alva Majo?",
+      "link": "https://www.youtube.com/watch?v=vRiEKNz-gQw",
+      "fuente": "PalomaDev",
+      "categoria": "youtube",
+      "fecha": "2026-12-19T18:00:30+00:00",
+      "extracto": "Alva Majo quería vender 100.000 copias de Golden Trivia Show y se calcula que no lleva ni el 5 %. El tweet de Claude Code ...",
+      "vistas": 345633,
+      "miniatura": "https://i.ytimg.com/vi/vRiEKNz-gQw/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Claude Can Edit Your Video in DaVinci Resolve and Premiere Pro (Full Setup, MCP)",
+      "link": "https://www.youtube.com/watch?v=-X-O9cfuxzI",
+      "fuente": "Tech with Nabin",
+      "categoria": "youtube",
+      "fecha": "2026-12-18T02:25:41+00:00",
+      "extracto": "Claude Can Edit Your Video in DaVinci Resolve and Premiere Pro (Full Setup, MCP) Claude can edit videos inside DaVinci ...",
+      "vistas": 4624,
+      "miniatura": "https://i.ytimg.com/vi/-X-O9cfuxzI/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Revit, Twinmotion 2027.1 Claude AI: Complete MCP Workflow",
+      "link": "https://www.youtube.com/watch?v=EZtSFsK9ozE",
+      "fuente": "Projectnim",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T02:27:40+00:00",
+      "extracto": "In this tutorial, we'll show you how to connect Revit to Twinmotion 2027.1 using Direct Link, and how to connect Claude Desktop ...",
+      "vistas": 2433,
+      "miniatura": "https://i.ytimg.com/vi/EZtSFsK9ozE/hqdefault.jpg"
+    },
+    {
+      "titulo": "First Step to learning AI for Power BI",
+      "link": "https://www.youtube.com/watch?v=ccaiXb0zk3Y",
+      "fuente": "Power BI Park",
+      "categoria": "youtube",
+      "fecha": "2026-12-19T20:26:29+00:00",
+      "extracto": "Use an MCP server - Get it through the Power BI Authoring Plugin from Microsoft - It can search measures, the data, and the ...",
+      "vistas": 1929,
+      "miniatura": "https://i.ytimg.com/vi/ccaiXb0zk3Y/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Anthropic Just Dropped Claude Opus 5.6 (Full Breakdown)",
+      "link": "https://www.youtube.com/watch?v=0RiE31ixq7A",
+      "fuente": "Brock Mesarich | AI for Non Techies",
+      "categoria": "youtube",
+      "fecha": "2026-12-21T20:49:38+00:00",
+      "extracto": "Try Opus 5.6 with Higgsfield MCP: https://higgsfield.ai/ab/mloaof Claude Opus 5.6: ...",
+      "vistas": 703123,
+      "miniatura": "https://i.ytimg.com/vi/0RiE31ixq7A/hqdefault.jpg"
+    },
+    {
+      "titulo": "Anthropic Is Trying To Gatekeep AI",
+      "link": "https://www.youtube.com/watch?v=JIrMwa5ECgU",
+      "fuente": "DeFranco News Clips",
+      "categoria": "youtube",
+      "fecha": "2026-12-21T17:56:45+00:00",
+      "extracto": "Developer's looking to use Claude's new Opus model won't be able to train their own LLM's on it following Anthropic's latest ...",
+      "vistas": 300697,
+      "miniatura": "https://i.ytimg.com/vi/JIrMwa5ECgU/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Claude just launched 3D Builds!",
+      "link": "https://www.youtube.com/watch?v=iGMdqJ69whc",
+      "fuente": "Roberto Nickson",
+      "categoria": "youtube",
+      "fecha": "2026-12-21T19:54:58+00:00",
+      "extracto": "Anthropic just launched Opus 5.6 and Sonnet 5.6 I've been an early tester and the thing that was most compelling to me was 3D ...",
+      "vistas": 339622,
+      "miniatura": "https://i.ytimg.com/vi/iGMdqJ69whc/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Gastou 40 mil em IA do Claude para criar um jogo sem programar",
+      "link": "https://www.youtube.com/watch?v=IKU_jJTYwdM",
+      "fuente": "Sev7n Games OFICIAL",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T16:00:24+00:00",
+      "extracto": "games #ia #inteligenciaartificial #streamer #shorts.",
+      "vistas": 443936,
+      "miniatura": "https://i.ytimg.com/vi/IKU_jJTYwdM/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "GPT Astra 6.3 + Blender = Next Level AI Videos (Full Tutorial)",
+      "link": "https://www.youtube.com/watch?v=sc4sUCCUKFk",
+      "fuente": "Higgsfield AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-19T17:34:22+00:00",
+      "extracto": "I made 6 crazy AI camera moves with ChatGPT 6.3 Astra and Blender Skills & Prompts: https://higgsfield.ai/ab/ngmydt Get ...",
+      "vistas": 315069,
+      "miniatura": "https://i.ytimg.com/vi/sc4sUCCUKFk/hqdefault.jpg"
     }
   ]
 }

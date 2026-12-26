@@ -1,11 +1,5 @@
 {
   "vistos": [
-    "1a4fc33d6648440c",
-    "cf0143d55d1d44e2",
-    "a1348dc95bb92908",
-    "9f170e94f31bae86",
-    "3b14f6303d25f4b0",
-    "add64d51c7acf7b3",
     "62d8d0a73ae0c634",
     "042a53dea219ce73",
     "a3e787db3c430be9",
@@ -1999,57 +1993,15 @@
     "7d6b1f6e111f3a1e",
     "1c3c16816bba297f",
     "fbe2c3394d370af9",
-    "744946d6a87961b5"
+    "744946d6a87961b5",
+    "02f4e738541cf7ef",
+    "46fddd4d13c789e6",
+    "6a78d1e1343824fc",
+    "4302018db3ae76a4",
+    "4d8ab863a048e399",
+    "88bf897ef7c78bb0"
   ],
   "archivo": [
-    {
-      "titulo": "More game developers are starting to use generative AI",
-      "link": "https://www.theverge.com/games/1032085/gdc-festival-of-gaming-annual-survey-ai-layoffs",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T17:00:00+00:00",
-      "extracto": "More video game developers are using generative AI tools in their jobs compared to last year, according to the GDC Festival of Gaming's latest annual industry survey. Forty percent of developers surveyed say they use it \"as part of their job,\" an increase from 36 percent in 2025. Usage was higher with game developers that [ ]"
-    },
-    {
-      "titulo": "Jensen Huang is out. What did China want from him?",
-      "link": "https://www.theverge.com/podcast/1031260/nvidia-jensen-huang-resign-china-spy-scandal-ai-chips-trump",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T16:30:00+00:00",
-      "extracto": "Today, we’re talking about the Jensen Huang scandal at Nvidia, which is developing so quickly that we had to do an emergency update of this intro minutes before publishing this episode. Huang just resigned from his position as CEO of Nvidia as news of his affairs, including with an alleged Chinese spy, threatened to engulf [ ]"
-    },
-    {
-      "titulo": "Read Nvidia’s internal emails about the ‘extraordinarily difficult period’ amid CEO shakeup",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1032028/read-nvidias-internal-emails-jensen-huang",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T15:48:12+00:00",
-      "extracto": "Jensen Huang resigned as CEO of Nvidia this morning, a company he co-founded in 1993. The decision came following the company's board opening an investigation into multiple extramarital affairs Huang had with a direct report and an alleged Chinese spy. The new, and first, Chair of the Board, Harvey Jones, shared news of Huang's resignation [ ]"
-    },
-    {
-      "titulo": "Nvidia CEO Jensen Huang has resigned. What happens next?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T15:01:31+00:00",
-      "extracto": "After the leather-jacketed CEO, president, and co-founder of Nvidia, Jensen Huang, acknowledged an affair with Megaspeed exec Alice Huang, his company initially announced an investigation. However, The New York Times reported on Wednesday that there was evidence of another affair, this time with an Nvidia executive who reported directly to him. A board meeting that [ ]"
-    },
-    {
-      "titulo": "I reviewed the Apple HomeView, ask me anything",
-      "link": "https://www.theverge.com/tech/1031868/i-reviewed-the-apple-homeview-ask-me-anything",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T14:10:00+00:00",
-      "extracto": "Hi! I'm Jen Tuohy, The Verge's senior smart home reviewer. I've tested every smart display Amazon and Google have ever made, and for the past week I've been testing Apple's first: The $299 HomeView. I put the tabletop and wall-mounted versions through their paces, on my kitchen counter, bedside table, in my office, and on [ ]"
-    },
-    {
-      "titulo": "Nvidia CEO Jensen Huang resigns amid spy, affair scandals",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1031689/jensen-huang-nvidia-ceo-resigns",
-      "fuente": "The Verge — AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T13:53:16+00:00",
-      "extracto": "Nvidia's board announced that Jensen Huang - its longtime co-founder, president, and CEO - has resigned after reports of two extramarital affairs, one with an alleged Chinese spy and one with an Nvidia executive who reported to Huang. Following a late Wednesday night meeting, the board accepted Huang's letter of resignation as CEO, president, and [ ]"
-    },
     {
       "titulo": "Ars Live: Can the cloud survive drone strikes on data centers?",
       "link": "https://arstechnica.com/gadgets/2026/11/ars-live-can-the-cloud-survive-drone-strikes-on-data-centers/",
@@ -14858,6 +14810,68 @@
       "extracto": "I made 6 crazy AI camera moves with ChatGPT 6.3 Astra and Blender Skills & Prompts: https://higgsfield.ai/ab/ngmydt Get ...",
       "vistas": 315069,
       "miniatura": "https://i.ytimg.com/vi/sc4sUCCUKFk/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Can t Lie 😳⚾ #usa",
+      "link": "https://www.youtube.com/watch?v=M78AhYT9Qak",
+      "fuente": "cenotshi",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T02:24:01+00:00",
+      "extracto": "",
+      "vistas": 1373858,
+      "miniatura": "https://i.ytimg.com/vi/M78AhYT9Qak/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Anthropic s best model now comes with a very long naughty list...",
+      "link": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
+      "fuente": "Fireship",
+      "categoria": "youtube",
+      "fecha": "2026-12-22T20:12:56+00:00",
+      "extracto": "Try CodeRabbit Verify for free while it's in open beta: https://coderabbit.link/fireship-019 Anthropic just dropped Opus and Sonnet ...",
+      "vistas": 2560206,
+      "miniatura": "https://i.ytimg.com/vi/aPqG5OIbiJo/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude + Blender setup for AI video🔥 #aivideo #claude #blender #aifilm #aifilmmaking #vaibhavai",
+      "link": "https://www.youtube.com/watch?v=oTWeorCe5zo",
+      "fuente": "Vaibhav Ai",
+      "categoria": "youtube",
+      "fecha": "2026-12-20T08:59:49+00:00",
+      "extracto": "",
+      "vistas": 46359,
+      "miniatura": "https://i.ytimg.com/vi/oTWeorCe5zo/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "توقف عن البرمجة الخاطئة! تعلم كيف تمنع هلوسات الذكاء الاصطناعي في درس واحد",
+      "link": "https://www.youtube.com/watch?v=ezwwd6slJos",
+      "fuente": "Code Aether By Walaa",
+      "categoria": "youtube",
+      "fecha": "2026-12-22T17:00:37+00:00",
+      "extracto": "سجل حساب بشكل مجاني على Context7 https://context7.com/?utm_source=walaa-horani سجل حساب أيضاً بشكل مجاني على Upstash ...",
+      "vistas": 2661,
+      "miniatura": "https://i.ytimg.com/vi/ezwwd6slJos/hqdefault.jpg"
+    },
+    {
+      "titulo": "OpenAI’s GPT-Ada Shows The Next Era Of AI",
+      "link": "https://www.youtube.com/watch?v=yoMTeGlYce4",
+      "fuente": "Higgsfield AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-22T03:29:31+00:00",
+      "extracto": "Connect Higgsfield to ChatGPT: https://higgsfield.ai/ab/lgasjm Try playing NatsuFM: https://play-natsu-fm.pages.dev/classic/#en ...",
+      "vistas": 795183,
+      "miniatura": "https://i.ytimg.com/vi/yoMTeGlYce4/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Changed Completely: Here s What Matters (in 2027)",
+      "link": "https://www.youtube.com/watch?v=Ck_0F6BGSP0",
+      "fuente": "Jeff Su",
+      "categoria": "youtube",
+      "fecha": "2026-12-22T13:00:32+00:00",
+      "extracto": "Grab my free Claude Toolkit - https://coworkacademy.ai/toolkit?utm_source=youtube&utm_medium=video&utm_campaign=v217 ...",
+      "vistas": 277509,
+      "miniatura": "https://i.ytimg.com/vi/Ck_0F6BGSP0/hqdefault.jpg"
     }
   ]
 }

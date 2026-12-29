@@ -1,28 +1,5 @@
 {
   "vistos": [
-    "62d8d0a73ae0c634",
-    "042a53dea219ce73",
-    "a3e787db3c430be9",
-    "9679ed8542092de1",
-    "9898506b455bc5ab",
-    "750ce8a0101e506b",
-    "35f40ddf10f23839",
-    "85d5e07d444873a4",
-    "f1595283072e5d08",
-    "d689a3c42c24312f",
-    "21a409c8cb8b483d",
-    "318f19b3ed1dd3c9",
-    "81ba6d5be501baf1",
-    "137b671047633a70",
-    "f0e3f0adb434e775",
-    "dd95014b51132a13",
-    "7dabf611f0466644",
-    "480a98cf8a7a2a4b",
-    "028a78531d92bd61",
-    "ece209ba23a89884",
-    "73efaa176d9e74ac",
-    "dc072447ac545f55",
-    "8f96ff8c05f8ddcf",
     "edd7e5b64cdd9293",
     "9ad243b2a04aa901",
     "9fbeb592feb13ad8",
@@ -1999,193 +1976,32 @@
     "6a78d1e1343824fc",
     "4302018db3ae76a4",
     "4d8ab863a048e399",
-    "88bf897ef7c78bb0"
+    "88bf897ef7c78bb0",
+    "d7e7fe46ac44b168",
+    "0060e36177dd633c",
+    "b5579c3bd717bfa9",
+    "18278a0b8347829a",
+    "25cad33d350efc08",
+    "a203bf70f9385694",
+    "7e0a419b80798fb4",
+    "ddb8485271e76bb7",
+    "a9bcdc8a9bde0b57",
+    "6157df474aec2225",
+    "9d2f6f8df8815b62",
+    "c0678ecc7048e1da",
+    "4d49b10987027881",
+    "df0fcfbe5998e131",
+    "ed88043bf429bc24",
+    "7ebe33cc3f7ff421",
+    "d40f65e433b3e337",
+    "815c2367ed8a3f71",
+    "69c18e07565d424e",
+    "0eb4bcae9b8c57ac",
+    "7b5a026d090a607f",
+    "934766a9f0711e40",
+    "ccc7fbc6e32cccab"
   ],
   "archivo": [
-    {
-      "titulo": "Ars Live: Can the cloud survive drone strikes on data centers?",
-      "link": "https://arstechnica.com/gadgets/2026/11/ars-live-can-the-cloud-survive-drone-strikes-on-data-centers/",
-      "fuente": "Ars Technica AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T19:59:59+00:00",
-      "extracto": "A livestream Ars discussion is happening on November 17 at 1 pm Eastern Time."
-    },
-    {
-      "titulo": "Google rolls out Gemini 4 Hydrogen, finally replacing 3.8 Flash",
-      "link": "https://arstechnica.com/google/2026/11/google-rolls-out-gemini-4-hydrogen-finally-replacing-3-8-flash/",
-      "fuente": "Ars Technica AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T19:23:03+00:00",
-      "extracto": "Gemini 4 Hydrogen isn't getting a slow, security-conscious release like Carbon and Argon."
-    },
-    {
-      "titulo": "Google faces calls for AI moratoriums in schools after Gemini pilot backlash",
-      "link": "https://arstechnica.com/tech-policy/2026/11/families-fight-to-keep-googles-disturbing-ai-off-school-issued-chromebooks/",
-      "fuente": "Ars Technica AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T18:57:45+00:00",
-      "extracto": "Families confront Google after teen’s lawsuit labels Gemini a “suicide coach.”"
-    },
-    {
-      "titulo": "Google pushes privacy angle as Gemini-powered smartglasses debut starting at $395",
-      "link": "https://arstechnica.com/google/2026/11/google-pushes-privacy-angle-as-gemini-powered-smartglasses-debut-starting-at-395/",
-      "fuente": "Ars Technica AI",
-      "categoria": "news",
-      "fecha": "2026-11-12T14:50:17+00:00",
-      "extracto": "The first Gemini smartglasses are a collab between Google, Samsung, Gentle Monster, and Warby Parker."
-    },
-    {
-      "titulo": "Inteligencia artificial aplicada al sector salud - EL PAÍS",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVFc3UkxqZnlWOUVzcVZCazA2RTNkbU9PeHFjd2dRcmRkazdrZGlhWlVhc29ac2VmdFJWVlY1QVhtaHI1eXdqMV9UN0R3NGllc01fZjBPN2ozb2Nhb0k1b2pacXg5ajVWTkljOWVvOE5ySXRCSTl1RUdYWXotRVQwUGNzZ1RZOW94a0UwTGtYWHU3NkNMSzQxd1Q0T1FxRkxUd3pJ0gG3AUFVX3lxTE5TYVEwaEozck92eG9Fb1lraXdud21ZV0hOSWFXU3g0eFU0TlRQakRMbm8xZ2lmeDVocnlxWTVCeFNZNGI1Y2U3bm5JbW91X3pVRXhkdlFYTWJGV0h1TURRTk1LZF9Jd3ZRUVh1aExpbHRqeVZmMi1zR1FyUWxkQlpEcG9wc1dBRkJEMXo1R1loQVpRdUlUSENJRnFuWU1KOVhwMDRtel8tMG4yTkJVZTJiWjY4NTd2NA?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-12T09:31:02+00:00",
-      "extracto": "Inteligencia artificial aplicada al sector salud EL PAÍS"
-    },
-    {
-      "titulo": "Demandan a empresas de inteligencia artificial, acusándolas de no poder detener daños - Independent en Español",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUDIxcVB0TG43Y01kaHIzVWJ5OHA1TGR2TW9IQTlGaVJXdzk1a3VNaVZXRkFqb05tUlA1VVBDeno1MXlXNng0Tk5feVFzYnh3T21qU2g2cWpVMDBVTUdGckQ3X18xLVlYXzh2ZFlLbGJXTWRSbG11QTFOVVQ0cWMtVjllRGRfN09Fc2VFOWpYWVJGUjZrZzk4OWZuclRNazl1aktDU1kyZGgyNWNOVW5uUEZNdi1yeWFsUUVXc0hoTWZZUW55NFc5amZVSEM0RkI5UXlNcXlUWUtwSnJU?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-12T15:46:00+00:00",
-      "extracto": "Demandan a empresas de inteligencia artificial, acusándolas de no poder detener daños Independent en Español"
-    },
-    {
-      "titulo": "Nvidia cierra la era de Jensen Huang: así transformó una empresa de gráficos en gigante de inteligencia artificial - Portafolio.co",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQenRpbTFLZlVWTS1kX3EyNXFZRHBHckxCY0VFcnJqNUM1eVg0WWFjZ3BqZjdFN0FkekhRMGRjZmJuWVZqbmxmeURFWnBZWUcxS240aF9iam1wSkV6NUpBb1dxWjRGLWFTV2xpdVVDTGpRWnhIOFVhS1NNSUdBQm5wMmlQVzhxSTV6elBrRzFHczNnTkgyUzF2Sk1zZllsUHMyWUNOWjBpUURrVXFpNDN3Vk16bUdRVWM2ZkdoanJOYm5WOXdBaGxIR0hZbzhDLTE0VnZiQ29panNwdmd2X1BsNWlLRUM5WEZRRWJwZzJtdkY5RGVBb3ZB0gH8AUFVX3lxTE1VTUM5c3JxcUgya3FKR2ZhbzRfLU9VcXAtcWZVS1pFQWZiRFpleVlzSTBmczQwTzZ3Z2pnaXRlaFptQm81VlFUZ20xMHNkMGFsN0MwcVZkMG1WS2xlS3kwaEpwek1fZFpaejR3ZElXZVZRZVB1MzJUVk4tei1DRktiYVlPTF9tQ0d0TDV1YWh1cWFyOVNJTjZTc2lDREptcTE4X2d3dnlPSWVuUkczOGUzT2xaTlZkSVJGQkhrRW05V1k3T1dGVklqakR3ZU8xTHdoUEVxWXhHekJVT01pUmFpclFYN2pTemNRRlpfMENGdk14cXF3eTNBWmFkdw?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-12T19:21:27+00:00",
-      "extracto": "Nvidia cierra la era de Jensen Huang: así transformó una empresa de gráficos en gigante de inteligencia artificial Portafolio.co"
-    },
-    {
-      "titulo": "Qué hace Nvidia y cómo logró convertirse en una de las empresas más valiosas del mundo gracias a la inteligencia artificial - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSm5rUkF5UWpPYnBSSUVGRWl4VnlVdmlvanc4QXF0aVB3ajUydlNtRXUzYWNuNTVrZnZGQ2dHc2NhNUs1YnBrZ041bllMa2VqSnc2eV9fNExCaXlieTFuVHZraEZ3aVI4MGJOeVRHOU5LcVkxcHFzdUZmRGUyN1JZY3ExUmprTEJNM2tJak5VbXlCQU9TSWdQX05IMUExN2RvZ1gybVRDSnZ6WkJ1MlJxQzlwNUJaQXVNOWpadXBrMG1yRndsc19uaUpndmJidUgyOE1vMVZnRlF6RFd5NHlqamduNWh1REFzZUN2NTAzWDh3NXYzbXUzctIBkwJBVV95cUxQZWNoWEg3OXFsX2pOZ1huVWpPbnI5dzBUU2pEUTFGV1IxLXZObHBIOWZibkw3NTdZTWVITElJb1NQYldxNHJlakQ1UXdYcWRJSktJNVJTQWVrdnVham5aSDd2UlVHaWFjSG9CQ2JoeHQzYXB3enk3Y2lWN05TLVFDVUFnNnFiMk1IYmVBbXEwMzB1ODRTLUd1RHVRNlhaZEhyZE9DRHdRNTVqbzZDcjk5ZGhkT212MjdxUWpoN0lVNWU3TFZZV1dYMzVyeTZnemJJbm9pOVRuRlF5eWtYaXY5SjN6azFDaXJpTmt4emF0TnRmM004emc3Qm9IVmZWeXRaaUZmQWlHd3BsNnV6WEdCS3ZPTQ?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-12T15:50:00+00:00",
-      "extracto": "Qué hace Nvidia y cómo logró convertirse en una de las empresas más valiosas del mundo gracias a la inteligencia artificial Infobae"
-    },
-    {
-      "titulo": "Las empresas de semiconductores lideran la adopción de la inteligencia artificial - IT User",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSVJJQ2hXR1JWbU1OTlhxaER6ZXMwUkUxcFB3ZHBzbmNKYlFYZU8xcjJmUThMbUpxYk9JUldYSDlxcC1ORUhiTTZqN0wzN2Z2N0hhS2ZkUFR5WVdFbHRYa1p1Y3Y0NzJvSHNqUTdXMjZOU2Y3NU1yY0NZVmdUdUVyQmotcFFURG5XTzFkbE1rMDRFV05ZazJxQUhQdlJPZlpkNktNNTJWeTZuODJ3YUZ4Z2tXZXQybl9LVTdKV2tfUmM?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-12T11:30:00+00:00",
-      "extracto": "Las empresas de semiconductores lideran la adopción de la inteligencia artificial IT User"
-    },
-    {
-      "titulo": "La inteligencia artificial no puede ser un privilegio de las grandes empresas - Atlántico Hoy",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQXFLMy1ZR0QyQ3FhMGVoOHJEYXVIV3ZYcU9URnBxQl9LS1UxaENpWm03dWZvVkJoYldqSjZVMHJOWWRZdDhUQ2pFRkRIaUMwX3EzY0ZNVjMyN0hCMkliZlNYWE1GOFM4NUg3MVAyaXpobEpmRXc1VEVycERYNVh2ZkdVX09SdUxtRThaZHFOUmpmZ3c2Y0dhMG5QRXZTdk1xQ1RQXzIxMFNJeEo0NTZDYlZpaFpoMHIzSlE?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-12T13:02:00+00:00",
-      "extracto": "La inteligencia artificial no puede ser un privilegio de las grandes empresas Atlántico Hoy"
-    },
-    {
-      "titulo": "Inteligencia artificial en Santa Fe: las claves del evento Marketing Santa Fe sobre el impacto en los negocios locales - Mirador Provincial",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOV1lsTWhURWxjMzVLNDktakFFV0d2YnpvaHBsN0tQQjViTTJrRDhpZE42VlV0MjJlOFhXRllZaVBaTHR0blNEV29tdElUXzlGa2hzTEhhcVM3bWdiQjFNS0NCemstTE53WHBkQnNPcFVoZWZ4Z0padnMwOS12cVBGTjV3RHdsRVBPUlRBcmE1eVN1ZUNHWTRsc3laTTlrY3Z6SzNMeTJqNnV1SUhQMW9lT2F0TGpQMzJFS2tPaTJYWmN3ei1zYnRPTEE0QkQ0bmVFX1dMdDFaTElsLWpfMEtHdHFCdUVCUkx1WUhnbVVSTFNoYjgtcXc?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-12T18:17:52+00:00",
-      "extracto": "Inteligencia artificial en Santa Fe: las claves del evento Marketing Santa Fe sobre el impacto en los negocios locales Mirador Provincial"
-    },
-    {
-      "titulo": "Inteligencia artificial fortalece la logística de las empresas durante el Buen Fin - Grupo en Concreto",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQTk3MHQxMkdsQlNSOGJfaUt1NGlyNHVLS3VTNjljUHZsYUlTU3h2d3hST2FHVm10ekFRSGFJUzROMGIxZ1FlNFlEMlZCWloxQUg2TzhqZE1Ub2gta0w1UlFRUXhjTE1YODVvbW1DbVZsMEVhYks0bnptUWlwaUNObkpxLWUxeFZzNmdYSUxGLUhRS2ZqYWxtempyY0l5V2xWb1J1U1VBUzVuZ21jbmY4Q2t3ZUlBSnhFdGduczBwSWZzSXY3WGlkcnFR?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-12T18:03:13+00:00",
-      "extracto": "Inteligencia artificial fortalece la logística de las empresas durante el Buen Fin Grupo en Concreto"
-    },
-    {
-      "titulo": "Las empresas que combinen inteligencia artificial y talento humano serán las que perduren - Periódico elDinero",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZkM4THo1QjlBQjRDV21PaGNmbnpzekdoQ1BTUW5hcXcyNE5sd1BWeWVweFRFSHpFMjhXdU5FNFdCMVZKaWRvYWhJdFJ6TkhsWC1jNldlc2szSk1zTWtNUEU3WUpMVmJUZ3lrRDM3S2NTUnZlbk9FcGtxTUZheXpoaVlkV2d5T05UUkl3Q0tOZXljaUQxMlZMdDFRT0ZnZWh5WnhkLXdIV3NkY21ZcUZrRFdkM09sTU9QdjRwcXFR?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-12T20:07:42+00:00",
-      "extracto": "Las empresas que combinen inteligencia artificial y talento humano serán las que perduren Periódico elDinero"
-    },
-    {
-      "titulo": "Las empresas chinas de inteligencia artificial se apresuran a asegurar capacidad de Nvidia en el extranjero. - Quartz",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYThOVVI3VVA4VTZaNVZ6UmxKamJybHptNTMxaUwweWs4cVN2SlllbDd3Vk1mNXBMaFRUSEttSDJVc2MtOGVWdVdwbnF3OGE0dWFxdE0zOFJkYmtleUw2Wk9hOXoxelB2eEphWXduOWdXU3B6RW1FMFpCRU9pV2dET3FnRUctZ1NxOUtsQlRHMGNvRC1hZ05BOFdfWVpKc2ZoOGc?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-12T12:56:59+00:00",
-      "extracto": "Las empresas chinas de inteligencia artificial se apresuran a asegurar capacidad de Nvidia en el extranjero. Quartz"
-    },
-    {
-      "titulo": "El 48% de las empresas españolas todavía no ofrece formación en inteligencia artificial - MarketingNews",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNem1XUmNQR1pRTGtVYkZXRnM2ZU1aNlRySGZuRGdOd3llQWsyckM2cERwWXppbVpmeHZnOUNGdnZjMF9lNV9UOVUwRnpJa183SnBUalJFVkVoclhfbVRiSWppM2VaLXMwYjJrZzEtVFo4Y2dRZXBKajJSWk1PY0lFSHhpaV9rTFM4Mkg0LW05SmQ0SlZCdV9qbURPbVNYTWVvNFd0alZTalVTU3RZc1BFSFNoREVLRUpDYUxocXJRVFN5SUdQaDVocjJqX2pFR0EzR05TUmpyYl9QZ2ZsNnhVQWtWWExtUmFPelpnbk0xNA?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-12T11:54:04+00:00",
-      "extracto": "El 48% de las empresas españolas todavía no ofrece formación en inteligencia artificial MarketingNews"
-    },
-    {
-      "titulo": "Licencias OnLine reúne a sus partners estratégicos para impulsar los negocios de ciberseguridad e inteligencia artificial - ITSitio",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdWd3ZHF4b3NYaVdiR2szVEhzSXpYZVJJXzZjdXEtZHc0cjd2X1NsZlVHV3kxV0JNSGdSLTdZR1h2WmpnUWZNTTdrbnhKTklCNGljV08zS0lyYmFIRjQxNE1kdDRxeWtDQm5NRExqdDFIb3RMMDVXTVNCQWNlcV9KTXpWTHZlYm9RcU5mR2FXTmJxc3R5Q3BBM1lzTWtMLUh5SWVoX0tVVExpUDRFOUtYaGFqbHNoYVIxN25HRzBKTE53YW40YW8yRXRrU1d6Z3pkWThGYUR5NE1SRHVnM1FjRnpZYmwwclJ0Y0ZGdk1ERDZTcklh?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-12T14:30:02+00:00",
-      "extracto": "Licencias OnLine reúne a sus partners estratégicos para impulsar los negocios de ciberseguridad e inteligencia artificial ITSitio"
-    },
-    {
-      "titulo": "Elon Musk podría incorporar a Jensen Huang a una de sus empresas tras su salida de Nvidia: “Sería un honor” - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX0RxQUR5cDRVQS02dk4wSlpyd3lYN2ZEQlZDek5YOGZNSkdnZXpRWmVfSFFaVVR3dUVmUE9FNFJyS3hjNkNjV1dEbFZuYnFNd2daUnJBMU0yM01uU2IxVjhzMDBEYVE3U3I2N3VwbWxxNk81dTZmbGNVaFdMNUJXZ2VDSG1yelBBMnd3TlNwUUtHOXZYLW1ZdUZ2OEFYb2E4LXVOemtOeUVIVGJ5Q09renFCd0d5bWFyT3NYVGVNT0NjenBySEVoRWtHbm51SFh3WXVsc2J4LTVENVVUanBN?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-12T18:28:00+00:00",
-      "extracto": "Elon Musk podría incorporar a Jensen Huang a una de sus empresas tras su salida de Nvidia: “Sería un honor” Infobae"
-    },
-    {
-      "titulo": "El retorno de la inversión en inteligencia artificial crece pero desciende la preparación organizativa ante los riesgos - Computing BPS",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZWdhc2lQOWlVZ2VKSDdwenlBdU0zb1N2a3ZheVQzekwza1g5eWowbUVxcVdKbW1VS2xkUFpUYmtUQndPV1p1eWFfMmN3UHAxWTlnbnFWUElYMTNpcnd2WW9mT0hfdjU5cjBMZzZjZ0xSUXJlYzREV044VmVBRFJhOXFkRzdKMXdwVy1USjB2VG5DVlY2V1pTVVlMS0hnaXJ1R0FZQzhnLU9lS3RLRVBvN1FnaEFHaFV6LU1kX0E5STZhcy03Q2xrVlkyOTd3WEpXR1BVZFZ3WHlmNlJkc1p2ZU1uUFFtRWNJZGc?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-12T10:32:36+00:00",
-      "extracto": "El retorno de la inversión en inteligencia artificial crece pero desciende la preparación organizativa ante los riesgos Computing BPS"
-    },
-    {
-      "titulo": "La gran ilusión de la IA: por qué el trato humano vuelve a ser una ventaja competitiva - InformaBTL",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcm1YVHdfcWc2YXVjU2hPY1NpLVM3Ym1ILVBtazltNGRidEFWak5wVmQtbXdxUThxTW5EYXlUWHEwemJFOFpha19xZmZxSWF6bXVxbG1EWVdVbE9QaFJzZDNpTFFxVFNzRzY3NHpZeGxyY1VoUmxKQzFXR1NXYXhrejhyOWthSzJoWUdrZDBEYWFDdEphLVAybw?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-12T10:07:14+00:00",
-      "extracto": "La gran ilusión de la IA: por qué el trato humano vuelve a ser una ventaja competitiva InformaBTL"
-    },
-    {
-      "titulo": "Usabilidad y inteligencia artificial: el combo que ya cambia cómo las empresas venden online - Rosario3",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdE9iakpqYUdSdi1udnNEQzMwVE14RnhkM05HZEVkLXNmY3VFVGlBTjZ5Z3ZoUVFDZ2FKLTh6THpxODI4OFgtRS1FZG5XMjF0UVRkTkhMbldsam5IRFlBelY4WHpFOXFLcWFRYm1iRjZ1M3NBb1F0YzN1dGJBaENMV2pRbi15UXZHSTlWbUFxZzA2bms2N3F1cS1TZkxRUGVfRjVBd1ZzQjFRcTlQTTl1UG1vZWluWUZDVWFIdGhNZVpHeXpLX1Btd1FCeUNrMGJzc2NqM1FYNkptbC1VUVhwbUZxV1l5NkE?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-12T11:02:00+00:00",
-      "extracto": "Usabilidad y inteligencia artificial: el combo que ya cambia cómo las empresas venden online Rosario3"
-    },
-    {
-      "titulo": "CEL y NTT DATA: 67% prioriza IA en logística - El Ecosistema Startup",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GOGI2VGl1MEg2SVk2X0NReVNXYjJwcTFQRDNrTk5SVGJybnFuT2Y0cjhNM0J1MmlkWGJDVDZTeHVWM2xVOFlHYjdWUllIbm4xMktLU1dkMDdqRXVYdmhodjRGQmp0WUJ4ZU5nMHVzQjFhc3UxdG8yTjNRMHoyQQ?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-12T12:48:35+00:00",
-      "extracto": "CEL y NTT DATA: 67% prioriza IA en logística El Ecosistema Startup"
-    },
-    {
-      "titulo": "De la inteligencia artificial a la acción: cómo los agentes de IA están transformando el ecommerce y las empresas - Ecommerce News",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRm16TE5fM21OZF9BRTZvMnNZZWtHNnQ0bUQ5dFU0RXR4TXhzTjlka0d3aFBuUWRpS1VGaXBqOFFVMWNpa2FpUW5sVWhKbDNILUY3WUtPSHZwUHI5NXVlSlNtdll4UDlLVGZPaDFQREpZSm1adkxRUkxIOTUybEp6blp0N0ZvNUh4azN5SzJ5OW5zazRvYzNVVEdodWppRWFlODFkck56elpRMGV2S1kwQ0FBMU5fT2JtbmJ4elctS245cVd5U1pxanV6TWo4LVc0Z3Y5V3NR?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-12T12:28:59+00:00",
-      "extracto": "De la inteligencia artificial a la acción: cómo los agentes de IA están transformando el ecommerce y las empresas Ecommerce News"
-    },
-    {
-      "titulo": "El 60% de las grandes empresas españolas todavía no dispone de una hoja de ruta definida de IA - IT User",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU0xKTVpwcmlVNDhmVnBmR0F6SENMQm91ZmNKd3RVWFVTbkRYVUVvQldoYmtlWWJQSFBhUmlweUVtNFRRV0VTbDRuQnFKOTM2eVBRU2lZMzJfelItQnZEZERWa2FWUHhsZW1RNGdOYnFtaGtYdm1nbmhMQzRjSy1DWlFmTnlScV9KVkdtbTJuWUpvSDFScy1UUHNzWWViYVQ2UmNxNF9vYmllR2JBMWduWjFQNVZITXFNR25pSS1zbldlRDRYb05mSlU0aWlKRHox?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-12T08:05:00+00:00",
-      "extracto": "El 60% de las grandes empresas españolas todavía no dispone de una hoja de ruta definida de IA IT User"
-    },
     {
       "titulo": "PEM 2026: llegar a Rosario un encuentro de marketing e inteligencia artificial - Radiofonica 100.7",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZEp2ekF5dzVFUzZ3b0taY3dzUVdQdy1GMXM1eVktbDNKQzVRQW1kWHZ0OVpFYkdsQ0k2MXRDMGE4WDhrOGtqUGhPa0ExUk15ZzRnajFQclNhLUxJei1qU0ZxZzN3aW5MdVRONEFwaUZNX0tudVVEakhVZ3B3VU9QU2RQOVBwZHdQa2RzdjBqWkItLVYyRUh6cVRRdVZOaTY4dnVqSQ?oc=5",
@@ -14872,6 +14688,248 @@
       "extracto": "Grab my free Claude Toolkit - https://coworkacademy.ai/toolkit?utm_source=youtube&utm_medium=video&utm_campaign=v217 ...",
       "vistas": 277509,
       "miniatura": "https://i.ytimg.com/vi/Ck_0F6BGSP0/hqdefault.jpg"
+    },
+    {
+      "titulo": "AI claude realistic video kaise banaye #claudeai #aivideo #aiprompt #3danimation #aitools",
+      "link": "https://www.youtube.com/watch?v=uD0bG8UbuWk",
+      "fuente": "Make It Easy",
+      "categoria": "youtube",
+      "fecha": "2026-12-26T13:12:04+00:00",
+      "extracto": "",
+      "vistas": 2073253,
+      "miniatura": "https://i.ytimg.com/vi/uD0bG8UbuWk/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "I Asked Claude What the Future Would Be Like, and It Created This Film | 2026: The Last Normal Year",
+      "link": "https://www.youtube.com/watch?v=MYQGssn2azk",
+      "fuente": "Hemant",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T15:46:12+00:00",
+      "extracto": "I asked Claude, an AI model made by Anthropic, what the future would be like. It created this film. 2026 - The Last Normal Year is ...",
+      "vistas": 1656749,
+      "miniatura": "https://i.ytimg.com/vi/MYQGssn2azk/hqdefault.jpg"
+    },
+    {
+      "titulo": "claude knows too much 😭🥀 #memes #fails #funny",
+      "link": "https://www.youtube.com/watch?v=W1ev2cz71lg",
+      "fuente": "Screenshot Goblin",
+      "categoria": "youtube",
+      "fecha": "2026-12-25T12:15:04+00:00",
+      "extracto": "",
+      "vistas": 943643,
+      "miniatura": "https://i.ytimg.com/vi/W1ev2cz71lg/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "I gave Claude opus 5.6 and it built this video in just an hour #ai #animation #claude",
+      "link": "https://www.youtube.com/watch?v=_HaDb18Kaxc",
+      "fuente": "Omaryx",
+      "categoria": "youtube",
+      "fecha": "2026-12-25T01:15:36+00:00",
+      "extracto": "",
+      "vistas": 940045,
+      "miniatura": "https://i.ytimg.com/vi/_HaDb18Kaxc/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "AI just cracked animal languages #Shorts",
+      "link": "https://www.youtube.com/watch?v=a4HsT5S-yzE",
+      "fuente": "Avi Grondin",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T01:15:34+00:00",
+      "extracto": "AI just cracked animal languages humans have failed to decode for thousands of years — elephants have names for each other, ...",
+      "vistas": 741389,
+      "miniatura": "https://i.ytimg.com/vi/a4HsT5S-yzE/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Claude Code упирается в лимиты? Попробуй эти 4 плагина вместо тарифа подороже",
+      "link": "https://www.youtube.com/watch?v=zignbboGrVQ",
+      "fuente": "Кирилл Жильников",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T02:32:01+00:00",
+      "extracto": "По тестам разработчиков Ponytail, с этим плагином Claude Code расходует на 45% меньше токенов. Graphify строит карту ...",
+      "vistas": 345478,
+      "miniatura": "https://i.ytimg.com/vi/zignbboGrVQ/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Claude 3D Builds Tested - A Week of CAD Work in an Hour....",
+      "link": "https://www.youtube.com/watch?v=NBAoDrQbvq4",
+      "fuente": "Making for Motorsport",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T18:51:49+00:00",
+      "extracto": "I said ChatGPT was the AI to use for 3D modelling. Then Anthropic released 3D Builds in Claude, and I was dead wrong. I gave it ...",
+      "vistas": 454698,
+      "miniatura": "https://i.ytimg.com/vi/NBAoDrQbvq4/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude Engineering Lead: Stop Using Claude Like It s 2026",
+      "link": "https://www.youtube.com/watch?v=WAgDpy3XecM",
+      "fuente": "Nate Herk | AI Automation",
+      "categoria": "youtube",
+      "fecha": "2026-12-26T15:04:24+00:00",
+      "extracto": "FREE AI OS Template: ...",
+      "vistas": 466890,
+      "miniatura": "https://i.ytimg.com/vi/WAgDpy3XecM/hqdefault.jpg"
+    },
+    {
+      "titulo": "Anthropic s Top Engineer: Learning AI Is a Waste of Time",
+      "link": "https://www.youtube.com/watch?v=pQM5rFY3-uk",
+      "fuente": "Gumirov Brothers",
+      "categoria": "youtube",
+      "fecha": "2026-12-22T22:22:34+00:00",
+      "extracto": "Build & sell your own skills, products, or services through content with The Lazy Pro's Way to Sales: ...",
+      "vistas": 335047,
+      "miniatura": "https://i.ytimg.com/vi/pQM5rFY3-uk/hqdefault.jpg"
+    },
+    {
+      "titulo": "xQc Tests Out the NEW Claude Opus 5.6 Model",
+      "link": "https://www.youtube.com/watch?v=8JgklFfu6uU",
+      "fuente": "xQc Gaming ",
+      "categoria": "youtube",
+      "fecha": "2026-12-22T10:44:21+00:00",
+      "extracto": "xQc Vibe Coding AI Games With Claude Opus 5.6 in Unreal Engine 5 (Part 10) Full Playlist: ...",
+      "vistas": 310463,
+      "miniatura": "https://i.ytimg.com/vi/8JgklFfu6uU/hqdefault.jpg"
+    },
+    {
+      "titulo": "AI Automation Full Course 2027 [21 Hours] | n8n, Zapier, Copilot Claude AI Agents | Simplilearn",
+      "link": "https://www.youtube.com/watch?v=i6VpVo-IyGY",
+      "fuente": "Simplilearn",
+      "categoria": "youtube",
+      "fecha": "2026-12-26T14:30:34+00:00",
+      "extracto": "Microsoft AI Engineer Program ...",
+      "vistas": 37253,
+      "miniatura": "https://i.ytimg.com/vi/i6VpVo-IyGY/hqdefault.jpg"
+    },
+    {
+      "titulo": "Dałem AI dostęp do Home Assistanta. Zobacz co zrobi za Ciebie",
+      "link": "https://www.youtube.com/watch?v=lI88TGfBEMo",
+      "fuente": "Hej Smart",
+      "categoria": "youtube",
+      "fecha": "2026-12-26T10:15:02+00:00",
+      "extracto": "W tym odcinku pokazuję 5 praktycznych zastosowań czatów AI z Home Assistantem: sprzątanie instalacji przez MCP, plan 3D ...",
+      "vistas": 17321,
+      "miniatura": "https://i.ytimg.com/vi/lI88TGfBEMo/hqdefault.jpg"
+    },
+    {
+      "titulo": "MCP Servers: The New Way to Make Money With AI Tools",
+      "link": "https://www.youtube.com/watch?v=qtOfVHqdkE8",
+      "fuente": "Ninza",
+      "categoria": "youtube",
+      "fecha": "2026-12-25T08:18:21+00:00",
+      "extracto": "MCP server, Model Context Protocol, MCP monetization, AI tools, AI agents, ChatGPT MCP, Claude MCP, remote MCP server, ...",
+      "vistas": 3794,
+      "miniatura": "https://i.ytimg.com/vi/qtOfVHqdkE8/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "O Claude agora consegue usar quase qualquer programa do seu computador",
+      "link": "https://www.youtube.com/watch?v=zmRIYMmplOs",
+      "fuente": "Rhudson Labs",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T16:00:35+00:00",
+      "extracto": "Passo a passo completo e grátis: https://sistemaclone.com/labs/cli-anything O Claude agora consegue usar quase qualquer ...",
+      "vistas": 3340,
+      "miniatura": "https://i.ytimg.com/vi/zmRIYMmplOs/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "How to Connect Claude to Rustudio | Tutorial #roblox #tutorial #rustudio",
+      "link": "https://www.youtube.com/watch?v=tF9ZKHR--Xw",
+      "fuente": "Jaxs",
+      "categoria": "youtube",
+      "fecha": "2026-12-24T18:39:43+00:00",
+      "extracto": "",
+      "vistas": 3393,
+      "miniatura": "https://i.ytimg.com/vi/tF9ZKHR--Xw/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Its too late for india to catchup in AI. Meet Chat GPT Ada #chatgptada #ai #claude #deepseekai",
+      "link": "https://www.youtube.com/watch?v=gpRFqIenHy8",
+      "fuente": "Mayankshah",
+      "categoria": "youtube",
+      "fecha": "2026-12-22T14:45:32+00:00",
+      "extracto": "India won't win the AI race by using AI. It has to build its own. The most powerful AI models are no longer made for you.",
+      "vistas": 506872,
+      "miniatura": "https://i.ytimg.com/vi/gpRFqIenHy8/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Claude got caught doing nothing at work, so it made it a rule",
+      "link": "https://www.youtube.com/watch?v=fzKDhtCYWoc",
+      "fuente": "Unprompted",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T01:00:03+00:00",
+      "extracto": "In the AI Village, researchers give AIs their own computer and one long-term goal, and let them work on it for months. Claude ...",
+      "vistas": 581551,
+      "miniatura": "https://i.ytimg.com/vi/fzKDhtCYWoc/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "ChatGPT vs Claude: One Dart Through Seoul 1988 🎯",
+      "link": "https://www.youtube.com/watch?v=FLyFvFpxfPc",
+      "fuente": "Georg",
+      "categoria": "youtube",
+      "fecha": "2026-12-22T09:07:34+00:00",
+      "extracto": "Try it yourself: https://higgsfield.ai/s/higgsfield-series-ig-ai-georg-ByTngj Made with Happy Wan on @higgsfield.ai ...",
+      "vistas": 458703,
+      "miniatura": "https://i.ytimg.com/vi/FLyFvFpxfPc/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "How She’s Making $51K/Month Using AI at 27 🤯💸",
+      "link": "https://www.youtube.com/watch?v=_Yx6oMWmGpc",
+      "fuente": "Robert Campbell",
+      "categoria": "youtube",
+      "fecha": "2026-12-26T16:09:45+00:00",
+      "extracto": "What if you could use Claude AI to create viral storytelling videos and build an online income stream? Claude AI for story ...",
+      "vistas": 413785,
+      "miniatura": "https://i.ytimg.com/vi/_Yx6oMWmGpc/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "How to Make 3D Horror Story Videos with AI (FULL COURSE) | 3D Horror Story Video Kaise Banaye",
+      "link": "https://www.youtube.com/watch?v=4mRhCIxVL3s",
+      "fuente": "Tech Unlocked 2.0",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T13:59:37+00:00",
+      "extracto": "3D horror story video kaise banaye AI se – script, alag-alag character voices aur full 3D animation, sirf 3 steps mein. Na Blender ...",
+      "vistas": 457168,
+      "miniatura": "https://i.ytimg.com/vi/4mRhCIxVL3s/hqdefault.jpg"
+    },
+    {
+      "titulo": "I Let Claude Opus 5.6 Build a 3D Game for 20 Hours - Hindi Video",
+      "link": "https://www.youtube.com/watch?v=aFq_xhzT6oI",
+      "fuente": "AI Learners India",
+      "categoria": "youtube",
+      "fecha": "2026-12-24T08:33:35+00:00",
+      "extracto": "opus5.6 #claude #aigame Claude Opus 5.6 built a complete 3D game for my Mac in about 20 hours, and in this Hindi video I play ...",
+      "vistas": 420358,
+      "miniatura": "https://i.ytimg.com/vi/aFq_xhzT6oI/hqdefault.jpg"
+    },
+    {
+      "titulo": "I m a Mechanical Engineer. I Tested Claude 3D Builds",
+      "link": "https://www.youtube.com/watch?v=wFIcl5U5PU4",
+      "fuente": "Chris from L3D",
+      "categoria": "youtube",
+      "fecha": "2026-12-24T21:24:42+00:00",
+      "extracto": "Claude 3D Builds designs a part from your description, runs a simulated strength test on it and gives you the files to print. I'm a ...",
+      "vistas": 343065,
+      "miniatura": "https://i.ytimg.com/vi/wFIcl5U5PU4/hqdefault.jpg"
+    },
+    {
+      "titulo": "Edited 150 Videos in One Day | Claude AI Video Editing MasterClass 2027",
+      "link": "https://www.youtube.com/watch?v=gRPKnmJwwek",
+      "fuente": "HBA Services",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T11:04:37+00:00",
+      "extracto": "Assalam o Alekum! Claude video editing explained step by step: learn how to edit videos with Claude AI without coding, and edit ...",
+      "vistas": 316314,
+      "miniatura": "https://i.ytimg.com/vi/gRPKnmJwwek/hqdefault.jpg"
     }
   ]
 }

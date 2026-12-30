@@ -1,19 +1,5 @@
 {
   "vistos": [
-    "edd7e5b64cdd9293",
-    "9ad243b2a04aa901",
-    "9fbeb592feb13ad8",
-    "1a93ae690d673880",
-    "ec153425841be1d2",
-    "e59e6fe72c14a184",
-    "870f1ab9de8915d1",
-    "60dd03ae5b6086d0",
-    "9f1d370126c3e75a",
-    "68e98ccfcc36b3a8",
-    "7652d50a3ddf5689",
-    "d5fae3d40693a633",
-    "671c2ff00f8fb47e",
-    "592bee4778ff59e0",
     "b16957cd43448e81",
     "9fb1a87910549cce",
     "db79422004368f2a",
@@ -1999,121 +1985,23 @@
     "0eb4bcae9b8c57ac",
     "7b5a026d090a607f",
     "934766a9f0711e40",
-    "ccc7fbc6e32cccab"
+    "ccc7fbc6e32cccab",
+    "625b2a94f7dc20d1",
+    "4f25a81da424236c",
+    "f0e78a74b27e41a9",
+    "2182f986132bdf93",
+    "c9909e951c9337ba",
+    "f956433f85aaa0eb",
+    "da4254f40329ee26",
+    "ed80a67367b1d8da",
+    "fccfd57ea8ac3122",
+    "f4db8aadafaa9378",
+    "177de0e5f43a7dad",
+    "89e3693ab1c9f856",
+    "db0b7ad33cb70567",
+    "617e9c010ac2100b"
   ],
   "archivo": [
-    {
-      "titulo": "PEM 2026: llegar a Rosario un encuentro de marketing e inteligencia artificial - Radiofonica 100.7",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZEp2ekF5dzVFUzZ3b0taY3dzUVdQdy1GMXM1eVktbDNKQzVRQW1kWHZ0OVpFYkdsQ0k2MXRDMGE4WDhrOGtqUGhPa0ExUk15ZzRnajFQclNhLUxJei1qU0ZxZzN3aW5MdVRONEFwaUZNX0tudVVEakhVZ3B3VU9QU2RQOVBwZHdQa2RzdjBqWkItLVYyRUh6cVRRdVZOaTY4dnVqSQ?oc=5",
-      "fuente": "GN — IA y negocios (ES)",
-      "categoria": "business",
-      "fecha": "2026-11-12T20:28:03+00:00",
-      "extracto": "PEM 2026: llegar a Rosario un encuentro de marketing e inteligencia artificial Radiofonica 100.7"
-    },
-    {
-      "titulo": "AI to stay dominant force behind US business investment in 2027, Goldman says - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQazJqbUNYeFVEdEVPRmFkUEE3eVpESE8xb05HYUduM3A2N29kak93SEJLWHpUdng5NkdGQjBVdmhIUUZCNVF6eEs4MmZxNGU2NWxaOXh1cW0zNGlieDRVbExia3F5TnV4MGRJdTJIRWR3X19Dc3hNclcyMmxsQVhIZ2VtcGhPSWU5dkNETjJtWmVBSndERGVnZEZhcjRnWFJkdExWLTVTc0dnVTBkS3FZUW1qaWhEZw?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-12T09:13:43+00:00",
-      "extracto": "AI to stay dominant force behind US business investment in 2027, Goldman says Reuters"
-    },
-    {
-      "titulo": "Artificial intelligence in the classroom - Tri-Cities Area Journal of Business",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV0hjamRaV2dYa0tWRkFaVXNYMHdna01DMmFZdmhnbW9lV2xFNjdnZWZDY3FLdEZqNHQ3dnh1MjUzNW95TXlISDlFaXZ4UnVJWC13Skl0YmJiWjFyRVFKbEowU2xnWjdHWXFBV1pMMHFGSnNVMy1EWktPMjBjbkI2TGhxV0EyRF9qZ2V0N3pLS1E?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-12T17:30:00+00:00",
-      "extracto": "Artificial intelligence in the classroom Tri-Cities Area Journal of Business"
-    },
-    {
-      "titulo": "DOJ AI Task Force Puts Business Users in Enforcement Spotlight - PYMNTS.com",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRGxuT3ctZXQ0VDJ5d1NVRDd6ZVUzNWxVWXg3UzkwaGFhQlcwNHQ2TWxPWDJQZEg1bUxfaU9wNmFIT21GcTBuZk4wRThTU081a0JKaDE0ajc3QlJXRWRfQkpBc0FsMnVNa1gyX0s0MWR3cnFnUkVUYXR4UzlWZU9Td3M3TGYtbzBBdXM0Z0N5R19wMWQ4R25iT2kxX1JCcWRxM0hBb05sRkFHWkpDelJtQVBKRWtDSkNL?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-12T18:04:51+00:00",
-      "extracto": "DOJ AI Task Force Puts Business Users in Enforcement Spotlight PYMNTS.com"
-    },
-    {
-      "titulo": "Artificial intelligence lets companies check every transaction instead of a handful. It can also reach where the law forbids. Adamo Brunetti, founder of CODE, explains why the real competitive advantage lies in knowing the difference. - Leaders Leagu...",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVWxhMG11b2p6OU1mTV94NWJJdG9BQm1NSVQ4MElUUEFLZ3BnbnVIaV9WWHk1a0tYR2hRMnhzSTJFa1NOQnV5UUx2WmNWdW05TWdaWkV1MDc1X1hmaEItZEhYOXlwWnQyVEVtOFNiYkRaa0FhNzd1SVo3aG05MXQwdklSdzdwUHNBcXNma0dmcmo2eWlXNEpHLUxJUllCVzhkV2YtT0w1bzJvU1NhZjF5RUVyWEt0XzZETXhlWVppVzY?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-12T18:27:06+00:00",
-      "extracto": "Artificial intelligence lets companies check every transaction instead of a handful. It can also reach where the law forbids. Adamo Brunetti, founder of CODE, explains why the real competitive advantage lies in knowing the difference. Leaders League"
-    },
-    {
-      "titulo": "Jensen Huang, a global salesman for artificial intelligence, resigns from Nvidia after affair - Newsday",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUG00TG5wREw1czVmaG9zd2h6TDFMd2JYNWdqNFdrY2pVTFlRcGQzTVhlWURPbmd6d052NERjTnJJaDZGSkZKZUY3VFdhYXVxWE53TWJYNUNpX2RURDl1dnpPbVJSTXFRbnc3dVE5dFpleUlrYkpObEtaWE1NSFF5TGJrZHQ?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-12T18:29:15+00:00",
-      "extracto": "Jensen Huang, a global salesman for artificial intelligence, resigns from Nvidia after affair Newsday"
-    },
-    {
-      "titulo": "Jensen Huang, a global salesman for artificial intelligence, resigns from Nvidia after affair - WJRT ABC12",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNV3RXMklSbXF5aGZhWmVQak10eEFTTm1XNWMtTGd6M29QZ3JKVDctTUdvTnNkUkN4anpubk1pMDFFOEpHUjNjd09rbDI3LTFScGw2d2VaYU1ma1Y2NHprLUZGdXZLMFd5aFhVazJUREZ1Q2NDZzRyMl9JWFZDdGNob2Zlb3JDQm5uRE5Mbjg4NVgtbjlXWERVcm9FbzN1cFV5UjFKSGhWSzE3dVpqb0prUk5kRHNnWjF2NWlSUWlGd28yTXJGY0p6SVNueVlodU5iSzBGSWlGendISzZCTHE2Z3VNRTlBa0RITGRNdUdyQ1FNTWNqWnd6UWU5VmxBU3RPQ0d4RWZkRDk?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-12T18:09:16+00:00",
-      "extracto": "Jensen Huang, a global salesman for artificial intelligence, resigns from Nvidia after affair WJRT ABC12"
-    },
-    {
-      "titulo": "Rivian Autonomy and AI (artificial intelligence) Day in Palo Alto, California - The Daily News | Texas' Oldest Newspaper",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeGoxWVd5Y3puNGt1eFRIdmczbjdrNGNpR3VGYk9KN2xhN2xZWlp4RVFZenotc0g5cm1peFd0QUJtUWNfWEVwLTNTM0RjeHBwcW53WjVDOUNUcTR6Mm52TTdpVVZBV1prZGpDSDRNTGZSeUxXSUNqcWV5UktBMFBBTHhBZ3Z2LXROZGV1RUdfZnhjSlhrWWtMcFVvbEtxSEpUcmRoaFMzQUdfYll2Q3pjbmZ2cGJiOXI1cTA2OG1XUzB6RW9YOTVqVDRMY3dQbFB1a0lYYTVmWFBDdXhnejdwVEZJa2ctZkk4Q1FsQnJFbjlkTFVNNjFPeUU1anY0QQ?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-12T06:58:22+00:00",
-      "extracto": "Rivian Autonomy and AI (artificial intelligence) Day in Palo Alto, California The Daily News | Texas' Oldest Newspaper"
-    },
-    {
-      "titulo": "Exclusive-Chinese AI firms rush to secure Nvidia chip capacity as spy scandal stirs fear of US curbs - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb1o4a2R0bVZNU2JfUUNUeEhqTjF4cS1ac19CS0pGd0Q5VkdzRWM1OENVWGZkTGlTSjhGMXFyX1k5TmczX3I5QWh3V2h4MHNCR3NVSEFGNDd5X1laWnlSSVZqeGVENUl4SDkxT0xHdU9zRm5kbWE3RUgxS0VWZThkLU5fZ0U?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-12T05:32:00+00:00",
-      "extracto": "Exclusive-Chinese AI firms rush to secure Nvidia chip capacity as spy scandal stirs fear of US curbs Yahoo"
-    },
-    {
-      "titulo": "Artificial intelligence, new consumers and future of fashion business - Fashion United",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU2RQNmhmZnhtQlZkc2s0TGY2ckhqeU5oZ1ZMZjU2dUZIRXVOVGdtWHdXVU9SbHRyN1lzQUlRVDBTYlVVRlkyb0hhZVhwSE92ZUNlYTU0T2V0a0IxVVFhMWhDU0pKbjhqanQzNGNrMUViWFlrdkZPZ056RHJDM2xvNnhWbm1zcHg5c0VHNTVWUjlnRVBVaGF4bVExUU91RS1NNWVpY2NMUml3X2NRaWV5ZTQyTGhsb2Z1ckE?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-12T05:12:35+00:00",
-      "extracto": "Artificial intelligence, new consumers and future of fashion business Fashion United"
-    },
-    {
-      "titulo": "Advocacy groups sue AI giants to freeze new models, warning of 'catastrophic' risks - BNN Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOX01vVWFGLXNRUXJHT2tXSW1hc1FiZlQza0Y3X0RXMjRuSXBHM0paRnNiSzFkTlFBS2p6alUtU1JKYVdFTncyVXBSbTEwNFJRTjd5WnhRd1hNRDlTNFhPaHVGa05QR2hBQldxUXRVUmJraTVWZjEwRmg4dGpXTHQteWVJM3kweGFxSnVTSk56aWFaT2FHRnpMa0J6U3FjZFVfendhOXdhVV9oQzdZdHpKbEFfS3BieDdaLV9yNTZVRDBwOVpyeW5QTVFPNXQzQldwb0Fzd193eTFwQ0dMa2FkUlhzajRmVnZP?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-12T15:20:22+00:00",
-      "extracto": "Advocacy groups sue AI giants to freeze new models, warning of 'catastrophic' risks BNN Bloomberg"
-    },
-    {
-      "titulo": "How AI Stocks Are Creeping Into Dividend ETFs - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQejBxc0lHeTAzR2ZXUTRtUEhFT0htOC1yUWRKRDZaM2psSDdOYjFCN1A0NEhvV3Nrems3RlZBS3pxclBrdm9BSWl6MXVoMHlza3lEUjFGYURYTWtIWnZPZ3hRdkV1ZEZRb0wxWTc3SjU3RnREaFMyaE9yYlU4U01ub1h0SnIyQQ?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-11T12:02:21+00:00",
-      "extracto": "How AI Stocks Are Creeping Into Dividend ETFs Morningstar"
-    },
-    {
-      "titulo": "OpenAI to process API data, run AI inference locally for Indian companies - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSjYwT1lnR1JJMlRscWNzeklSaTFDR2RHZmJndGtmX3BsUlhEZkZJQXMwclhWNnNQekRoYVZOMTRlR1VEQ2FSalFJVWZ1RmhWZkxtaHRmMDJqTndtUXVHRDlOSnhDYjFQX1R2U1h4c2xYZU9USTU1YmVMSG1lNWlxeXNJSVFVQVJzQUsyN2NTWmc2M3FKSFVGUWVNWU0wZWJlazZUWmV2QzcyaWlnUFdZelpReUt0bXBzVVNvbS1KNHZ2SVh6UVdlMndsV2lfNFFWc0FPeWk1OTRRQXktVjhObXI0YkE4RnkwM0p0bk1UU3k4eWPSAfgBQVVfeXFMTURQTC10SzUweXNKUjlDbXNhNWNIZVZRRWROUXNjWTNWQnVvQ2dVUVNRMmN3dmh5QmhhNGxWTEpSN0NsUmJUcXRJV1U1aThxMlFPWVZzbGYxY2s3OWdVd0NJdUIyOTYyWElVeUs0REdsMUFsRWJ3d254VVl3TGJxZEZNMy04cFVialhJNWJsblNzQUhRZjNzT3hMR0VzN0ludkhuc0NWbWdBeV9sYWVjTmh3OU9IRUZrR3ZqV1FyWk9NbXpxWTJWSXpMQVotQ2NFTG9OWHlVUHRKRTFoU01HTkFRRFFoZmlQS0RROVJOeHAyU1F2WWFDTHY?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-12T13:05:01+00:00",
-      "extracto": "OpenAI to process API data, run AI inference locally for Indian companies Business Standard"
-    },
-    {
-      "titulo": "How artificial intelligence is reshaping enterprise cyber defence - London Business News",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRF9VTm92UXZCSTRxRVhuMzNxd1VvcHBkR0pGZXVxanRtS01xZVRRdnhCOFVJalNYOXJlYlVtZGpUcDdKY1hpZzItZGxfNlJycVZaMDlKekktaTQ4TkNZT05SYnctVVFBUG1YX29KblRkbWU1LUJlU2pyVjVyUGVDeExRQU1NZ25rX2RDLVFxUHA4NVhUR0RyYnFOZldIOHM?oc=5",
-      "fuente": "GN — AI & business news (EN)",
-      "categoria": "business",
-      "fecha": "2026-11-12T09:07:55+00:00",
-      "extracto": "How artificial intelligence is reshaping enterprise cyber defence London Business News"
-    },
     {
       "titulo": "Google Search Gets Massive Upgrade With Gemini 4 Hydrogen",
       "link": "https://www.seroundtable.com/google-search-gemini-4-hydrogen-42526.html",
@@ -14930,6 +14818,154 @@
       "extracto": "Assalam o Alekum! Claude video editing explained step by step: learn how to edit videos with Claude AI without coding, and edit ...",
       "vistas": 316314,
       "miniatura": "https://i.ytimg.com/vi/gRPKnmJwwek/hqdefault.jpg"
+    },
+    {
+      "titulo": "OPUS 5.6 + Three js = FILMES ULTRARREALISTAS… (passo a passo)",
+      "link": "https://www.youtube.com/watch?v=8DVWyRjdcXA",
+      "fuente": "LABS",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T21:30:46+00:00",
+      "extracto": "Muse Video 2 de graça por 7 dias https://higgsfield.ai/ab/mcwbyj Todos os prompts do vídeo ...",
+      "vistas": 1067969,
+      "miniatura": "https://i.ytimg.com/vi/8DVWyRjdcXA/hqdefault.jpg"
+    },
+    {
+      "titulo": "¡Les dieron ARMAS a ChatGPT, Claude y Gemini! #shorts #simulación #ia",
+      "link": "https://www.youtube.com/watch?v=S7ZLW13oCog",
+      "fuente": "Facundo Barreda",
+      "categoria": "youtube",
+      "fecha": "2026-12-28T20:18:20+00:00",
+      "extracto": "Le dieron un arma a ChatGPT, Gemini y Claude, y cada uno hizo algo distinto Unos investigadores armaron una simulación y ...",
+      "vistas": 583606,
+      "miniatura": "https://i.ytimg.com/vi/S7ZLW13oCog/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Ганс Ланда уже не тот! #клод #вайбкодинг #claude #claudecode",
+      "link": "https://www.youtube.com/watch?v=izC3fWM2Tc8",
+      "fuente": "Владимир Киселев | ИИ",
+      "categoria": "youtube",
+      "fecha": "2026-12-28T17:50:49+00:00",
+      "extracto": "",
+      "vistas": 253519,
+      "miniatura": "https://i.ytimg.com/vi/izC3fWM2Tc8/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "I Used 10 Billion Tokens to Build One Game With Claude Opus 5.6",
+      "link": "https://www.youtube.com/watch?v=ZxOz0cq-Lz4",
+      "fuente": "Higgsfield AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-26T20:30:14+00:00",
+      "extracto": "Christmas Sale, up to 70% off: https://higgsfield.ai/ab/ogbupi Connect Higgsfield to Claude: https://higgsfield.ai/ab/ixadev All ...",
+      "vistas": 331726,
+      "miniatura": "https://i.ytimg.com/vi/ZxOz0cq-Lz4/hqdefault.jpg"
+    },
+    {
+      "titulo": "This Claude Code plugin rebuilds any app and grades its own copy",
+      "link": "https://www.youtube.com/watch?v=GHXzJKAKF98",
+      "fuente": "Storymotion Studio",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T16:01:47+00:00",
+      "extracto": "A Claude Code plugin that rebuilds an app, then grades its own copy until it matches Link: ...",
+      "vistas": 233269,
+      "miniatura": "https://i.ytimg.com/vi/GHXzJKAKF98/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Connect Claude to NSE in 60 seconds",
+      "link": "https://www.youtube.com/watch?v=KdHWup9qFXs",
+      "fuente": "Ravindra Gangadhar",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T15:46:54+00:00",
+      "extracto": "You can now connect Claude directly to NSE data NSE has launched MCP servers, so Claude can work with data on 3500+ ...",
+      "vistas": 4018,
+      "miniatura": "https://i.ytimg.com/vi/KdHWup9qFXs/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "AI for Productivity (2027 SaaS Workflow)",
+      "link": "https://www.youtube.com/watch?v=mXw9ckl7A_o",
+      "fuente": "Next Gen Tools",
+      "categoria": "youtube",
+      "fecha": "2026-12-28T19:04:46+00:00",
+      "extracto": "Discover AI for Productivity with a practical workflow for tracking software subscriptions and organizing invoices using Claude AI.",
+      "vistas": 1565,
+      "miniatura": "https://i.ytimg.com/vi/mXw9ckl7A_o/hqdefault.jpg"
+    },
+    {
+      "titulo": "O Claude instalou o SHEREX sem o El Gato saber 😂 #elgato #sherex #claude",
+      "link": "https://www.youtube.com/watch?v=LZekhN9bm6M",
+      "fuente": "Hype Culture Cuts",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T19:42:41+00:00",
+      "extracto": "O El Gato mandou a IA trabalhar a madrugada inteira sem parar… e acordou com 8 mil prints e um tal de Sherex comendo 28 GB ...",
+      "vistas": 571712,
+      "miniatura": "https://i.ytimg.com/vi/LZekhN9bm6M/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Claude knows my friend’s Girlfriend but how?? #claude #anthropic #darioamodei #umberfinch #spyware",
+      "link": "https://www.youtube.com/watch?v=zTqM98bCgts",
+      "fuente": "Mayankshah",
+      "categoria": "youtube",
+      "fecha": "2026-12-29T10:52:04+00:00",
+      "extracto": "What was Anthropic actually doing inside Claude? A recent privacy controversy revealed that Claude Desktop, along with its ...",
+      "vistas": 292956,
+      "miniatura": "https://i.ytimg.com/vi/zTqM98bCgts/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "People Are Using Claude Opus 5.6 for Wild Things Now",
+      "link": "https://www.youtube.com/watch?v=RI8jiECUzgU",
+      "fuente": "Dubibubi",
+      "categoria": "youtube",
+      "fecha": "2026-12-23T07:17:21+00:00",
+      "extracto": "Use Higgsfield MCP with Claude Opus 5.6: https://higgsfield.ai/ab/dsxziz I tested Claude Opus 5.6 to see how it handles complex ...",
+      "vistas": 345699,
+      "miniatura": "https://i.ytimg.com/vi/RI8jiECUzgU/hqdefault.jpg"
+    },
+    {
+      "titulo": "How to Make Crazy Video Editing With Opus 5.6 (Claude Motion)",
+      "link": "https://www.youtube.com/watch?v=exDMmwHpd7Q",
+      "fuente": "kaye.creatives",
+      "categoria": "youtube",
+      "fecha": "2026-12-27T14:40:28+00:00",
+      "extracto": "I let Claude Opus 5.6 edit my real videos using motion graphics with no code and no After Effects. But how good is it actually?",
+      "vistas": 436494,
+      "miniatura": "https://i.ytimg.com/vi/exDMmwHpd7Q/hqdefault.jpg"
+    },
+    {
+      "titulo": "Claude coded this flying game, six prompts apart #claude #gamedev",
+      "link": "https://www.youtube.com/watch?v=yX46otdY6KE",
+      "fuente": "Hamza Shabbir",
+      "categoria": "youtube",
+      "fecha": "2026-12-26T23:58:49+00:00",
+      "extracto": "All six prompts, ready to copy: https://www.itsflxkzy.com/free/jet-prompts/?s=yt-jet \"Make it look better\" gives Claude nothing to ...",
+      "vistas": 568348,
+      "miniatura": "https://i.ytimg.com/vi/yX46otdY6KE/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "How to Make Timeline Video Google Map 2026 | Trending Instagram Timeline Video #GoogleTimeline",
+      "link": "https://www.youtube.com/watch?v=xzsa82F7ZoY",
+      "fuente": "MaxOrc HD",
+      "categoria": "youtube",
+      "fecha": "2026-12-28T05:06:21+00:00",
+      "extracto": "Google Maps Timeline export se viral \"My Travel Timeline 2026\" video kaise banaye? Is step-by-step tutorial mein dekho kaise ...",
+      "vistas": 217509,
+      "miniatura": "https://i.ytimg.com/vi/xzsa82F7ZoY/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "This GitHub s #1 Trending Tool Just Replaced Every Claude Code Workflow",
+      "link": "https://www.youtube.com/watch?v=PBkk_NYlM38",
+      "fuente": "AI LABS",
+      "categoria": "youtube",
+      "fecha": "2026-12-24T15:03:06+00:00",
+      "extracto": "Claude Code Workflow gets much stricter with ECC, a GitHub repo with 300000+ stars. Learn how to use Claude Code with it: a ...",
+      "vistas": 228492,
+      "miniatura": "https://i.ytimg.com/vi/PBkk_NYlM38/hqdefault.jpg"
     }
   ]
 }

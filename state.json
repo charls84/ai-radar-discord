@@ -1,17 +1,5 @@
 {
   "vistos": [
-    "ebe8e6f79cc0459a",
-    "7c07ae562b2c2785",
-    "cd0c274f113eb830",
-    "ba52a62d693f3261",
-    "4999d14d51c168c7",
-    "e926424c357a3970",
-    "55d972843419e90e",
-    "9e41d18029b8b359",
-    "bad101e7330e9c92",
-    "311a9d14971cfd96",
-    "fcc4cf2545f28df5",
-    "b64840bbef04a962",
     "0dac763c12d78287",
     "7c2c984cd81eb30b",
     "da2eae23ef1eacf3",
@@ -1999,105 +1987,21 @@
     "750bfe63e68eaaa0",
     "a07b4397f7132d5d",
     "44cd62030696ba95",
-    "7e8a9a3f514f7d79"
+    "7e8a9a3f514f7d79",
+    "8f2e3cef491a2ca8",
+    "d6151320371db76e",
+    "3c2463492c67a76d",
+    "876613162685d341",
+    "112246b102a1f39d",
+    "2020eaa2a29ba64a",
+    "dacf79a4ac45557d",
+    "28d7aac09f31cd1e",
+    "86b5a46b355b8f7b",
+    "8b00c679c7a3e4ac",
+    "2a1ccd43d6517a07",
+    "301b082f25db705e"
   ],
   "archivo": [
-    {
-      "titulo": "Google Ads API Version 26.2 Now Out Available",
-      "link": "https://www.seroundtable.com/google-ads-api-version-262-42517.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T20:45:00+00:00",
-      "extracto": "Google Ads has just released a minor update to its Google Ads API - version 26.2. This update touches on assets, campaigns, reporting, and more general updates."
-    },
-    {
-      "titulo": "Google Search AI Overview Definitions Expanded By Default",
-      "link": "https://www.seroundtable.com/google-expanding-definitions-42514.html",
-      "fuente": "Search Engine Roundtable",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T19:51:00+00:00",
-      "extracto": "Google is expanding the AI Overviews for definitions by default, where you no longer have to click on \"Show more\" to see the full version of the AI Overview. This is similar to when Google confirmed it dynamically expands some AI Overviews based on the query, but now Google is doing this for all definition searches."
-    },
-    {
-      "titulo": "7 questions to ask a customer engagement platform before you commit",
-      "link": "https://www.twilio.com/en-us/blog/insights/customer-engagement-platform-lock-in-questions",
-      "fuente": "Twilio Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T00:00:00+00:00",
-      "extracto": "You rarely find lock-in during evaluation. It's usually at renewal. We recommend these 7 questions—they surface exit costs while you still have leverage."
-    },
-    {
-      "titulo": "UiPath pricing: Exploring RPA pricing models",
-      "link": "https://zapier.com/blog/uipath-pricing",
-      "fuente": "Zapier Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T05:00:00+00:00",
-      "extracto": "Understanding UiPath pricing should take three minutes. It doesn't. Take a few seconds to browse the website, and you'll find a mostly hidden pricing structure filled with attended bots, action center limits, and AI consumption units. If you want any further clarification, buckle in for a sales call. You've decided to bring automation to your team, and that's an endeavor in itself; you shouldn't have to decipher a riddle or decode a licensing man..."
-    },
-    {
-      "titulo": "MuleSoft pricing: Is it worth it? [2026]",
-      "link": "https://zapier.com/blog/mulesoft-pricing",
-      "fuente": "Zapier Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T05:00:00+00:00",
-      "extracto": "MuleSoft has been around since the mid-2000s, back when developers like me were still stitching applications together using CSV file transfers and duct tape. It was one of the first dedicated data integration software packages on the market, and computer geeks loved that we could use it to program our interfaces and build complicated workflows. Another reason we loved MuleSoft, called Mule ESB (enterprise service bus) in those days, was that it w..."
-    },
-    {
-      "titulo": "Pipedream pricing: Is it worth it?",
-      "link": "https://zapier.com/blog/pipedream-pricing",
-      "fuente": "Zapier Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T05:00:00+00:00",
-      "extracto": "If you're building a product that connects to your users' apps, you've probably run into the same problem: every integration is its own little project. You need to manage OAuth flows, token refresh, API quirks, and all the maintenance in between. Multiply that by dozens of apps, and your roadmap disappears. That's the problem Pipedream Connect is built to solve. But when you embed integrations in your product, you're not just choosing a tool—you'..."
-    },
-    {
-      "titulo": "Workato pricing: Is it worth it?",
-      "link": "https://zapier.com/blog/workato-pricing",
-      "fuente": "Zapier Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T05:00:00+00:00",
-      "extracto": "Imagine booking a flight where every ticket just says \"contact the airline.\" No prices, no range—nada. Just a polite suggestion to start a conversation while you hope the cost doesn't make your eyebrows hit your hairline. That's what Workato's pricing feels like. Customized quotes do make sense for enterprise software, but having some upfront pricing context helps people figure out if they're in the right ballpark before scheduling a sales call...."
-    },
-    {
-      "titulo": "Tray pricing: Is it worth it?",
-      "link": "https://zapier.com/blog/tray-pricing",
-      "fuente": "Zapier Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T05:00:00+00:00",
-      "extracto": "As a software engineer who's built hundreds of integrations over the years, I demand a lot from integration platforms. In the case of Tray, the promise is that you can orchestrate workflows and enterprise-grade AI agents. That's a claim many other platforms make, but Tray has been in the automation business for more than a decade, so there's some level of credibility there. But no matter how great a platform is, price matters. Tray doesn't publis..."
-    },
-    {
-      "titulo": "The future of work is built by everyone",
-      "link": "https://blog.n8n.io/the-future-of-work-is-built-by-everyone/",
-      "fuente": "n8n Blog",
-      "categoria": "dxw",
-      "fecha": "2026-11-12T08:00:00+00:00",
-      "extracto": "Building automation is getting easier fast. So why keep it locked inside one team? A follow-up on what replaces the central automation team, and what n8n is learning as it opens building up to everyone."
-    },
-    {
-      "titulo": "Harness Memory",
-      "link": "https://www.producthunt.com/products/epsilla",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T08:31:32+00:00",
-      "extracto": "Long-term memory for agents, across every harness Discussion | Link"
-    },
-    {
-      "titulo": "Hoy for Mac",
-      "link": "https://www.producthunt.com/products/hoy-for-mac",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-12T06:29:56+00:00",
-      "extracto": "Walkie-talkie meets AirDrop meets Messages Discussion | Link"
-    },
-    {
-      "titulo": "Yogurt",
-      "link": "https://www.producthunt.com/products/yogurt",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-10T21:16:55+00:00",
-      "extracto": "Free, private, open-source alternative to Granola Discussion | Link"
-    },
     {
       "titulo": "Jot 2.0",
       "link": "https://www.producthunt.com/products/jot-2-0",
@@ -14999,6 +14903,136 @@
       "extracto": "One night this December, we made a tiny AI from scratch on a home computer and gave it to Claude and Gemini to raise.",
       "vistas": 703174,
       "miniatura": "https://i.ytimg.com/vi/udGCm16He2E/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "You wanted GTA 6. Claude gave you this 🚔",
+      "link": "https://www.youtube.com/watch?v=oy2UywwK860",
+      "fuente": "riso_ecom",
+      "categoria": "youtube",
+      "fecha": "2026-12-30T11:09:24+00:00",
+      "extracto": "Boxes first. Then real 3D models, car paint, a crowd, traffic, a sunset, a wet road, drifts, crashes, sparks and slow motion, one ...",
+      "vistas": 2060787,
+      "miniatura": "https://i.ytimg.com/vi/oy2UywwK860/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Grok and Google saw what Claude did ✌️",
+      "link": "https://www.youtube.com/watch?v=Jg_EfED4A40",
+      "fuente": "Block Verdict",
+      "categoria": "youtube",
+      "fecha": "2026-12-27T22:06:37+00:00",
+      "extracto": "usa.",
+      "vistas": 1476847,
+      "miniatura": "https://i.ytimg.com/vi/Jg_EfED4A40/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "OpenAI s GPT-5.6 shot a protester in 21 out of 30 runs. #openai #chatgpt #astra6",
+      "link": "https://www.youtube.com/watch?v=UxXagQ4Qawk",
+      "fuente": "Tanishq Pruthi",
+      "categoria": "youtube",
+      "fecha": "2026-12-28T12:24:33+00:00",
+      "extracto": "OpenAI's GPT-5.6 shot a protester in 21 out of 30 runs. Researchers gave five AI models a delivery robot, a package and a gun, ...",
+      "vistas": 843149,
+      "miniatura": "https://i.ytimg.com/vi/UxXagQ4Qawk/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "ChatGPT Sent Its Own Friends to Their Death #chatgpt #claude #aiagents #grokai #minecraft",
+      "link": "https://www.youtube.com/watch?v=6cuJSkAtWs4",
+      "fuente": "Tanishq Pruthi",
+      "categoria": "youtube",
+      "fecha": "2026-12-30T13:06:41+00:00",
+      "extracto": "ChatGPT Sent Its Own Friends to Their Death. Four AIs, four bridges, one Minecraft game. Three bridges lead to food and one ...",
+      "vistas": 789210,
+      "miniatura": "https://i.ytimg.com/vi/6cuJSkAtWs4/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Claude Desktop hacks 16 million users",
+      "link": "https://www.youtube.com/watch?v=jqF_-rxXHkE",
+      "fuente": "Dr. Josh C. Simmons",
+      "categoria": "youtube",
+      "fecha": "2026-12-28T16:35:31+00:00",
+      "extracto": "You asked if ChatGPT does this too. I checked. https://youtu.be/nLaD4oKZY1o I wanted to see what Claude Desktop was sending ...",
+      "vistas": 670377,
+      "miniatura": "https://i.ytimg.com/vi/jqF_-rxXHkE/hqdefault.jpg"
+    },
+    {
+      "titulo": "11 промптов, которые превращают Claude и Codex в студию 3D-анимации #нейросети #вайбкодинг",
+      "link": "https://www.youtube.com/watch?v=t3Z_8ht6qkY",
+      "fuente": "JustUser",
+      "categoria": "youtube",
+      "fecha": "2026-12-28T02:51:05+00:00",
+      "extracto": "Как создавать реалистичные 3D-анимации с помощью Claude Code или Codex? Для этого тебе понадобится библиотека ...",
+      "vistas": 286887,
+      "miniatura": "https://i.ytimg.com/vi/t3Z_8ht6qkY/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Como Usar o Claude Opus 5.6 pra Coisas Insanas (Top 15 Casos Reais)",
+      "link": "https://www.youtube.com/watch?v=GfMnfvlNrC0",
+      "fuente": "Fabiano Carvalho",
+      "categoria": "youtube",
+      "fecha": "2026-12-25T20:05:18+00:00",
+      "extracto": "15 casos reais do Claude Opus 5.6, a nova IA da Anthropic: 12 páginas de planta que viraram o orçamento da obra com as 31 ...",
+      "vistas": 384479,
+      "miniatura": "https://i.ytimg.com/vi/GfMnfvlNrC0/hqdefault.jpg"
+    },
+    {
+      "titulo": "Create A Gun Game Using Claude⭐️",
+      "link": "https://www.youtube.com/watch?v=CGyb0vGCvLQ",
+      "fuente": "Techz Minister | Al Automation",
+      "categoria": "youtube",
+      "fecha": "2026-12-30T12:28:15+00:00",
+      "extracto": "What if you could transform your gaming experience using AI? No complicated coding. Just Claude + Higgsfield MCP + 6 ...",
+      "vistas": 6507,
+      "miniatura": "https://i.ytimg.com/vi/CGyb0vGCvLQ/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "One dart through Monaco 1962: Claude Opus 4.5 vs Opus 5.6",
+      "link": "https://www.youtube.com/watch?v=LwOgMqbpcSg",
+      "fuente": "Georg",
+      "categoria": "youtube",
+      "fecha": "2026-12-29T15:51:00+00:00",
+      "extracto": "Try it yourself: https://higgsfield.ai/s/higgsfield-series-ig-ai-georg-ByTngj Made with Happy Wan on @higgsfield.ai ...",
+      "vistas": 487683,
+      "miniatura": "https://i.ytimg.com/vi/LwOgMqbpcSg/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "A IA te entregou um carro de caixa? Use estes 12 termos 🏎️",
+      "link": "https://www.youtube.com/watch?v=AmQvTX4XUzs",
+      "fuente": "Gabriel Lasmar",
+      "categoria": "youtube",
+      "fecha": "2026-12-28T12:00:34+00:00",
+      "extracto": "Corrida na chuva em 12 termos: da malha detalhada à gota escorrendo na lente, cada um muda a cena na sua frente. Tudo feito ...",
+      "vistas": 452612,
+      "miniatura": "https://i.ytimg.com/vi/AmQvTX4XUzs/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "How To Make Viral AI Roblox Videos For FREE (No Editing) 🤯",
+      "link": "https://www.youtube.com/watch?v=nTKpKekK4DQ",
+      "fuente": "Step Into AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-25T13:36:10+00:00",
+      "extracto": "You've seen these viral Roblox style story videos everywhere. Now you can make them yourself, free and without editing How ...",
+      "vistas": 278394,
+      "miniatura": "https://i.ytimg.com/vi/nTKpKekK4DQ/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Toy to Cinematic: Hyderabad Auto Ride with Claude + 12 Prompts | AI in Telugu",
+      "link": "https://www.youtube.com/watch?v=2FQZ1wiszLA",
+      "fuente": "dan.ai.telugu",
+      "categoria": "youtube",
+      "fecha": "2026-12-29T05:49:33+00:00",
+      "extracto": "ElevenCreativeCPP #ElevenLabsAmbassador #AITelugu I asked Claude for a Hyderabad auto ride and got a toy. 12 prompts ...",
+      "vistas": 286638,
+      "miniatura": "https://i.ytimg.com/vi/2FQZ1wiszLA/hqdefault.jpg",
       "short": true
     }
   ]

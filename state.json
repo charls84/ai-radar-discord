@@ -1,8 +1,5 @@
 {
   "vistos": [
-    "0dac763c12d78287",
-    "7c2c984cd81eb30b",
-    "da2eae23ef1eacf3",
     "3e81bace814277b2",
     "b546d6201758ecd9",
     "55b187f746f99428",
@@ -1999,33 +1996,12 @@
     "86b5a46b355b8f7b",
     "8b00c679c7a3e4ac",
     "2a1ccd43d6517a07",
-    "301b082f25db705e"
+    "301b082f25db705e",
+    "a36068d31f4c57e4",
+    "6f79fbbc25ec3958",
+    "e48e4397a06d381e"
   ],
   "archivo": [
-    {
-      "titulo": "Jot 2.0",
-      "link": "https://www.producthunt.com/products/jot-2-0",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T22:13:57+00:00",
-      "extracto": "Select text, tap Shift twice, it's a markdown file Discussion | Link"
-    },
-    {
-      "titulo": "LeaseWire",
-      "link": "https://www.producthunt.com/products/leasewire",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T20:10:27+00:00",
-      "extracto": "Lease abstraction, wired to your model. Discussion | Link"
-    },
-    {
-      "titulo": "Skysoon",
-      "link": "https://www.producthunt.com/products/skysoon",
-      "fuente": "Product Hunt",
-      "categoria": "dxw",
-      "fecha": "2026-11-11T20:59:20+00:00",
-      "extracto": "Beautiful weather timelines and countdowns to what's next. Discussion | Link"
-    },
     {
       "titulo": "Insight7 Voice AI Agents",
       "link": "https://www.producthunt.com/products/insight7",
@@ -15033,6 +15009,39 @@
       "extracto": "ElevenCreativeCPP #ElevenLabsAmbassador #AITelugu I asked Claude for a Hyderabad auto ride and got a toy. 12 prompts ...",
       "vistas": 286638,
       "miniatura": "https://i.ytimg.com/vi/2FQZ1wiszLA/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Claude + Kling 4.5 Rebuilt This Anime Scene Shot by Shot",
+      "link": "https://www.youtube.com/watch?v=yZqLU7-Txuk",
+      "fuente": "Apex Executions",
+      "categoria": "youtube",
+      "fecha": "2026-12-26T14:00:21+00:00",
+      "extracto": "It is now easier than ever to create stunning 3D motion graphics and hyper realistic 3D animations with Higgsfield's MCP through ...",
+      "vistas": 1628132,
+      "miniatura": "https://i.ytimg.com/vi/yZqLU7-Txuk/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "This Motorbike Race Isn t Real. It s All Code 🏍️",
+      "link": "https://www.youtube.com/watch?v=wSpDMxgOVSQ",
+      "fuente": "Wunjo AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-28T21:20:56+00:00",
+      "extracto": "I asked AI for a realistic motorbike race and got bricks on a grey road. Ten words turned it into this, one layer at a time, with Claude ...",
+      "vistas": 362423,
+      "miniatura": "https://i.ytimg.com/vi/wSpDMxgOVSQ/hqdefault.jpg",
+      "short": true
+    },
+    {
+      "titulo": "Create AI Videos for Free With Wan 2.2 + Claude | ComfyUI MCP Integration",
+      "link": "https://www.youtube.com/watch?v=HF3DRjMsXZI",
+      "fuente": "Zeeshan AI",
+      "categoria": "youtube",
+      "fecha": "2026-12-26T13:00:28+00:00",
+      "extracto": "What if you could generate AI videos locally on your own computer without paying for monthly subscriptions or generation credits?",
+      "vistas": 3049,
+      "miniatura": "https://i.ytimg.com/vi/HF3DRjMsXZI/hqdefault.jpg",
       "short": true
     }
   ]
